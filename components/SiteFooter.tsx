@@ -7,6 +7,7 @@ export function SiteFooter({ locale }: { locale: string }) {
   const t = useTranslations();
   const prefix = locale === siteConfig.defaultLocale ? '' : `/${locale}`;
   const year = new Date().getFullYear();
+
   // Hubs without a single article in this locale are empty pages; leaving them
   // out of the footer keeps a partial translation from linking to dead sections.
   const guides = getAllGuides(locale);
@@ -14,56 +15,86 @@ export function SiteFooter({ locale }: { locale: string }) {
     guides.some((guide) => guide.hub === key),
   );
 
-  const legal = [
-    { href: '/about', label: 'About' },
-    { href: '/contact', label: 'Contact' },
-    { href: '/privacy', label: 'Privacy Policy' },
-    { href: '/terms', label: 'Terms of Use' },
+  // Key topics matching featured pre-release articles
+  const keyTopics: Array<{ label: string; href: string }> = [];
+  for (const topic of siteConfig.footerKeyTopics || []) {
+    const guide = guides.find((g) => g.slug === topic.slug);
+    if (guide) {
+      keyTopics.push({
+        label: topic.label,
+        href: guide.href,
+      });
+    }
+  }
+
+  const steamAppId = siteConfig.external.store?.match(/\/app\/(\d+)/)?.[1];
+  const storeButtonText = steamAppId
+    ? t.has('footer.steamStoreButton')
+      ? t('footer.steamStoreButton', { appId: steamAppId })
+      : `Steam Store Page (App ${steamAppId}) →`
+    : siteConfig.external.storeLabel || 'Steam Store Page →';
+
+  const developer = siteConfig.developer || 'WHO YOU';
+  const publisher = siteConfig.publisher || 'Alliance Arts';
+
+  const aboutText = t.has('footer.aboutText')
+    ? t('footer.aboutText', {
+        name: siteConfig.name,
+        developer,
+        publisher,
+      })
+    : `Independent fan-made companion and strategy guide for ${siteConfig.name}, the psychological Russian roulette demon drinking game developed by ${developer} and published by ${publisher}.`;
+
+  const disclaimer = t.has('footer.disclaimer')
+    ? t('footer.disclaimer', {
+        year,
+        domain: siteConfig.domain,
+        developer,
+        publisher,
+      })
+    : `© ${year} ${siteConfig.domain}. Not affiliated with ${developer} or ${publisher}. All game assets © ${developer}.`;
+
+  const legalLinks = [
+    { href: '/about', label: t.has('footer.about') ? t('footer.about') : 'About Us' },
+    { href: '/contact', label: t.has('footer.contact') ? t('footer.contact') : 'Contact' },
+    { href: '/privacy', label: t.has('footer.privacy') ? t('footer.privacy') : 'Privacy Policy' },
+    { href: '/terms', label: t.has('footer.terms') ? t('footer.terms') : 'Terms of Service' },
+    { href: '/sitemap.xml', label: t.has('footer.sitemap') ? t('footer.sitemap') : 'Sitemap', external: true },
+    { href: `${prefix}/search`, label: t.has('footer.search') ? t('footer.search') : 'Search' },
   ];
 
-  const tagline = t.has('hero.tagline') ? t('hero.tagline') : siteConfig.tagline;
-
   return (
-    <footer data-site-footer="" className="mt-16 border-t border-border bg-muted/30">
-      <div className="mx-auto max-w-4xl px-4 py-10">
-        <div className="grid gap-8 sm:grid-cols-3">
+    <footer
+      data-pagefind-ignore=""
+      data-site-footer=""
+      className="mt-16 border-t border-border bg-muted/30 py-12 text-xs text-muted-foreground"
+    >
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="mb-8 grid grid-cols-1 gap-8 md:grid-cols-4">
           <div>
-            <p className="mb-3 font-semibold">{siteConfig.fullName}</p>
-            <p className="text-sm text-muted-foreground">{tagline}</p>
-            {siteConfig.external.store && (
-              <p className="mt-4">
-                <a
-                  href={siteConfig.external.store}
-                  target="_blank"
-                  rel="noopener nofollow"
-                  className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground underline underline-offset-4 transition hover:text-foreground"
-                >
-                  <span>{siteConfig.external.storeLabel || 'Official Store'}</span>
-                  <svg
-                    className="h-3.5 w-3.5 opacity-70"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    aria-hidden="true"
-                  >
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                    <polyline points="15 3 21 3 21 9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg>
-                </a>
-              </p>
-            )}
+            <Link
+              href={prefix || '/'}
+              className="mb-3 block text-sm font-bold text-foreground transition hover:text-primary"
+              aria-label={`${siteConfig.fullName} Home`}
+            >
+              {siteConfig.fullName}
+            </Link>
+            <p className="leading-relaxed text-muted-foreground">
+              {aboutText}
+            </p>
           </div>
 
           <div>
-            <p className="mb-3 text-sm font-semibold">{t.has('nav.guides') ? t('nav.guides') : 'Guides'}</p>
-            <ul className="space-y-2 text-sm text-muted-foreground">
+            <div className="mb-3 text-sm font-bold text-foreground">
+              {t.has('footer.silosTitle') ? t('footer.silosTitle') : 'Silos & Hubs'}
+            </div>
+            <ul className="space-y-2">
               {footerHubs.map((key) => {
-                const hubLabel = t.has(`hubs.${key}.label`) ? t(`hubs.${key}.label`) : siteConfig.hubs[key].label;
+                const hub = siteConfig.hubs[key];
+                const hubLabel = t.has(`hubs.${key}.label`) ? t(`hubs.${key}.label`) : hub.label;
                 return (
                   <li key={key}>
-                    <Link href={`${prefix}${siteConfig.hubs[key].href}`} className="hover:text-primary">
+                    <Link href={`${prefix}${hub.href}`} className="transition hover:text-primary">
                       {hubLabel}
                     </Link>
                   </li>
@@ -73,31 +104,57 @@ export function SiteFooter({ locale }: { locale: string }) {
           </div>
 
           <div>
-            <p className="mb-3 text-sm font-semibold">Site</p>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              {legal.map((item) => (
-                <li key={item.href}>
-                  {/* Legal boilerplate exists only in English, so these links stay
-                      unprefixed on every locale: a translated prefix would serve
-                      the same English text at a second URL and split the canonical. */}
-                  <Link href={item.href} className="hover:text-primary">
-                    {item.label}
+            <div className="mb-3 text-sm font-bold text-foreground">
+              {t.has('footer.keyTopicsTitle') ? t('footer.keyTopicsTitle') : 'Pre-Release Key Topics'}
+            </div>
+            <ul className="space-y-2">
+              {keyTopics.map((topic) => (
+                <li key={topic.href}>
+                  <Link href={topic.href} className="transition hover:text-primary">
+                    {topic.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
+
+          <div>
+            <div className="mb-3 text-sm font-bold text-foreground">
+              {t.has('footer.verificationTitle') ? t('footer.verificationTitle') : 'Official Verification'}
+            </div>
+            <p className="mb-3 leading-relaxed text-muted-foreground">
+              {t.has('footer.verificationNote')
+                ? t('footer.verificationNote')
+                : 'Verified against Steam updates, developer patch notes & official announcements.'}
+            </p>
+            {siteConfig.external.store && (
+              <a
+                href={siteConfig.external.store}
+                target="_blank"
+                rel="noopener nofollow"
+                className="inline-block rounded bg-primary/10 border border-primary/30 px-3 py-1.5 font-medium text-primary transition hover:bg-primary/20"
+              >
+                {storeButtonText}
+              </a>
+            )}
+          </div>
         </div>
 
-        <div className="mt-8 space-y-2 border-t border-border pt-6 text-xs text-muted-foreground">
-          <p>
-            © {year} {siteConfig.fullName}. All rights reserved.
-          </p>
-          <p>
-            {siteConfig.name} is a trademark of its respective owner. This site is an unofficial fan
-            resource and is not affiliated with, endorsed by, or sponsored by the developer or publisher.
-            Game names, logos and screenshots remain the property of their respective owners.
-          </p>
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-border/50 pt-6 sm:flex-row text-muted-foreground">
+          <p>{disclaimer}</p>
+          <div className="flex flex-wrap items-center gap-4">
+            {legalLinks.map((item) =>
+              item.external ? (
+                <a key={item.href} href={item.href} className="transition hover:underline hover:text-primary">
+                  {item.label}
+                </a>
+              ) : (
+                <Link key={item.href} href={item.href} className="transition hover:underline hover:text-primary">
+                  {item.label}
+                </Link>
+              ),
+            )}
+          </div>
         </div>
       </div>
     </footer>

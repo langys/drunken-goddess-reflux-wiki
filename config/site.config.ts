@@ -7,6 +7,8 @@ export const siteConfig = {
   name: 'Drunken Goddess Reflux',
   /** Site name shown in titles and the header. */
   fullName: 'Drunken Goddess Reflux Wiki',
+  developer: 'WHO YOU',
+  publisher: 'Alliance Arts',
   /** Canonical host WITHOUT protocol. The www / non-www decision lives here and
    *  every URL in the project derives from `url` below. */
   domain: 'drunkengoddessreflux.quest',
@@ -71,6 +73,16 @@ export const siteConfig = {
     ],
     featuredGuideOrderByLocale: {} as Record<string, string[]>,
   },
+
+  // -------------------------------------------------------------------- footer
+  footerKeyTopics: [
+    { label: 'Release Date & Specs', slug: 'drunken-goddess-reflux-release-date-platforms-specs' },
+    { label: 'Russian Roulette Rules', slug: 'drunken-goddess-reflux-russian-roulette-mechanics' },
+    { label: 'Beginner Survival Tips', slug: 'drunken-goddess-reflux-beginner-guide' },
+    { label: 'Drink Tier List', slug: 'drunken-goddess-reflux-drink-tier-list' },
+    { label: 'All 7 Endings Walkthrough', slug: 'drunken-goddess-reflux-all-endings-guide' },
+    { label: 'Femme Soule Boss Guide', slug: 'drunken-goddess-reflux-femme-soule-boss-guide' },
+  ],
 
   // ---------------------------------------------------------------------- ads
   ads: {

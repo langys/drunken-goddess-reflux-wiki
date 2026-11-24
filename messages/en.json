@@ -86,5 +86,20 @@
   "video": {
     "play": "Play {title}",
     "officialTrailer": "Official Trailer"
+  },
+  "footer": {
+    "aboutText": "Independent fan-made companion and strategy guide for {name}, the psychological Russian roulette demon drinking game developed by {developer} and published by {publisher}.",
+    "silosTitle": "Silos & Hubs",
+    "keyTopicsTitle": "Pre-Release Key Topics",
+    "verificationTitle": "Official Verification",
+    "verificationNote": "Verified against Steam updates, developer patch notes & official announcements.",
+    "steamStoreButton": "Steam Store Page (App {appId}) →",
+    "disclaimer": "© {year} {domain}. Not affiliated with {developer} or {publisher}. All game assets © {developer}.",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "sitemap": "Sitemap",
+    "search": "Search"
   }
 }
