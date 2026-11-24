@@ -4,7 +4,7 @@ description: "Complete guide to unlocking all seven endings in Drunken Goddess R
 hub: "endings"
 slug: "drunken-goddess-reflux-all-endings-guide"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-11-25"
 image: "/images/guides/all-endings.webp"
 imageAlt: "All Endings Overview in Drunken Goddess Reflux"
 imageCaption: "The Seven Flavors of Ruin: branching outcomes based on alcohol, trust, and trigger discipline."
@@ -23,7 +23,7 @@ faq:
     a: "The secret 'Mutual Reflux' ending is the hardest, requiring both the player and Femme Soule to reach exactly 100% Intoxication on the very same turn."
 ---
 
-The tagline of **Drunken Goddess Reflux** promises players the chance to *"Survive the night, and savor seven flavors of ruin."* True to director Fuyuki Hayashi's signature dark, psychological writing style, the narrative is not a simple binary win-or-lose affair. Depending on your drinking choices, dialogue responses to Femme Soule, exploration discoveries, and how your mortal soul is expelled, the story splinters into **seven distinct endings**.
+The tagline of **Drunken Goddess Reflux** promises players the chance to *"Survive the night, and savor seven flavors of ruin."* As cataloged on the [Drunken Goddess Reflux Wiki](/), true to director Fuyuki Hayashi's signature dark, psychological writing style, the narrative is not a simple binary win-or-lose affair. Depending on your drinking choices, dialogue responses to Femme Soule, exploration discoveries, and how your mortal soul is expelled, the story splinters into **seven distinct endings**.
 
 This master guide provides a full overview of all seven endings, including their narrative themes, mechanical prerequisites, key decision points, and associated Steam achievements.
 

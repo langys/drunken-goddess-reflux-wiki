@@ -1,10 +1,10 @@
 ---
-title: "Beginner Guide: Tips and Russian Roulette Mechanics"
-description: "Master Drunken Goddess Reflux with beginner tips on shot roulette, intoxication meters, ice pick resets, and surviving Hell's Pandemonium bar."
+title: "Beginner Guide: Russian Roulette Survival, Tips & Strategy"
+description: "Essential beginner guide for Drunken Goddess Reflux. Learn Russian roulette mechanics, intoxication meters, ice pick survival, and how to outdrink Femme Soule."
 hub: "guide"
 slug: "drunken-goddess-reflux-beginner-guide"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-11-25"
 image: "/images/guides/beginner-guide.webp"
 imageAlt: "Drunken Goddess Reflux Beginner Gameplay & Russian Roulette Table"
 imageCaption: "The Pandemonium mahogany table where Russian roulette shots are taken against Femme Soule."
@@ -23,7 +23,7 @@ faq:
     a: "No. Femme Soule uses demon deception cards such as Triple Multiplier and Glass Swap as the game progresses. You must counter her cheats by unlocking your own drunken barfly tricks."
 ---
 
-Entering Pandemonium, the neon-drenched subterranean tavern of Hell, presents players with a surreal blend of psychological dread and dark humor. In **Drunken Goddess Reflux**, you sit across from Femme Soule (voiced with erratic charm by Nanahira), an obsessive demon who wants nothing more than to share eternity with you—even if that eternity involves both of your souls being violently expelled across the mahogany counter. To escape Hell and reclaim your mortal life, you must understand the rules of this twisted shot-glass Russian roulette, master intoxication management, and outwit a supernatural opponent who loves you enough to kill you.
+Entering Pandemonium, the neon-drenched subterranean tavern of Hell, presents players with a surreal blend of psychological dread and dark humor. Covered extensively throughout the [Drunken Goddess Reflux Wiki](/), you sit across from Femme Soule (voiced with erratic charm by Nanahira), an obsessive demon who wants nothing more than to share eternity with you—even if that eternity involves both of your souls being violently expelled across the mahogany counter. To escape Hell and reclaim your mortal life, you must understand the rules of this twisted shot-glass Russian roulette, master intoxication management, and outwit a supernatural opponent who loves you enough to kill you.
 
 This beginner guide details everything new players need to survive their opening duels, read liquid tells, make strategic decisions under sensory impairment, and turn the demon's drunken obsession into your pathway to freedom.
 

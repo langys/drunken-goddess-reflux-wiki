@@ -1,35 +1,69 @@
 ---
-title: "Femme Soule Boss Guide: Dialogue, Tells and Counters"
-description: "Learn Femme Soule's drinking patterns, voice line tells by Nanahira, bluff counters, and how to force the demon to vomit her soul."
+title: "Femme Soule Character Wiki & Boss Guide: Tells, Lore & Counters"
+description: "Femme Soule character profile, lore, Nanahira voice tells, and boss guide. Learn the demon bartender's personality, drinking patterns, and counters."
 hub: "guide"
 slug: "drunken-goddess-reflux-femme-soule-boss-guide"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-11-25"
 image: "/images/guides/femme-soule-boss.webp"
 imageAlt: "Femme Soule Demon Boss in Drunken Goddess Reflux"
 imageCaption: "Femme Soule, the immortal demon bartender and master of Pandemonium."
 quickGuide:
   - "Femme Soule transitions through 3 behavioral phases as her Intoxication meter climbs."
-  - "Voice actress Nanahira delivers distinct pitch shifts when holding high-proof or lethal spirits."
+  - "Character designed by illustrator odyk and voiced by Japanese voice actress Nanahira."
+  - "Nanahira's vocal cadence drops into a low sultry murmur during high-proof Spiritum rounds."
   - "Femme Soule's Triple Pain card can be countered using the Sleight of Hand trick card."
-  - "Selecting affectionate dialogue options increases her tolerance but unlocks secret romance branches."
-  - "Forcing Spiritum into her cup requires baiting her into an aggressive Double Toast turn."
+  - "Affectionate dialogue options raise her tolerance while unlocking secret romance branches."
+  - "Forcing Spiritum into her cup triggers a devastating 100% demonic soul reflux."
 faq:
   - q: "What is the character name of the demon in Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK?"
     a: "The demon bartender and main heroine is named Femme Soule (ファム・サワー, also Romanized as Fam Sour or Fem Soule). She is designed by character artist odyk and voiced by Japanese singer/voice actress Nanahira."
   - q: "Who is Femme Soule in Drunken Goddess Reflux?"
-    a: "Femme Soule is the demonic barfly patron of Hell's Pandemonium bar. She challenges mortal visitors to life-or-death drinking games out of obsessive affection, seeking to bind your soul to her tavern."
+    a: "Femme Soule is the demonic barfly patron and proprietor of Hell's Pandemonium bar. She challenges mortal visitors to life-or-death drinking games out of obsessive affection, seeking to bind your soul to her tavern."
+  - q: "What is Femme Soule's personality archetype?"
+    a: "Femme Soule exhibits a classic yandere demon personality: outwardly playful, flirtatious, and teasing in early rounds, but increasingly possessive, obsessive, and emotionally volatile as her intoxication deepens."
   - q: "How can you tell if Femme Soule is bluffing?"
     a: "When Femme Soule pushes a high-proof glass across the table while claiming it is safe, her demonic horns flare with crimson embers and she avoids direct eye contact for two seconds."
   - q: "Can you defeat Femme Soule without using trick cards?"
     a: "While theoretically possible with extraordinary luck, Femme Soule plays powerful demon cards in later rounds. Countering her moves with Drunken Tricks is essential on normal and hard difficulties."
 ---
 
-In the shadowed booths of Pandemonium, your adversary is not a faceless dealer—she is **Femme Soule** (often searched as *Fam Sour* or the *Pukey Goddess character*), a liquor-soaked demoness whose fixation on your mortal soul is as deadly as it is endearing. Character designed by prominent illustrator **odyk** and brought to manic, magnetic life by celebrated voice actress **Nanahira**, Femme Soule embodies the chaotic spirit of an affectionate demon who would kill for you or kill you.
+In the shadowed booths of Pandemonium, your adversary is not a faceless dealer—she is **Femme Soule** (often searched as *Fam Sour*, *Femme Soul*, or the *Pukey Goddess character*), a liquor-soaked demoness whose fixation on your mortal soul is as deadly as it is endearing. Character designed by prominent illustrator **odyk** and brought to manic, magnetic life by celebrated voice actress **Nanahira**, Femme Soule embodies the chaotic spirit of an affectionate demon who would kill for you or kill you.
 
-Whether you know the game as *Drunken Goddess Reflux* or *PUKEY GODDESS SHOT TRICK*, Femme Soule is the central star and sole opponent of every duel.
+Whether you know the game through the [Drunken Goddess Reflux Wiki](/) or as *PUKEY GODDESS SHOT TRICK*, Femme Soule is the central star, final challenge, and sole opponent of every Russian roulette duel.
 
 To defeat her and claim your freedom, you must analyze her behavioral patterns, recognize the vocal and physical tells hidden within Nanahira's performance, counter her devastating demonic cards, and guide her Intoxication gauge past 100%.
+
+---
+
+## Femme Soule Character Profile: Demon Lore & Personality
+
+Understanding Femme Soule's psychological motivations is the key to predicting her moves across the mahogany counter.
+
+### Visual Appearance & Character Design
+Created by illustrator **odyk**, Femme Soule features a striking underworld aesthetic:
+- **Demonic Horns & Crimson Eyes**: Curved obsidian horns that glow subtly when channeling dark magic or bluffing high-proof shots.
+- **Twin-Tail Hairstyle**: Iconic white-blonde hair tied in loose twintails, disheveling as the duel intensifies and her intoxication climbs.
+- **Bartender Attire**: A tailored black waistcoat over a crisp rolled-sleeve shirt, giving her the appearance of a professional speakeasy proprietor before revealing her infernal nature.
+- **Expressive 2D/3D Animations**: Fluid facial transitions between smug superiority, blushing infatuation, and manic desperation.
+
+### Personality & Lore
+Femme Soule is the eternal barkeep of **Pandemonium**, Hell's most secluded speakeasy. Unlike cruel tormentors, her drive stems from desperate loneliness and obsessive romantic affection:
+1. **The Lonely Demoness**: Centuries of serving hollow souls left her yearning for a mortal partner with genuine spirit and resilience.
+2. **Yandere Affection**: She genuinely adores the player character. When she offers deadly 96% Spiritum, she views it not as murder, but as the only ritual capable of binding your soul to hers forever.
+3. **Emotional Volatility**: Her haughty, seductive exterior cracks under alcohol. By round three, her voice trembles with fear that you might actually defeat her and leave her alone in the dark.
+
+### Quick Facts & Canonical Attributes
+
+| Character Attribute | Canon Detail |
+| :--- | :--- |
+| **Character Name** | Femme Soule (ファム・サワー / Fam Sour) |
+| **Species / Race** | High Demon / Pandemonium Tavern Mistress |
+| **Character Designer** | odyk |
+| **Voice Actress (CV)** | Nanahira (ななひら) |
+| **Signature Drink** | [Brimstone Absinthe](/drinks/drunken-goddess-reflux-brimstone-absinthe-guide) (75% ABV) |
+| **Lethal Weakness** | Spiritum (96% ABV) combined with Sleight of Hand |
+| **Key Narrative Roles** | Main Boss, Romance Partner, Key to [All Endings](/endings/drunken-goddess-reflux-all-endings-guide) |
 
 ---
 

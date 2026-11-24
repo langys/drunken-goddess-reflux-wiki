@@ -1,10 +1,10 @@
 ---
-title: "Codes and Secret Bar Passwords (Updated Promo List)"
-description: "All active promo codes, VIP secret passwords, and redemption methods in Drunken Goddess Reflux for bonus coins and cosmetic glasses."
+title: "Drunken Goddess Reflux Codes (November 2026): Secret Passwords"
+description: "All active Drunken Goddess Reflux promo codes and secret Pandemonium passwords for November 2026. Redeem free Skull Coins, cosmetics, and safe combinations."
 hub: "codes"
 slug: "drunken-goddess-reflux-codes-and-passwords"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-11-25"
 image: "/images/guides/secret-codes.webp"
 imageAlt: "Secret Codes and Safe Passwords in Drunken Goddess Reflux"
 imageCaption: "Entering combination codes on the Pandemonium backroom brass safe."
@@ -23,7 +23,7 @@ faq:
     a: "Milestone and launch promotional codes have expiration windows tied to game patches, while secret in-game Jukebox passwords remain permanent."
 ---
 
-In **Drunken Goddess Reflux**, every advantage counts when your mortal soul is wagered over high-proof demonic liquor. Developer WHO YOU and publisher Alliance Arts have incorporated a built-in redemption system allowing players to input promotional codes and discover hidden speakeasy passwords. These codes grant bonus Skull Coins, unlock custom cosmetic shot glasses, grant stylish card sleeves, and reveal secret developer audio tracks.
+In **Drunken Goddess Reflux** ([Wiki Home](/)), every advantage counts when your mortal soul is wagered over high-proof demonic liquor. Developer WHO YOU and publisher Alliance Arts have incorporated a built-in redemption system allowing players to input promotional codes and discover hidden speakeasy passwords. These codes grant bonus Skull Coins, unlock custom cosmetic shot glasses, grant stylish card sleeves, and reveal secret developer audio tracks.
 
 This comprehensive guide tracks all active, verified codes for Drunken Goddess Reflux, details the exact redemption process, and archives expired codes.
 

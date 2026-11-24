@@ -1,10 +1,10 @@
 ---
-title: "Drink Tier List: Best Spirits and Lethal Shots Ranked"
-description: "Ranked tier list of all drinks and spirits in Drunken Goddess Reflux by proof, tactical utility, debuff severity, and lethality."
+title: "Drink Tier List: Best Liquors, Proof Ratings & Lethal Combos"
+description: "Ranked tier list of all liquors and cocktails in Drunken Goddess Reflux. Discover the best high-proof spirits, lethal combos, and Holy Water reset tools."
 hub: "drinks"
 slug: "drunken-goddess-reflux-drink-tier-list"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-11-25"
 image: "/images/guides/drink-tier-list.webp"
 imageAlt: "Drunken Goddess Reflux All Drinks Tier List"
 imageCaption: "Comprehensive tier list ranking all 18 liquors and cocktails by win rate impact."
@@ -23,7 +23,7 @@ faq:
     a: "Yes, but it requires wearing down her meter over many turns, which gives her more opportunities to draw and play dangerous demon cards."
 ---
 
-In the neon-soaked underworld speakeasy of Pandemonium, the glassware before you holds either salvation or damnation. Not all alcohol is created equal in **Drunken Goddess Reflux**: each spirit possesses distinct proof ratings, physical visual tells, status ailments, and tactical applications during shot-glass Russian roulette.
+In the neon-soaked underworld speakeasy of Pandemonium, the glassware before you holds either salvation or damnation. As tracked on the [Drunken Goddess Reflux Wiki](/), not all alcohol is created equal: each spirit possesses distinct proof ratings, physical visual tells, status ailments, and tactical applications during shot-glass Russian roulette.
 
 This comprehensive tier list evaluates every drink and spirit in the game, ranking them from S-Tier powerhouses that dictate the flow of the duel down to D-Tier traps that waste precious counter space.
 
