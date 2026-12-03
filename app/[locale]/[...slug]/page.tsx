@@ -13,7 +13,6 @@ import {
   renderMarkdown,
   validateContentCoverage,
   type GuideHub,
-  type TocItem,
 } from '@/lib/content';
 import { isReservedSlug } from '@/lib/legal';
 import { buildPageMetadata } from '@/lib/seo';
@@ -166,13 +165,6 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
       ? t(`hubs.${hub}.faqHeading`)
       : `${hubLabel} FAQ`;
 
-    const hubToc: TocItem[] = [
-      ...(overviewParagraphs.length > 0 ? [{ id: 'overview', text: overviewHeading, level: 2 }] : []),
-      ...(pillars.length > 0 ? [{ id: 'core-pillars', text: pillarsHeading, level: 2 }] : []),
-      ...(guides.length > 0 ? [{ id: 'all-guides', text: guidesHeading, level: 2 }] : []),
-      ...(faqItems.length > 0 ? [{ id: 'faq', text: faqHeading, level: 2 }] : []),
-    ];
-
     return (
       <>
         <div className="hub-grid">
@@ -211,18 +203,6 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
                 )}
               </div>
             </header>
-
-            {hubToc.length >= 2 && (
-              <div className="hub-mobile-toc">
-                <TableOfContents
-                  key={`hub-mobile-toc-${hub}`}
-                  items={hubToc}
-                  title={t('toc.title')}
-                  collapsible
-                  className="rounded-xl border border-border bg-card/60 p-4"
-                />
-              </div>
-            )}
 
             {overviewParagraphs.length > 0 && (
               <section id="overview" className="hub-section-anchor mt-8 space-y-4 rounded-2xl border border-border bg-card/50 p-6">
@@ -311,23 +291,13 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
           </div>
 
           <aside className="hub-rail" data-pagefind-ignore="">
-            <div className="hub-rail-sticky">
-              {hubToc.length >= 2 && (
-                <TableOfContents
-                  key={`hub-toc-${hub}`}
-                  items={hubToc}
-                  title={t('toc.title')}
-                  className="rounded-xl border border-border bg-card/70 p-4"
-                />
-              )}
-              <ReadingIndex
-                groups={indexGroups}
-                title={t('reading.index')}
-                currentHref={currentHubHref}
-                browseSectionLabel={t('reading.browseSection')}
-                sticky={false}
-              />
-            </div>
+            <ReadingIndex
+              groups={indexGroups}
+              title={t('reading.index')}
+              currentHref={currentHubHref}
+              browseSectionLabel={t('reading.browseSection')}
+              sticky={false}
+            />
           </aside>
         </div>
 
