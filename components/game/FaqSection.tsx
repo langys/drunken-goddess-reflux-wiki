@@ -9,15 +9,17 @@ export function FaqSection({
   items,
   heading = 'Frequently Asked Questions',
   className = 'mt-12',
+  id,
 }: {
   items: { q: string; a: string }[];
   heading?: string;
   className?: string;
+  id?: string;
 }) {
   if (!items?.length) return null;
 
   return (
-    <section className={className}>
+    <section id={id} className={id ? `${className} hub-section-anchor` : className}>
       <h2 className="mb-5 text-2xl font-bold tracking-tight">{heading}</h2>
       <div className="divide-y divide-border rounded-xl border border-border">
         {items.map((item) => (

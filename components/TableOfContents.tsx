@@ -12,9 +12,10 @@ type Props = {
   items: TocItem[];
   title: string;
   collapsible?: boolean;
+  className?: string;
 };
 
-export function TableOfContents({ items, title, collapsible = false }: Props) {
+export function TableOfContents({ items, title, collapsible = false, className }: Props) {
   const [activeId, setActiveId] = useState<string | null>(null);
   const listRef = useRef<HTMLUListElement>(null);
 
@@ -111,7 +112,7 @@ export function TableOfContents({ items, title, collapsible = false }: Props) {
     <nav
       aria-label={title}
       data-toc=""
-      className="my-8 rounded-xl border border-border bg-card/60 p-4"
+      className={className ?? 'my-8 rounded-xl border border-border bg-card/60 p-4'}
     >
       {collapsible ? (
         <details className="toc-collapse">

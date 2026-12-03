@@ -36,11 +36,11 @@ export function Callout({
 }
 
 /** Three conclusion cards. Each one is a standalone takeaway, not a paragraph. */
-export function CardGrid({ cards }: { cards: { title: string; body: string }[] }) {
+export function CardGrid({ cards, id }: { cards: { title: string; body: string }[]; id?: string }) {
   if (!cards?.length) return null;
 
   return (
-    <div className="my-8 grid gap-4 sm:grid-cols-3">
+    <div id={id} className={id ? 'my-8 grid gap-4 sm:grid-cols-3 hub-section-anchor' : 'my-8 grid gap-4 sm:grid-cols-3'}>
       {cards.map((card) => (
         <div key={card.title} className="rounded-xl border border-border bg-card p-5">
           <p className="mb-2 font-semibold text-foreground">{card.title}</p>

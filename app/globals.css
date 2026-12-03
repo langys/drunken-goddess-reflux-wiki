@@ -82,7 +82,7 @@
   * { @apply border-border; }
   body { @apply bg-background text-foreground antialiased; }
   html { scroll-behavior: smooth; }
-  .article-body h2, .article-body h3 { scroll-margin-top: calc(var(--reading-sticky-top, 72px) + 12px); }
+  .article-body h2, .article-body h3, .hub-section-anchor { scroll-margin-top: calc(var(--reading-sticky-top, 72px) + 12px); }
   html { --sponsored-banner-height: 0px; --sponsored-banner-capacity: 0px; }
   html:has(.sponsored-banner-reserve) { --sponsored-banner-capacity: calc(104px + env(safe-area-inset-bottom, 0px)); scroll-padding-bottom: var(--sponsored-banner-height); }
   html[data-ad-dock="shown"] { --sponsored-banner-height: var(--sponsored-banner-capacity); }
@@ -132,10 +132,13 @@
   .reading-index-chevron { @apply text-muted-foreground transition-transform; }
   .reading-index-group[open] .reading-index-chevron { transform: rotate(90deg); }
   .reading-index .category-title-link { @apply m-0 flex min-h-11 flex-1 items-center border-0 py-2 font-semibold text-foreground hover:text-primary; }
+  .reading-index .category-title-link[aria-current="page"] { @apply text-primary; }
   .reading-index-count { @apply rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground; }
   .reading-index-group ul { @apply space-y-1 pb-3 pl-5; }
   .reading-index-group li a { @apply block rounded-md px-2 py-1.5 text-sm leading-snug text-muted-foreground hover:bg-muted hover:text-primary; }
+  .reading-index-group li a.reading-index-silo-link { @apply font-medium text-primary; }
   .reading-index-group li a[aria-current="page"] { @apply bg-primary/10 font-semibold text-primary; }
+  .reading-index--static { position: static !important; }
   .reading-toc-rail { grid-area: toc; min-width: 0; display: none; }
   .toc-collapse summary { @apply flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 text-sm font-semibold; }
   .toc-collapse summary::-webkit-details-marker { display: none; }
@@ -187,6 +190,74 @@
   /* 84px header clearance + 20px caption + 600px creative + breathing room. */
   @media (min-width: 1360px) and (min-height: 720px) {
     .reading-ad-sticky { position: sticky; top: calc(var(--reading-sticky-top, 72px) + 12px); }
+  }
+  /* Hub page two-column / optional three-column layout with sticky right directory rail */
+  .hub-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'main' 'rail';
+    gap: 28px;
+  }
+  .hub-main {
+    grid-area: main;
+    min-width: 0;
+  }
+  .hub-rail {
+    grid-area: rail;
+    min-width: 0;
+  }
+  .hub-rail-sticky {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  .hub-mobile-toc {
+    display: block;
+    margin-top: 1.5rem;
+  }
+  @media (min-width: 1100px) {
+    .hub-grid {
+      grid-template-columns: minmax(0, 1fr) 260px;
+      grid-template-areas: 'main rail';
+      align-items: start;
+      gap: 28px;
+    }
+    .hub-mobile-toc {
+      display: none;
+    }
+    .hub-rail-sticky {
+      position: sticky;
+      top: var(--reading-sticky-top, 72px);
+      max-height: calc(100vh - var(--reading-sticky-top, 72px) - 24px - var(--sponsored-banner-capacity, 0px));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: hsl(var(--muted-foreground) / .4) transparent;
+      padding-right: 4px;
+    }
+    .hub-rail-sticky .reading-index-scroll {
+      max-height: none;
+      overflow-y: visible;
+      margin-inline-end: 0;
+      padding-inline-end: 0;
+    }
+  }
+  @media (min-width: 1360px) and (min-height: 481px) {
+    .hub-grid:has(.reading-ad-rail) {
+      grid-template-columns: 160px minmax(0, 1fr) 260px;
+      grid-template-areas: 'ad main rail';
+      gap: 28px;
+    }
+  }
+  @media (min-width: 1440px) {
+    .hub-grid {
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 32px;
+    }
+    .hub-grid:has(.reading-ad-rail) {
+      grid-template-columns: 160px minmax(0, 1fr) 280px;
+      gap: 32px;
+    }
   }
   @media (prefers-reduced-motion: reduce) {
     .toc-collapse-chevron { transition: none; }

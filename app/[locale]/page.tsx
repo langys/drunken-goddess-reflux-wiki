@@ -154,7 +154,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
 
         <aside className="home-rail">
-          <ReadingIndex groups={indexGroups} title={t('reading.index')} currentHref={prefix || '/'} />
+          <ReadingIndex
+            groups={indexGroups}
+            title={t('reading.index')}
+            currentHref={prefix || '/'}
+            browseSectionLabel={t('reading.browseSection')}
+          />
         </aside>
       </div>
 

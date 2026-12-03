@@ -42,28 +42,163 @@
     }
   },
   "hubs": {
+    "overviewTitle": "{hub} Overview",
+    "guidesTitle": "All {hub} Guides",
     "guide": {
       "label": "Guides",
-      "description": "Russian roulette survival walkthroughs, mechanics, and bar exploration."
+      "description": "Russian roulette survival walkthroughs, mechanics, and bar exploration.",
+      "overview": [
+        "Pandemonium's mahogany bar counter runs on deceptive simplicity: six to eight unlabelled shot glasses stand between you and the obsessive demon Femme Soule. Surviving requires balancing your Intoxication Gauge (0%–100%) while tracking visual glass tells such as meniscus tension, vapor, and bubbles.",
+        "Whether you are facing Round 1 for the first time or perfecting high-risk late-game bluffs, this hub compiles core Russian roulette probability rules, Ice Pick emergency resets, Femme Soule dialogue tells, and 3D bar exploration secrets."
+      ],
+      "pillars": [
+        {
+          "title": "Intoxication & Ice Pick Control",
+          "body": "Keep Intoxication below 75% early and reserve the Ice Pick solely for 85%+ emergencies to clear 3 intoxication points without sacrificing Soul Stability."
+        },
+        {
+          "title": "Reading Femme Soule's Tells",
+          "body": "Track subtle facial smirks and Nanahira's voice inflections to catch when the demon bluffs high-proof spirits or queues Triple Multiplier cards."
+        },
+        {
+          "title": "Drunken Barfly Tricks",
+          "body": "Unlock Tier 1 and Tier 2 deception cards—like Glass Swap and False Toast—as your blood-alcohol level rises to turn forced shots back across the bar."
+        }
+      ],
+      "faqHeading": "Guides & Survival FAQ",
+      "faqItems": [
+        {
+          "q": "How do you survive early rounds in Drunken Goddess Reflux?",
+          "a": "Inspect each glass for meniscus bubbles and subtle vapor before drinking, use 0% Void Tonic shots to cycle turns safely, and save your deception cards for lethal high-proof rounds."
+        },
+        {
+          "q": "When should you use the Ice Pick emergency reset?",
+          "a": "Only use the Ice Pick when your Intoxication Gauge reaches 85% or higher before an unavoidable shot. It removes 3 intoxication points at the cost of slight hand tremor and Soul Stability."
+        },
+        {
+          "q": "What can you discover while exploring Pandemonium Bar?",
+          "a": "Between drinking duels, 3D exploration reveals lore notes, secret cocktail recipe hints, contraband resets, and numerical keypad passwords for the Neon Jukebox."
+        }
+      ]
     },
     "drinks": {
       "label": "Drinks",
-      "description": "Alcohol proof ratings, Spiritum mechanics, tricks, and drink tier lists."
+      "description": "Alcohol proof ratings, Spiritum mechanics, tricks, and drink tier lists.",
+      "overview": [
+        "Every beverage poured at Pandemonium carries a distinct ABV proof rating, visual signature, and status modifier. Understanding the gap between harmless 0% Void Tonic turn-cyclers and lethal 96% Spiritum finishers dictates who expels their soul first.",
+        "Browse the complete Drink Tier List, lethal Spiritum spawn rates, Brimstone Absinthe sensory trade-offs, underground cocktail recipes, and contraband Holy Water spawn locations."
+      ],
+      "pillars": [
+        {
+          "title": "S-Tier Finishers & Resets",
+          "body": "Spiritum (96% ABV) ends rounds instantly when forced on Femme Soule, while Holy Water Contraband offers a 0% ABV emergency purge."
+        },
+        {
+          "title": "High-Risk Sensory Spirits",
+          "body": "A-Tier pours like Brimstone Absinthe (75%) and Infernal Mezcal (65%) trade heavy intoxication spikes for powerful sensory reveal cues."
+        },
+        {
+          "title": "Turn-Cycling & Mixology",
+          "body": "Low-ABV lagers and tonics preserve meter headroom, while intermission mixology unlocks hidden drinks tied directly to secret ending branches."
+        }
+      ],
+      "faqHeading": "Drinks & Tier List FAQ",
+      "faqItems": [
+        {
+          "q": "What is the deadliest drink in Drunken Goddess Reflux?",
+          "a": "Spiritum (96% ABV) is the highest-lethality spirit on the counter, capable of pushing either contestant straight past the 100% Reflux Threshold in critical rounds."
+        },
+        {
+          "q": "Does Holy Water Contraband hurt your Intoxication meter?",
+          "a": "No. Holy Water is a 0% ABV contraband reset tool that purges accumulated intoxication when discovered and deployed at the right turn."
+        },
+        {
+          "q": "How do cocktail recipes affect gameplay outside duels?",
+          "a": "Combining discovered underworld ingredients during 3D bar intermissions unlocks custom brews, lore triggers, and secret routes such as the Hell Bartender ending."
+        }
+      ]
     },
     "endings": {
       "label": "Endings",
-      "description": "Walkthroughs for all seven flavors of ruin and the true escape ending."
+      "description": "Walkthroughs for all seven flavors of ruin and the true escape ending.",
+      "overview": [
+        "Director Fuyuki Hayashi built Drunken Goddess Reflux around seven branching resolutions known as the Seven Flavors of Ruin. Every glass pushed across the bar, every Ice Pick stab, and every intermission dialogue line steers your mortal contract.",
+        "Use this hub to map out Reclaimed Dawn (Ending 1), romantic and horror bad endings like Eternal Pour and Demon's Cocktail, plus secret branches including New Hell Bartender and Mutual Reflux."
+      ],
+      "pillars": [
+        {
+          "title": "Ending 1: Reclaimed Dawn",
+          "body": "Force Femme Soule into soul reflux by Round 3 while keeping Soul Stability above 20% and choosing defiant dialogue lines to unlock the elevator home."
+        },
+        {
+          "title": "Secret Career & Mutual Branches",
+          "body": "Mix the Forbidden Elixir after finding 4 logs for the New Hell Bartender ending, or synchronize 100% intoxication on the same turn for Mutual Reflux."
+        },
+        {
+          "title": "Zero Save-Loss Gallery Tracking",
+          "body": "Reaching any loss or tragic ending records its card and achievement permanently without deleting your save, letting you jump back with shortcut tokens."
+        }
+      ],
+      "faqHeading": "Endings & Story Routes FAQ",
+      "faqItems": [
+        {
+          "q": "How many endings are in Drunken Goddess Reflux?",
+          "a": "There are seven distinct endings—the Seven Flavors of Ruin—including one canonical victory (Reclaimed Dawn) and six tragic, romantic, or secret outcomes."
+        },
+        {
+          "q": "Which ending is the hardest to trigger?",
+          "a": "Mutual Reflux is the tightest execution challenge because both you and Femme Soule must hit 100% Intoxication on the exact same turn."
+        },
+        {
+          "q": "Do bad endings lock you out of pursuing the True Ending?",
+          "a": "No. Every ending unlocks in the gallery and carries progression forward cleanly so you can hunt all 7 routes on the same save."
+        }
+      ]
     },
     "codes": {
       "label": "Codes",
-      "description": "Secret bar passwords, promo codes, achievements, and release details."
+      "description": "Secret bar passwords, promo codes, achievements, and release details.",
+      "overview": [
+        "Stay prepared for launch and 100% completion with verified in-game promo codes, Pandemonium Neon Jukebox numeric passwords, full Steam Achievement checklists, and official release specifications.",
+        "All platform info, Steam Deck settings, PC controls, and credits for the viral 'DEMON'S SHOT' theme song by Aiobahn +81, DEMONDICE, and Nanahira are verified directly against official Alliance Arts and WHO YOU updates."
+      ],
+      "pillars": [
+        {
+          "title": "Promo Codes & Jukebox Pins",
+          "body": "Redeem active codes like PANDEMONIUM2026 and enter numeric Jukebox passwords (such as 1-9-9-4) for Skull Coins, cosmetics, and hidden tracks."
+        },
+        {
+          "title": "Steam Launch & PC Specs",
+          "body": "Scheduled for PC via Steam on December 8, 2026 (App ID 4150720), published by Alliance Arts with full controller, keybind, and handheld support details."
+        },
+        {
+          "title": "OST & 100% Achievements",
+          "body": "Check tracklist credits for Aiobahn +81 and DEMONDICE alongside missable-free achievement unlock conditions across all seven ending routes."
+        }
+      ],
+      "faqHeading": "Codes, Release & Specs FAQ",
+      "faqItems": [
+        {
+          "q": "Where do you enter promo codes and passwords?",
+          "a": "Redeem promo codes via Pause Menu -> Settings & System -> Promo Code (or at the bar cash register), and enter 4-digit numerical passwords on the Neon Jukebox keypad."
+        },
+        {
+          "q": "When is Drunken Goddess Reflux releasing on Steam?",
+          "a": "The Steam launch (App ID 4150720) is scheduled for December 8, 2026, with expected pricing around $9.99 – $14.99 USD."
+        },
+        {
+          "q": "Are promo codes required to clear the main game?",
+          "a": "No. Promo codes unlock bonus Skull Coins, cosmetic shot glasses, card sleeves, and Jukebox audio tracks rather than gameplay cheat modifiers."
+        }
+      ]
     }
   },
   "toc": {
-    "title": "Table of Contents"
+    "title": "On This Page"
   },
   "reading": {
-    "index": "Wiki navigation",
+    "index": "Explore the Wiki",
+    "browseSection": "Browse this section →",
     "hub": "Hub",
     "previous": "Previous",
     "next": "Next",
@@ -81,7 +216,13 @@
     "viewAll": "View all search results"
   },
   "hub": {
-    "empty": "No guides published in this section yet. Check back shortly."
+    "empty": "No guides published in this section yet. Check back shortly.",
+    "siloBadge": "Knowledge Silo",
+    "pillarsTitle": "Core Systems",
+    "verified": "Verified",
+    "readGuide": "Read Guide",
+    "guidesCount": "{count} Verified Guides",
+    "officialStatus": "Steam App {appId} Verified"
   },
   "video": {
     "play": "Play {title}",

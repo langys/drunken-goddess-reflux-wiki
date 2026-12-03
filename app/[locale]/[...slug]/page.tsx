@@ -13,6 +13,7 @@ import {
   renderMarkdown,
   validateContentCoverage,
   type GuideHub,
+  type TocItem,
 } from '@/lib/content';
 import { isReservedSlug } from '@/lib/legal';
 import { buildPageMetadata } from '@/lib/seo';
@@ -25,7 +26,7 @@ import { ArticlePagination } from '@/components/ArticlePagination';
 import { Callout, CardGrid } from '@/components/game/Callout';
 import { FaqSection } from '@/components/game/FaqSection';
 import { RelatedGuides } from '@/components/RelatedGuides';
-import { GuideThumb, guideImage, hasCompleteGuideImages } from '@/components/Hero';
+import { GuideThumb, guideImage } from '@/components/Hero';
 import { SponsoredBanner } from '@/components/ads/SponsoredBanner';
 import { ReadingAdRail } from '@/components/ads/ReadingAdRail';
 import { TrailerEmbed } from '@/components/TrailerEmbed';
@@ -40,6 +41,23 @@ function resolveHub(segment: string): HubKey | null {
       (key) => siteConfig.hubs[key].href.replace(/^\//, '') === segment,
     ) ?? null
   );
+}
+
+/** Builds sidebar directory groups for hubs that have published guides in this locale. */
+function buildIndexGroups(
+  locale: string,
+  activeHub: HubKey,
+  t: Awaited<ReturnType<typeof getTranslations>>,
+): IndexGroup[] {
+  const prefix = locale === siteConfig.defaultLocale ? '' : `/${locale}`;
+  return (Object.keys(siteConfig.hubs) as HubKey[])
+    .map((key) => ({
+      label: t.has(`hubs.${key}.label`) ? t(`hubs.${key}.label`) : siteConfig.hubs[key].label,
+      href: `${prefix}${siteConfig.hubs[key].href}`,
+      active: key === activeHub,
+      guides: getGuidesByHub(locale, key).map((item) => ({ title: item.title, href: item.href })),
+    }))
+    .filter((group) => group.guides.length > 0);
 }
 
 /**
@@ -121,10 +139,13 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
     const hub = resolveHub(slug[0]);
     if (!hub) notFound();
     const meta = siteConfig.hubs[hub];
+    const prefix = locale === siteConfig.defaultLocale ? '' : `/${locale}`;
     const hubLabel = t.has(`hubs.${hub}.label`) ? t(`hubs.${hub}.label`) : meta.label;
     const hubDesc = t.has(`hubs.${hub}.description`) ? t(`hubs.${hub}.description`) : meta.description;
     const guides = getGuidesByHub(locale, hub as GuideHub);
-    const showGuideImages = hasCompleteGuideImages(guides);
+    const indexGroups = buildIndexGroups(locale, hub, t);
+    const currentHubHref = `${prefix}${meta.href}`;
+    const steamAppId = siteConfig.external.store?.match(/\/app\/(\d+)/)?.[1];
 
     const hasOverview = t.has(`hubs.${hub}.overview`);
     const overviewParagraphs: string[] = hasOverview ? (t.raw(`hubs.${hub}.overview`) as string[]) : [];
@@ -135,6 +156,9 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
     const overviewHeading = t.has('hubs.overviewTitle')
       ? t('hubs.overviewTitle', { hub: hubLabel })
       : `${hubLabel} Overview`;
+    const pillarsHeading = t.has('hub.pillarsTitle')
+      ? t('hub.pillarsTitle')
+      : 'Core Systems';
     const guidesHeading = t.has('hubs.guidesTitle')
       ? t('hubs.guidesTitle', { hub: hubLabel })
       : `All ${hubLabel} Guides`;
@@ -142,24 +166,66 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
       ? t(`hubs.${hub}.faqHeading`)
       : `${hubLabel} FAQ`;
 
+    const hubToc: TocItem[] = [
+      ...(overviewParagraphs.length > 0 ? [{ id: 'overview', text: overviewHeading, level: 2 }] : []),
+      ...(pillars.length > 0 ? [{ id: 'core-pillars', text: pillarsHeading, level: 2 }] : []),
+      ...(guides.length > 0 ? [{ id: 'all-guides', text: guidesHeading, level: 2 }] : []),
+      ...(faqItems.length > 0 ? [{ id: 'faq', text: faqHeading, level: 2 }] : []),
+    ];
+
     return (
       <>
-        <Breadcrumbs
-          locale={locale}
-          items={[
-            { name: `${siteConfig.name} Wiki`, url: '/' },
-            { name: hubLabel, url: meta.href },
-          ]}
-        />
-        <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-          {siteConfig.name} {hubLabel}
-        </h1>
-        <p className="mt-3 text-lg text-muted-foreground">{hubDesc}</p>
+        <div className="hub-grid">
+          {guides.length > 0 && <ReadingAdRail key={`hub-ad-${locale}-${hub}`} />}
 
-        <div className="listing-ad-grid">
-          <div>
+          <div className="hub-main">
+            <Breadcrumbs
+              locale={locale}
+              items={[
+                { name: `${siteConfig.name} Wiki`, url: '/' },
+                { name: hubLabel, url: meta.href },
+              ]}
+            />
+
+            <header className="mt-2 border-b border-border/70 pb-8">
+              <div className="inline-flex items-center rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
+                {t.has('hub.siloBadge') ? t('hub.siloBadge') : 'Knowledge Silo'}
+              </div>
+              <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+                {siteConfig.name} {hubLabel}
+              </h1>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+                {hubDesc}
+              </p>
+              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+                <span className="font-medium text-foreground">
+                  {t.has('hub.guidesCount') ? t('hub.guidesCount', { count: guides.length }) : `${guides.length} Verified Guides`}
+                </span>
+                {steamAppId && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>
+                      {t.has('hub.officialStatus') ? t('hub.officialStatus', { appId: steamAppId }) : `Steam App ${steamAppId} Verified`}
+                    </span>
+                  </>
+                )}
+              </div>
+            </header>
+
+            {hubToc.length >= 2 && (
+              <div className="hub-mobile-toc">
+                <TableOfContents
+                  key={`hub-mobile-toc-${hub}`}
+                  items={hubToc}
+                  title={t('toc.title')}
+                  collapsible
+                  className="rounded-xl border border-border bg-card/60 p-4"
+                />
+              </div>
+            )}
+
             {overviewParagraphs.length > 0 && (
-              <section className="mt-8 space-y-4 rounded-xl border border-border bg-card/40 p-6">
+              <section id="overview" className="hub-section-anchor mt-8 space-y-4 rounded-2xl border border-border bg-card/50 p-6">
                 <h2 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
                   {overviewHeading}
                 </h2>
@@ -171,28 +237,57 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
               </section>
             )}
 
-            {pillars.length > 0 && <CardGrid cards={pillars} />}
+            {pillars.length > 0 && (
+              <section id="core-pillars" className="hub-section-anchor mt-10">
+                <h2 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+                  {pillarsHeading}
+                </h2>
+                <CardGrid cards={pillars} />
+              </section>
+            )}
 
-            <section className="mt-10" data-sponsored-trigger="">
-              <h2 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl mb-4">
+            <section id="all-guides" className="hub-section-anchor mt-10" data-sponsored-trigger="">
+              <h2 className="mb-5 text-xl font-bold tracking-tight text-foreground sm:text-2xl">
                 {guidesHeading}
               </h2>
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
                 {guides.map((guide) => (
                   <Link
                     key={guide.slug}
                     href={guide.href}
-                    className="group overflow-hidden rounded-xl border border-border transition hover:border-primary/60 hover:bg-muted/50"
+                    className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card/60 transition hover:border-primary/60 hover:bg-card"
                   >
-                    <GuideThumb src={guideImage(guide.image, guide.slug)} alt={guide.title} />
-                    <span className="block p-5">
-                      <span className="block font-medium leading-snug group-hover:text-primary">
-                        {guide.title}
+                    <div className="relative overflow-hidden">
+                      <GuideThumb src={guideImage(guide.image, guide.slug)} alt={guide.title} className="rounded-none" />
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-card via-card/10 to-transparent"
+                      />
+                      <span className="absolute bottom-2.5 left-3 rounded border border-border/80 bg-background/85 px-2 py-0.5 text-[11px] font-semibold text-primary backdrop-blur-sm">
+                        {hubLabel}
                       </span>
-                      <span className="mt-2 line-clamp-3 text-sm text-muted-foreground">
-                        {guide.description}
+                    </div>
+                    <span className="flex flex-1 flex-col justify-between p-5">
+                      <span>
+                        <span className="mb-2 flex items-center justify-between text-xs text-muted-foreground">
+                          <time dateTime={guide.modified ?? guide.published}>
+                            {formatDate(guide.modified ?? guide.published, locale)}
+                          </time>
+                          <span className="font-semibold text-primary">
+                            {t.has('hub.verified') ? t('hub.verified') : 'Verified'}
+                          </span>
+                        </span>
+                        <span className="block text-base font-bold leading-snug text-foreground transition group-hover:text-primary">
+                          {guide.title}
+                        </span>
+                        <span className="mt-2 line-clamp-3 block text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                          {guide.description}
+                        </span>
                       </span>
-                      <span className="mt-3 block text-xs text-muted-foreground">{guide.published}</span>
+                      <span className="mt-4 flex items-center border-t border-border/60 pt-3 text-xs font-semibold text-primary">
+                        <span>{t.has('hub.readGuide') ? t('hub.readGuide') : 'Read Guide'}</span>
+                        <span aria-hidden="true" className="ml-1 transition-transform group-hover:translate-x-1">→</span>
+                      </span>
                     </span>
                   </Link>
                 ))}
@@ -207,13 +302,33 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
 
             {faqItems.length > 0 && (
               <FaqSection
+                id="faq"
                 items={faqItems}
                 heading={faqHeading}
                 className="mt-12"
               />
             )}
           </div>
-          {guides.length > 0 && <ReadingAdRail key={`hub-ad-${locale}-${hub}`} />}
+
+          <aside className="hub-rail" data-pagefind-ignore="">
+            <div className="hub-rail-sticky">
+              {hubToc.length >= 2 && (
+                <TableOfContents
+                  key={`hub-toc-${hub}`}
+                  items={hubToc}
+                  title={t('toc.title')}
+                  className="rounded-xl border border-border bg-card/70 p-4"
+                />
+              )}
+              <ReadingIndex
+                groups={indexGroups}
+                title={t('reading.index')}
+                currentHref={currentHubHref}
+                browseSectionLabel={t('reading.browseSection')}
+                sticky={false}
+              />
+            </div>
+          </aside>
         </div>
 
         {guides.length > 0 && <SponsoredBanner key={`hub-${locale}-${hub}`} />}
@@ -258,16 +373,7 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
   const sameHub = getGuidesByHub(locale, guide.hub);
   // Only hubs that publish something in this locale appear in the index; an
   // empty group would link readers to a section with no articles.
-  const indexGroups: IndexGroup[] = (Object.keys(siteConfig.hubs) as HubKey[])
-    .map((key) => ({
-      key,
-      label: t.has(`hubs.${key}.label`) ? t(`hubs.${key}.label`) : siteConfig.hubs[key].label,
-      href: `${prefix}${siteConfig.hubs[key].href}`,
-      active: key === guide.hub,
-      guides: getGuidesByHub(locale, key).map((item) => ({ title: item.title, href: item.href })),
-    }))
-    .filter((group) => group.guides.length > 0)
-    .map(({ key: _key, ...group }) => group);
+  const indexGroups = buildIndexGroups(locale, guide.hub, t);
 
   return (
     <>
@@ -373,7 +479,14 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
       />
 
     </div>
-    <aside className="reading-index-rail"><ReadingIndex groups={indexGroups} title={t('reading.index')} currentHref={guide.href} /></aside>
+    <aside className="reading-index-rail">
+      <ReadingIndex
+        groups={indexGroups}
+        title={t('reading.index')}
+        currentHref={guide.href}
+        browseSectionLabel={t('reading.browseSection')}
+      />
+    </aside>
     </article>
     <SponsoredBanner key={guide.href} />
     </>
