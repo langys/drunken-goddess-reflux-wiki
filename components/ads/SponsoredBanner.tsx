@@ -55,7 +55,7 @@ export function SponsoredBanner() {
     const update = () => {
       frame = 0;
       const target = document.querySelector('.reading-article .article-body h2, [data-sponsored-trigger]');
-      const fits = window.innerWidth >= 320 && window.innerWidth < 1360 && window.innerHeight > 480;
+      const fits = window.innerWidth >= 320 && window.innerWidth < 1024 && window.innerHeight > 480;
       const remainingScroll = document.documentElement.scrollHeight - window.innerHeight;
       const reading = remainingScroll < 240 || window.scrollY >= 240;
       // Computed CSS height includes safe-area insets, even on this hidden marker.

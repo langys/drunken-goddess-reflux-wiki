@@ -13,6 +13,8 @@ import { Hero, GuideThumb, guideImage, type HeroShortcut } from '@/components/He
 import { TrailerEmbed } from '@/components/TrailerEmbed';
 import { ReadingIndex, type IndexGroup } from '@/components/ReadingIndex';
 import { HomeModuleHeader } from '@/components/home/HomeModuleHeader';
+import { ListingAd } from '@/components/ads/ListingAd';
+import { ReadingAdRail } from '@/components/ads/ReadingAdRail';
 import { SponsoredBanner } from '@/components/ads/SponsoredBanner';
 
 /** Only locales with real content are prerendered — see localesWithContent(). */
@@ -72,6 +74,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <Hero locale={locale} hubs={hubKeys} featuredGuides={featuredGuides} />
 
       <div className="home-layout">
+        <ReadingAdRail key={`home-rail-${locale}`} />
         <div className="home-content">
           {/* Latest updates: freshness signal, and it surfaces new pages to crawlers */}
           {updates.length > 0 && (
@@ -95,6 +98,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </div>
             </section>
           )}
+
+          <ListingAd className="my-8" />
 
           {/* One summary block per hub. The header carries the section scope and
               the only "view all" link, so the cards stay about individual reads. */}

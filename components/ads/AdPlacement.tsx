@@ -42,7 +42,7 @@ export function AdPlacement({
       {showLabel && <span className="ad-sponsored-label">{t('sponsored')}</span>}
       <div
         ref={host}
-        className={`ad-frame-container ${className}`}
+        className={`ad-frame-container ${size ? 'rounded-md bg-background/50 ring-1 ring-inset ring-border/35' : ''} ${className}`}
         aria-label={t('sponsored')}
         data-ad-placement={placement.key}
         data-ad-format={size ? 'banner' : 'native'}

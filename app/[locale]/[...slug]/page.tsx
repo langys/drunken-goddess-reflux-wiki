@@ -26,6 +26,7 @@ import { Callout, CardGrid } from '@/components/game/Callout';
 import { FaqSection } from '@/components/game/FaqSection';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { GuideThumb, guideImage } from '@/components/Hero';
+import { ListingAd } from '@/components/ads/ListingAd';
 import { SponsoredBanner } from '@/components/ads/SponsoredBanner';
 import { ReadingAdRail } from '@/components/ads/ReadingAdRail';
 import { TrailerEmbed } from '@/components/TrailerEmbed';
@@ -226,6 +227,8 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
               </section>
             )}
 
+            {guides.length > 0 && <ListingAd className="mt-8" />}
+
             <section id="all-guides" className="hub-section-anchor mt-10" data-sponsored-trigger="">
               <h2 className="mb-5 text-xl font-bold tracking-tight text-foreground sm:text-2xl">
                 {guidesHeading}
@@ -405,6 +408,8 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
       {guide.quickGuide && <QuickGuide items={guide.quickGuide} heading={t('common.quickGuide')} />}
 
       <div className="reading-mobile-toc"><TableOfContents key={guide.href} items={toc} title={t('toc.title')} collapsible /></div>
+
+      <ListingAd className="my-8" />
 
       <div className="article-body mt-8">
         {articleParts.map((part, index) => part.type === 'html'

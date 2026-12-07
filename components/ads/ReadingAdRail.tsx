@@ -15,9 +15,11 @@ export function ReadingAdRail({ fixed = false }: { fixed?: boolean }) {
   return (
     <aside className={fixed ? 'reading-ad-rail reading-ad-rail--fixed' : 'reading-ad-rail'} data-ad-rail="">
       <div className="reading-ad-sticky">
-        {live
-          ? <AdPlacement placement={placement} size={{ width: 160, height: 600 }} />
-          : <AdPreview width={160} height={600} name="rail" />}
+        <div className="ad-rail-card">
+          {live
+            ? <AdPlacement placement={placement} size={{ width: 160, height: 600 }} />
+            : <AdPreview width={160} height={600} name="rail" />}
+        </div>
       </div>
     </aside>
   );
