@@ -16,10 +16,28 @@
     "faqHeading": "Frequently Asked Questions"
   },
   "hero": {
-    "tagline": "Drunken Goddess Reflux Guides, Walkthroughs & Strategies",
+    "launchBadge": "Steam Release Dec 8, 2026 · App 4150720",
+    "tagline": "Russian roulette tactics, all 18 alcohol proof tiers, 7 endings & secret Pandemonium bar codes.",
     "description": "Comprehensive guides, tier lists, and mechanics for Drunken Goddess Reflux.",
     "primaryCta": "Beginner Guide",
-    "secondaryCta": "Tier List"
+    "secondaryCta": "Tier List",
+    "showcaseCaption": "Pandemonium Bar · WHO YOU / Alliance Arts",
+    "showcaseMeta": "7 Endings · 18 Drinks",
+    "jumpHeading": "Jump into a guide",
+    "allGuides": "All guides",
+    "popularLabel": "Popular:",
+    "featuredDescriptions": {
+      "beginner": "Shot roulette rules & early tells",
+      "drinks": "Proof ratings & Spiritum 96% tips",
+      "endings": "All seven flavors of ruin routes",
+      "codes": "Promo codes & jukebox pins"
+    },
+    "quickTopics": {
+      "femmeSoule": "Femme Soule Boss",
+      "spiritum": "Spiritum 96% Shot",
+      "icePick": "Ice Pick Reset",
+      "roulette": "Roulette Odds"
+    }
   },
   "home": {
     "startHere": "Start here",
