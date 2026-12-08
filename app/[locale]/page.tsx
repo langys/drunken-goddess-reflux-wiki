@@ -56,9 +56,34 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     const configured = siteConfig.home.featuredGuides.find((entry) => entry.key === key);
     const guide = configured && guides.find((entry) => entry.slug === configured.slug);
     return guide
-      ? [{ label: t(`home.featuredGuides.${key}`), href: guide.href }]
+      ? [
+          {
+            label: t(`home.featuredGuides.${key}`),
+            description: t.has(`hero.featuredDescriptions.${key}`)
+              ? t(`hero.featuredDescriptions.${key}`)
+              : undefined,
+            href: guide.href,
+          },
+        ]
       : [];
   });
+  const quickTopics: HeroShortcut[] = ((siteConfig.home as any).quickTopics ?? []).flatMap(
+    (entry: { key: string; slug: string }) => {
+      const guide = guides.find((item) => item.slug === entry.slug);
+      return guide
+        ? [
+            {
+              label: t.has(`hero.quickTopics.${entry.key}`)
+                ? t(`hero.quickTopics.${entry.key}`)
+                : guide.title,
+              href: guide.href,
+            },
+          ]
+        : [];
+    },
+  );
+  const launchSlug = (siteConfig.home as any).launchLinkSlug as string | undefined;
+  const launchHref = launchSlug ? guides.find((item) => item.slug === launchSlug)?.href : undefined;
   const indexGroups: IndexGroup[] = hubKeys.map((key) => ({
     label: hubLabel(key),
     href: hubHref(key),
@@ -71,7 +96,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     <>
       <HomeSchema locale={locale} />
 
-      <Hero locale={locale} hubs={hubKeys} featuredGuides={featuredGuides} />
+      <Hero
+        locale={locale}
+        hubs={hubKeys}
+        featuredGuides={featuredGuides}
+        quickTopics={quickTopics}
+        launchHref={launchHref}
+      />
 
       <div className="home-layout">
         <ReadingAdRail key={`home-rail-${locale}`} />

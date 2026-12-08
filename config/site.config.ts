@@ -27,7 +27,7 @@ export const siteConfig = {
   /** HSL triplet. Change per site so a portfolio does not share one visual fingerprint. */
   themeColor: '347 77% 50%',
   themeColorHex: '#e11d48',
-  heroImage: '/images/hero.webp',
+  heroImage: '/images/media/official-785d87248d6e93a2.jpg',
   twitter: '@AllianceArtsJP',
 
   // ------------------------------------------------------------------ locales
@@ -71,6 +71,13 @@ export const siteConfig = {
       { key: 'endings', slug: 'drunken-goddess-reflux-all-endings-guide' },
       { key: 'codes', slug: 'drunken-goddess-reflux-codes-and-passwords' },
     ],
+    quickTopics: [
+      { key: 'femmeSoule', slug: 'drunken-goddess-reflux-femme-soule-boss-guide' },
+      { key: 'spiritum', slug: 'drunken-goddess-reflux-spiritum-lethal-shot-guide' },
+      { key: 'icePick', slug: 'drunken-goddess-reflux-intoxication-ice-pick-guide' },
+      { key: 'roulette', slug: 'drunken-goddess-reflux-russian-roulette-mechanics' },
+    ],
+    launchLinkSlug: 'drunken-goddess-reflux-release-date-platforms-specs',
     featuredGuideOrderByLocale: {} as Record<string, string[]>,
   },
 
