@@ -92,20 +92,22 @@ export const siteConfig = {
      *  Visible units are Adsterra, which approves instantly. */
     adsenseClient: 'ca-pub-7733402184034568',
     adsterra: {
+      /* Verified keys from Adsterra Get Code (website 6261218, drunkengoddessreflux.quest, Approved).
+         Placement IDs: leaderboard 32720162, rail 32720160, dock 32720161. */
       leaderboard: {
-        enabled: false,
-        key: '0',
-        scriptUrl: '',
+        enabled: true,
+        key: 'ab8cf5a061aebccd457b6b3d011ce768', // 728x90_1 (32720162)
+        scriptUrl: 'https://bauval.org/22/ab8cf5a061aebccd457b6b3d011ce768',
       },
       rail: {
-        enabled: false,
-        key: '0',
-        scriptUrl: '',
+        enabled: true,
+        key: 'f92dc786875339a683899cde0bec6f90', // 160x600_1 (32720160)
+        scriptUrl: 'https://bauval.org/22/f92dc786875339a683899cde0bec6f90',
       },
       dock: {
-        enabled: false,
-        key: '0',
-        scriptUrl: '',
+        enabled: true,
+        key: '79f3a3fcadcacb6e84c282fb1217f223', // 320x50_1 (32720161)
+        scriptUrl: 'https://bauval.org/22/79f3a3fcadcacb6e84c282fb1217f223',
       },
     },
   },

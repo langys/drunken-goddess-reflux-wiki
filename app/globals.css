@@ -92,8 +92,19 @@
   .site-content { @apply relative mx-auto w-full px-4; max-width: 1400px; }
   .site-main { @apply min-w-0 py-8; }
   .ad-placement { margin-inline: auto; }
-  .ad-sponsored-label { @apply mb-1 block text-xs font-medium tracking-wide text-muted-foreground; }
+  .ad-sponsored-label { @apply mb-2 block text-center text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground/75; }
   .ad-frame-container { margin-inline: auto; background: transparent; color-scheme: dark; display: flex; flex-direction: column; align-items: center; }
+  .ad-size-container { container-type: inline-size; width: 100%; }
+  .listing-ad-wide { display: flex; justify-content: center; width: 100%; }
+  .ad-slot-card { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; border-radius: 0.75rem; border: 1px solid hsl(var(--border) / 0.75); background: hsl(var(--card) / 0.45); padding: 0.75rem 0.375rem 0.9rem; }
+  .ad-rail-card { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 180px; border-radius: 0.75rem; border: 1px solid hsl(var(--border) / 0.75); background: hsl(var(--card) / 0.45); padding: 0.625rem 0.5rem 0.75rem; }
+  @container (max-width: 727px) {
+    .listing-ad-wide { display: none; }
+  }
+  /* Keep leaderboard strictly desktop-only (>=1024px) so it never crowds the <1024px mobile dock. */
+  @media (max-width: 1023px) {
+    .listing-ad-wide { display: none; }
+  }
   .sponsored-banner { position: fixed; inset: auto 0 0; z-index: 20; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid hsl(var(--border)); background: hsl(var(--background)); box-shadow: 0 -6px 20px hsl(var(--foreground) / .04); }
   .sponsored-banner[hidden] { display: none; }
   /* Hidden sizing probe: keep `hidden`; this is never document-flow space. */
@@ -151,7 +162,7 @@
   .article-pagination-card { @apply flex min-h-24 flex-col justify-center gap-2 rounded-xl border border-border bg-card p-4 hover:border-primary/50 hover:bg-muted/40; }
   .article-pagination-card span { @apply text-xs uppercase tracking-wider text-muted-foreground; }
   .article-pagination-card strong { @apply text-sm leading-snug; }
-  @media (min-width: 1360px), (max-height: 480px), (max-width: 319px) {
+  @media (min-width: 1024px), (max-height: 480px), (max-width: 319px) {
     html:has(.sponsored-banner-reserve) { --sponsored-banner-capacity: 0px; }
     .sponsored-banner { display: none; }
   }
@@ -177,18 +188,22 @@
     .reading-grid { grid-template-columns: minmax(0, 1fr) 240px; gap: 28px; }
     .reading-grid:has(.reading-toc-rail) { grid-template-columns: 224px minmax(0, 1fr) 240px; }
   }
-  @media (min-width: 1360px) and (min-height: 481px) {
+  @media (min-width: 1280px) and (min-height: 481px) {
     .site-content:has(.reading-ad-rail) { max-width: 1600px; }
+    .site-content:has(.reading-ad-rail) .home-hero-frame { max-width: 1600px; }
     /* Older selector engines must not expose a rail without its grid layout. */
-    @supports selector(:has(*)) { .reading-ad-rail { display: block; } }
-    .reading-grid:has(.reading-ad-rail) { grid-template-columns: 160px minmax(640px, 780px) 224px; grid-template-areas: 'ad header header' 'ad article index'; gap: 24px; justify-content: center; }
-    .reading-grid:has(.reading-ad-rail):has(.reading-toc-rail) { grid-template-columns: 160px 208px minmax(640px, 780px) 224px; grid-template-areas: 'ad header header header' 'ad toc article index'; }
-    .listing-ad-grid:has(.reading-ad-rail) { display: grid; grid-template-columns: minmax(0, 1fr) 160px; grid-template-areas: 'content ad'; gap: 32px; margin-top: 32px; }
+    @supports selector(:has(*)) { .reading-ad-rail { display: block; align-self: stretch; } }
+    .reading-grid:has(.reading-ad-rail) { grid-template-columns: 180px minmax(560px, 780px) 208px; grid-template-areas: 'ad header header' 'ad article index'; gap: 20px; justify-content: center; }
+    .reading-grid:has(.reading-ad-rail):has(.reading-toc-rail) { grid-template-columns: 180px 188px minmax(560px, 780px) 208px; grid-template-areas: 'ad header header header' 'ad toc article index'; }
+    .listing-ad-grid:has(.reading-ad-rail) { display: grid; grid-template-columns: minmax(0, 1fr) 180px; grid-template-areas: 'content ad'; gap: 32px; margin-top: 32px; }
     .listing-ad-grid:has(.reading-ad-rail) > div { grid-area: content; min-width: 0; }
     .listing-ad-grid:has(.reading-ad-rail) > div > .mt-8 { margin-top: 0; }
+    .home-layout:has(.reading-ad-rail) { grid-template-columns: 180px minmax(0, 1fr) 232px; grid-template-areas: 'ad content index'; align-items: stretch; gap: 24px; }
+    .home-layout:has(.reading-ad-rail) .home-content { grid-area: content; }
+    .home-layout:has(.reading-ad-rail) .home-rail { grid-area: index; align-self: start; }
   }
-  /* 84px header clearance + 20px caption + 600px creative + breathing room. */
-  @media (min-width: 1360px) and (min-height: 720px) {
+  /* 72px header clearance + 12px gap + sticky left rail card. */
+  @media (min-width: 1280px) and (min-height: 700px) {
     .reading-ad-sticky { position: sticky; top: calc(var(--reading-sticky-top, 72px) + 12px); }
   }
   /* Hub page two-column / optional three-column layout with sticky right directory rail */
@@ -225,11 +240,14 @@
       max-height: calc(100vh - var(--reading-sticky-top, 72px) - 96px - var(--sponsored-banner-capacity, 0px));
     }
   }
-  @media (min-width: 1360px) and (min-height: 481px) {
+  @media (min-width: 1280px) and (min-height: 481px) {
     .hub-grid:has(.reading-ad-rail) {
-      grid-template-columns: 160px minmax(0, 1fr) 260px;
+      grid-template-columns: 180px minmax(0, 1fr) 250px;
       grid-template-areas: 'ad main rail';
-      gap: 28px;
+      gap: 24px;
+    }
+    .hub-grid:has(.reading-ad-rail) .reading-ad-rail {
+      align-self: stretch;
     }
   }
   @media (min-width: 1440px) {
@@ -238,9 +256,12 @@
       gap: 32px;
     }
     .hub-grid:has(.reading-ad-rail) {
-      grid-template-columns: 160px minmax(0, 1fr) 280px;
-      gap: 32px;
+      grid-template-columns: 180px minmax(0, 1fr) 280px;
+      gap: 28px;
     }
+    .reading-grid:has(.reading-ad-rail) { grid-template-columns: 180px minmax(620px, 780px) 220px; gap: 20px; }
+    .reading-grid:has(.reading-ad-rail):has(.reading-toc-rail) { grid-template-columns: 180px 196px minmax(620px, 780px) 220px; gap: 20px; }
+    .home-layout:has(.reading-ad-rail) { grid-template-columns: 180px minmax(0, 1fr) 260px; gap: 28px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .toc-collapse-chevron { transition: none; }

@@ -18,11 +18,13 @@ export function ListingAd({ className = '' }: { className?: string }) {
   if (!live && !siteConfig.ads.preview) return null;
 
   return (
-    <div className={`ad-size-container ${className}`}>
-      <div className="listing-ad-wide">
-        {live
-          ? <AdPlacement placement={placement} size={{ width: 728, height: 90 }} />
-          : <AdPreview width={728} height={90} name="leaderboard" />}
+    <div className="ad-size-container">
+      <div className={`listing-ad-wide ${className}`}>
+        <div className="ad-slot-card">
+          {live
+            ? <AdPlacement placement={placement} size={{ width: 728, height: 90 }} />
+            : <AdPreview width={728} height={90} name="leaderboard" />}
+        </div>
       </div>
     </div>
   );
