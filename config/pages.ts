@@ -115,8 +115,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-all-endings-guide',
     hub: 'endings',
-    title: 'All Endings Guide: Unlocking All 7 Flavors of Ruin',
-    description: 'Complete guide to unlocking all seven endings in Drunken Goddess Reflux, including choice trees, soul conditions, and achievement flags.',
+    title: 'All 11 Endings Guide: Complete Unlock Matrix & Routes',
+    description: 'Unlock all 11 endings in Drunken Goddess Reflux—including Perdition, Cocytus, Riveder Le Stelle, Goddess Regained, and Paradise Lost—without lockouts.',
     priority: 1,
   },
   {
@@ -159,8 +159,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-codes-and-passwords',
     hub: 'codes',
-    title: 'Codes and Secret Bar Passwords (Updated Promo List)',
-    description: 'All active promo codes, VIP secret passwords, and redemption methods in Drunken Goddess Reflux for bonus coins and cosmetic glasses.',
+    title: 'Codes & Secrets: Are There Promo Codes? (Unlock Guide)',
+    description: 'Truth about Drunken Goddess Reflux promo codes, plus every real in-game secret: Cursed Souls, the Black Bunny, 3 paintings, and 99 Showdowns.',
     priority: 1,
   },
   {
@@ -173,8 +173,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-release-date-platforms-specs',
     hub: 'codes',
-    title: 'Release Date, Platforms & PC System Requirements',
-    description: 'Official release date on Steam (December 8, 2026), PC system requirements, Steam Deck compatibility, and controller support info.',
+    title: 'Release Date, Price ($4.99), Languages & PC Specs',
+    description: 'Drunken Goddess Reflux is out now on Steam (Dec 8, 2026) for $4.99. Official PC specs, 15 languages, soundtrack/artbook DLCs, and rating info.',
     priority: 1,
   },
   {

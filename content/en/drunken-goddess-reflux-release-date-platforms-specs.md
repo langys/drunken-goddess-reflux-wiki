@@ -1,118 +1,86 @@
 ---
-title: "Release Date, Platforms & PC System Requirements"
-description: "Official release date on Steam (December 8, 2026), PC system requirements, Steam Deck compatibility, and controller support info."
+title: "Release Date, Price ($4.99), Languages & PC Specs"
+description: "Drunken Goddess Reflux is out now on Steam (Dec 8, 2026) for $4.99. Official PC specs, 15 languages, soundtrack/artbook DLCs, and rating info."
 hub: "codes"
 slug: "drunken-goddess-reflux-release-date-platforms-specs"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/specs-platforms.webp"
-imageAlt: "Drunken Goddess Reflux Release Date, Platforms and PC Specs"
-imageCaption: "Official launch timing, PC hardware benchmarks, Steam Deck verification, and console plans."
+imageAlt: "Drunken Goddess Reflux Steam Release, Price and PC Specs"
+imageCaption: "Official December 8, 2026 Steam launch details, $4.99 price, DLC bundles, and PC requirements."
 quickGuide:
-  - "Official PC release is scheduled for December 8, 2026, exclusively via Steam."
-  - "Also officially titled PUKEY GODDESS SHOT TRICK (醉娘回流 / DGR) in Japanese listings."
-  - "Anticipated pricing: $9.99 – $14.99 USD (¥1,200 – ¥1,800 JPY) with a 10% launch discount."
-  - "Developed by WHO YOU (Fuyuki Hayashi) and published by Alliance Arts."
-  - "Native Steam Deck support with verified 60 FPS performance out of the box."
-  - "Content rating: Stylized psychological survival with dark humor; not an R18 or gore title."
+  - "Out now on Steam (App ID 4150720): launched globally on December 8, 2026 for $4.99 USD."
+  - "Surpassed 500,000 copies sold on day one and peaked at 122,000+ concurrent Steam players."
+  - "Also listed as PUKEY GODDESS SHOT TRICK, developed by WHO YOU / Alliance Arts."
+  - "Supports 15 languages (with full Japanese & Korean audio) and Full Controller Support."
+  - "Minimum PC specs: Windows 10/11 64-bit, Core i5-9400, 8 GB RAM, GTX 1050 Ti 4GB, 2 GB space."
 faq:
-  - q: "When is the Drunken Goddess Reflux release date?"
-    a: "Drunken Goddess Reflux launches worldwide on PC via Steam on December 8, 2026."
+  - q: "When did Drunken Goddess Reflux release and how much does it cost?"
+    a: "Drunken Goddess Reflux released worldwide on PC via Steam (App ID 4150720) on December 8, 2026 for $4.99 USD. Optional Soundtrack and Digital Artworks DLCs are $7.99 each."
+  - q: "Does Drunken Goddess Reflux have explicit adult or NSFW scenes?"
+    a: "No. Steam's content descriptor notes heavy alcohol consumption and stylized vomiting/soul-purge visuals, alongside suggestive demon banter voiced by Nanahira, with no explicit nudity or sexual scenes."
   - q: "Is Drunken Goddess Reflux the same as PUKEY GODDESS SHOT TRICK?"
-    a: "Yes. The game was announced and is officially known in Japan as PUKEY GODDESS SHOT TRICK (醉娘回流). Both titles share Steam App ID 4150720."
-  - q: "How much will Drunken Goddess Reflux cost?"
-    a: "The expected base price is $9.99 to $14.99 USD (¥1,200 – ¥1,800 JPY) on Steam, featuring an introductory launch discount during its first release week."
-  - q: "Is Drunken Goddess Reflux coming to Nintendo Switch or PlayStation?"
-    a: "Alliance Arts has announced the game exclusively for PC (Steam) for the initial December 2026 launch. Console ports have not been ruled out for 2027 depending on reception."
-  - q: "Is Drunken Goddess Reflux an NSFW or gore game?"
-    a: "No. The game features drunk character art and soul-purge reflux effects, but contains no adult nudity, sexual scenes, or graphic anatomical gore."
-  - q: "Why was the Steam demo cancelled in October 2026?"
-    a: "Developer WHO YOU cancelled the public demo due to security concerns regarding third-party scraping and AI duplication of the game's unique drinking mechanics, opting instead for closed community beta testing."
+    a: "Yes. PUKEY GODDESS SHOT TRICK was the working/promotional title and shares the exact same Steam Store App ID (4150720)."
+  - q: "What languages and controllers are supported?"
+    a: "The Steam release supports 15 languages (including English, Japanese, Simplified & Traditional Chinese, Korean, Spanish, French, German, and Russian) and offers full controller support for DualShock and DualSense."
+  - q: "Why was the Steam demo cancelled before launch?"
+    a: "Developer WHO YOU cancelled the public pre-launch demo in late 2026 out of concern over AI-generated clones copying the game's mechanics."
 ---
 
-Following its viral reveal during INDIE Live Expo and rapid accumulation of hundreds of thousands of Steam wishlists, **Drunken Goddess Reflux**—also officially known in Japan and early promotional listings as **PUKEY GODDESS SHOT TRICK** (醉娘回流, often abbreviated **DGR**)—has cemented itself as one of the most anticipated indie releases of late 2026. Combining shot-glass Russian roulette with the signature psychological storytelling of director **Fuyuki Hayashi** (WHO YOU) and publisher **Alliance Arts**, the game is poised to take the gaming community by storm.
+**Drunken Goddess Reflux**—also promoted under its Japanese/working title **PUKEY GODDESS SHOT TRICK**—officially launched worldwide on **December 8, 2026** via Steam (`App ID 4150720`). Priced at just **$4.99 USD**, the roguelike Russian-roulette drinking survival hit by **WHO YOU** (Fuyuki Hayashi, odyk) and publisher **Alliance Arts** crossed **500,000 copies sold on launch day** and peaked above **122,000 concurrent Steam players**, alongside an official crossover collaboration with *Yunyun Syndrome!? Rhythm Psychosis*.
 
 > [!NOTE]
-> **Title Notice: PUKEY GODDESS SHOT TRICK (醉娘回流)**  
-> Players searching for *PUKEY GODDESS SHOT TRICK* (発売日: 2026年12月8日) and *Drunken Goddess Reflux* are looking at the exact same game. The Western English title translates the original Japanese conceptual title while keeping all characters, mechanics, and Steam App ID (4150720) 100% identical.
-
-This guide provides official release dates, expected launch pricing, platform availability, PC system specifications, content ratings, and details surrounding the cancelled public demo.
+> **Same Game, Two Titles**
+> Whether you searched for *PUKEY GODDESS SHOT TRICK* or *Drunken Goddess Reflux*, both names point to Steam App ID `4150720`.
 
 ---
 
-## Release Date and Platform Availability
+## Release Date, Price & Official DLCs
 
-The official release details for Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK are confirmed:
+| Item | Verified Steam Detail | Price (USD) | Notes |
+| :--- | :--- | :--- | :--- |
+| **Base Game** | *Drunken Goddess Reflux* (App `4150720`) | **$4.99** | Released Dec 8, 2026; 35 Steam Achievements, Steam Cloud, Family Sharing |
+| **Soundtrack DLC** | *Drunken Goddess Reflux SOUNDTRACK* (App `5614660`) | **$7.99** | Features tracks by Aiobahn +81 and theme song vocals |
+| **Artbook DLC** | *Drunken Goddess Reflux - DIGITAL ARTWORKS* (App `5614680`) | **$7.99** | Official character & bar illustration collection |
 
-- **Global Release Date (発売日)**: **December 8, 2026**
-- **Lead Platform**: **PC via Steam** (Store App ID: 4150720)
-- **Expected Pricing (値段)**: **$9.99 – $14.99 USD** / **¥1,200 – ¥1,800 JPY** (with a standard 10% launch discount week)
-- **Supported Languages**: English, Japanese, Traditional Chinese, Simplified Chinese (Full Japanese voice acting by Nanahira)
-- **Store Page Link**: [Drunken Goddess Reflux on Steam](https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/)
-
-While console versions (Nintendo Switch 2, PlayStation 5) have been widely requested by the community, publisher Alliance Arts has confirmed that the team is 100% focused on delivering a polished, bug-free PC experience for December 8.
-
-Learn the basics before launch with our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
+- **Official Store Link**: [Drunken Goddess Reflux on Steam](https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/)
+- **Platform Status**: Currently **PC (Steam)** only. No official console release dates have been announced.
+- **Collab Announcement**: Official collaboration with *Yunyun Syndrome!? Rhythm Psychosis* (developed by the same team) went live around launch.
 
 ---
 
-## Content Rating: Is Drunken Goddess Reflux NSFW or Gory?
+## Content Warning: Are There Explicit Adult Scenes?
 
-![PC System Requirements and Display Options](/images/guides/steam-screenshot-7.webp "Hardware specifications and framerate settings for Pandemonium bar visuals.")
+![PC Settings and Pandemonium Content Advisory](/images/guides/steam-screenshot-7.webp "Pandemonium Bar interface, audio cues, and content framing.")
 
+Many prospective players check Steam tags or search for explicit content before picking up the game due to [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide)'s provocative demon-girl design.
 
-Due to the intense psychological themes, suggestive demon banter, and the visceral concept of "purging your soul" via reflux, many players wonder about the game's content classification:
+- **Explicit Adult / R18 Content**: **None**. There are no explicit sexual scenes or adult nudity.
+- **Steam Content Descriptor**: *"This game depicts characters drinking large amounts of alcohol from Hell, becoming heavily intoxicated, and vomiting."*
+- **Tone**: Dark comedic psychological thriller with stylized anime illustrations, binge-drinking themes, and self-inflicted **Cool Off** card penalty animations.
 
-- **NSFW / R18 Status**: **No**. Drunken Goddess Reflux is **not an adult R18 / eroge title**. While the demon bartender [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide) sports a provocative gothic-bartender aesthetic and speaks with affectionate, obsessive vocal lines delivered by Nanahira, there is no sexual content or explicit nudity.
-- **Gore and Violence**: **Stylized Dark Fantasy**. The Russian roulette duels do not involve explosive gun violence or anatomical dismemberment. Losing a round causes your character or Femme Soule to cough up radiant ethereal mist representing their lost soul.
-- **Age Rating Equivalent**: ESRB Teen / PEGI 12 (Alcohol Reference, Fantasy Violence, Mild Language).
+---
 
-## PC System Requirements: Minimum vs Recommended
+## Official PC System Requirements
 
-Thanks to efficient optimization of the 3D tavern environment and 2D character sprite animation by GUI designer Kaoru Ito and 3D artists tiri and temi, Drunken Goddess Reflux runs smoothly on a wide spectrum of PC hardware:
+Based on the verified Steam Store listing (`App ID 4150720`), *Drunken Goddess Reflux* is lightweight on storage while expecting a mid-range quad/hexa-core CPU and 4GB GPU for smooth 3D bar exploration:
 
-| Hardware Component | Minimum Requirements (1080p, 30 FPS) | Recommended Requirements (1080p, 60 FPS) |
+| Component | Minimum Requirement (Steam Official) | Recommended (Steam Official) |
 | :--- | :--- | :--- |
-| **Operating System** | Windows 10 64-bit | Windows 10 / 11 64-bit |
-| **Processor (CPU)** | Intel Core i3-4160 / AMD FX-6300 | Intel Core i5-8400 / AMD Ryzen 5 2600 |
-| **Memory (RAM)** | 8 GB RAM | 16 GB RAM |
-| **Graphics (GPU)** | NVIDIA GeForce GTX 960 / AMD Radeon R9 280 | NVIDIA GeForce GTX 1060 (6GB) / AMD RX 580 |
-| **DirectX** | Version 11 | Version 12 |
-| **Storage Space** | 6 GB available space (SSD Recommended) | 6 GB available SSD space |
-| **Audio** | DirectX compatible sound card | High-definition audio device (for 3D audio tells) |
-
-Detailed control layouts and graphics toggles can be reviewed in our [PC Controls and Settings Guide](/codes/drunken-goddess-reflux-pc-controls-and-settings).
+| **OS** | Windows 10 / 11 64-bit | Windows 10 / 11 64-bit |
+| **Processor (CPU)** | Intel Core i5-9400 | Same 64-bit Windows baseline |
+| **Memory (RAM)** | 8 GB RAM | 8 GB RAM+ |
+| **Graphics (GPU)** | NVIDIA GeForce GTX 1050 Ti (4 GB) | GTX 1050 Ti (4 GB) or better |
+| **Storage** | 2 GB available space | 2 GB available space |
 
 ---
 
-## Steam Deck & Handheld Performance
+## 15 Supported Languages & Controller Features
 
-Drunken Goddess Reflux was developed with handheld gaming in mind. Valve testing indicates full **Steam Deck Verified** status at launch:
-- **Target Performance**: Locked 60 FPS at 1280x800 resolution with default medium-high settings.
-- **Battery Life**: Approximately 4.5 to 5.5 hours of continuous gameplay on the standard Steam Deck LCD, and over 6.5 hours on the Steam Deck OLED.
-- **Controller Integration**: Full Steam Input support with native haptic feedback that rumbles rhythmically to reflect your avatar's heartbeat during Stage 4 Red Zone drunkenness!
+Following its multi-language update ahead of launch, the Steam release supports **15 languages**:
 
----
+- **Full Audio + Interface/Subtitles**: Japanese, Korean
+- **Interface & Subtitles**: English, Simplified Chinese, Traditional Chinese, French, Italian, German, Spanish (Spain), Spanish (Latin America), Thai, Turkish, Portuguese (Brazil), Polish, Russian
+- **Controller & Steam Features**: Full controller support (including **DualShock** and **DualSense** icons/input via Steam Input API), **Steam Cloud** saves, **Family Sharing**, and **35 Steam Achievements**.
 
-## The Demo Cancellation Explained
-
-In late October 2026, the developer made headlines by cancelling the planned public Steam demo. Director Fuyuki Hayashi released an official statement explaining that the unique turn-based drinking mechanics, custom shaders, and Nanahira's voice audio files were deemed vulnerable to rapid asset extraction and AI clone generation prior to the game's full release.
-
-Instead of a public demo, Alliance Arts conducted closed, NDA-protected playtests through their official Discord server. Feedback from these playtests directly refined the balance of the [Spiritum Shot](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide) and enhanced the puzzle design of [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
-
----
-
-## Pro Tip: Audio Hardware Matters
-
-Because detecting Femme Soule's bluffs depends heavily on subtle voice inflections and liquid glass pings, we strongly recommend playing with **over-ear headphones** rather than desktop monitor speakers. The stereo panning enables you to pinpoint which side of the counter high-proof glasses are placed on!
-
----
-
-## Related Guides & Next Steps
-
-Get ready for launch day:
-- Learn the game rules in our [Russian Roulette Rules Explained](/guide/drunken-goddess-reflux-russian-roulette-mechanics).
-- Check the full soundtrack details in [OST and DEMON'S SHOT Guide](/codes/drunken-goddess-reflux-ost-demons-shot-tracklist).
-- See all drink properties in [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Discover active bonus codes in [Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
-
+For button layouts and display tweaks, visit our [PC Controls & Settings Guide](/codes/drunken-goddess-reflux-pc-controls-and-settings). Ready to play? Start with the [Beginner Survival Guide](/guide/drunken-goddess-reflux-beginner-guide) or check all [11 Endings](/endings/drunken-goddess-reflux-all-endings-guide).
