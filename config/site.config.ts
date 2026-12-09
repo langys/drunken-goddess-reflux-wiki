@@ -18,7 +18,7 @@ export const siteConfig = {
   tagline: 'Guides, Drinks & Endings',
   /** Meta description: verb first, comma-separated coverage, one concrete detail. */
   description:
-    'Drunken Goddess Reflux Wiki (PUKEY GODDESS SHOT TRICK) covers Russian roulette guides, drink tier lists, 7 endings walkthroughs, and codes for the hell bar game.',
+    'Drunken Goddess Reflux Wiki (PUKEY GODDESS SHOT TRICK) covers Russian roulette drinking tactics, Drunken Deception cards, all 11 endings, and Steam secrets.',
   /** VideoGame for games, SoftwareApplication for non-game trend keywords. */
   subjectType: 'VideoGame' as 'VideoGame' | 'SoftwareApplication',
   operatingSystem: 'PC',
@@ -46,8 +46,8 @@ export const siteConfig = {
   hubs: {
     guide: { label: 'Guides', href: '/guide', description: 'Russian roulette survival walkthroughs, mechanics, and bar exploration.' },
     drinks: { label: 'Drinks', href: '/drinks', description: 'Alcohol proof ratings, Spiritum mechanics, tricks, and drink tier lists.' },
-    endings: { label: 'Endings', href: '/endings', description: 'Walkthroughs for all seven flavors of ruin and the true escape ending.' },
-    codes: { label: 'Codes', href: '/codes', description: 'Secret bar passwords, promo codes, achievements, and release details.' },
+    endings: { label: 'Endings', href: '/endings', description: 'Walkthroughs for all 11 endings—bad ends, Riveder Le Stelle, and Goddess Regained.' },
+    codes: { label: 'Codes', href: '/codes', description: 'Secret unlocks, code clarification, 35 Steam achievements, and PC launch specs.' },
   } as Record<string, { label: string; href: string; description: string }>,
 
   // --------------------------------------------------------------------- home
@@ -87,7 +87,7 @@ export const siteConfig = {
     { label: 'Russian Roulette Rules', slug: 'drunken-goddess-reflux-russian-roulette-mechanics' },
     { label: 'Beginner Survival Tips', slug: 'drunken-goddess-reflux-beginner-guide' },
     { label: 'Drink Tier List', slug: 'drunken-goddess-reflux-drink-tier-list' },
-    { label: 'All 7 Endings Walkthrough', slug: 'drunken-goddess-reflux-all-endings-guide' },
+    { label: 'All 11 Endings Walkthrough', slug: 'drunken-goddess-reflux-all-endings-guide' },
     { label: 'Femme Soule Boss Guide', slug: 'drunken-goddess-reflux-femme-soule-boss-guide' },
   ],
 
@@ -128,8 +128,8 @@ export const siteConfig = {
   // ----------------------------------------------------------------- external
   external: {
     store: 'https://store.steampowered.com/app/4150720/Drunken_Goddess_Reflux/',
-    /** Button label. A pre-launch game wants "Wishlist on Steam", not "Play". */
-    storeLabel: 'Wishlist on Steam',
+    /** Button label reflecting post-launch Steam status and base price. */
+    storeLabel: 'Buy on Steam ($4.99)',
   },
 
   // -------------------------------------------------------------------- media

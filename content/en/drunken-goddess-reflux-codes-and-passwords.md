@@ -1,115 +1,65 @@
 ---
-title: "Drunken Goddess Reflux Codes (November 2026): Secret Passwords"
-description: "All active Drunken Goddess Reflux promo codes and secret Pandemonium passwords for November 2026. Redeem free Skull Coins, cosmetics, and safe combinations."
+title: "Codes & Secrets: Are There Promo Codes? (Unlock Guide)"
+description: "Truth about Drunken Goddess Reflux promo codes, plus every real in-game secret: Cursed Souls, the Black Bunny, 3 paintings, and 99 Showdowns."
 hub: "codes"
 slug: "drunken-goddess-reflux-codes-and-passwords"
 published: "2026-11-14"
-modified: "2026-11-25"
+modified: "2026-12-09"
 image: "/images/guides/secret-codes.webp"
-imageAlt: "Secret Codes and Safe Passwords in Drunken Goddess Reflux"
-imageCaption: "Entering combination codes on the Pandemonium backroom brass safe."
+imageAlt: "Secrets and Unlockables in Drunken Goddess Reflux"
+imageCaption: "No text promo codes needed: uncover hidden bar triggers, Cursed Souls, and post-game unlocks."
 quickGuide:
-  - "Redeem codes through the options menu or at the cash register during intermissions."
-  - "Promo codes reward bonus Skull Coins, unique coaster designs, and card sleeves."
-  - "Secret Jukebox passwords unlock hidden music tracks and developer audio logs."
-  - "Codes are case-sensitive and never require third-party websites or external tools."
-  - "Bookmark this page as new codes are added following Steam events and milestone updates."
+  - "Drunken Goddess Reflux has NO text promo codes, redeem menu, or cheat passwords."
+  - "Do not trust third-party sites offering fake coupon or redeem codes for Skull Coins."
+  - "Find the hidden Black Bunny around the bar for +50 Coins and the Bunny achievement."
+  - "Buy Seven Deadly Sins Souls between rounds to expand your drink pool and upgrade cards."
+  - "Track 3 Cursed Souls, 3 Paintings, and 99 Showdowns for hidden endings and achievements."
 faq:
-  - q: "How do you redeem codes in Drunken Goddess Reflux?"
-    a: "To redeem codes, open the Pause Menu (`Esc`), select 'Settings & System', and navigate to the 'Promo Code' input box. Alternatively, interact with the cash register on the bar counter during 3D exploration intermissions."
-  - q: "Are there codes for infinite sobriety or god mode?"
-    a: "No. Drunken Goddess Reflux does not include cheat codes that bypass intoxication mechanics. Codes grant cosmetic shot glasses, card backings, Skull Coins, and Jukebox soundtracks."
-  - q: "Do Drunken Goddess Reflux codes expire?"
-    a: "Milestone and launch promotional codes have expiration windows tied to game patches, while secret in-game Jukebox passwords remain permanent."
+  - q: "Are there any active promo codes in Drunken Goddess Reflux?"
+    a: "No. As a single-player Steam roguelike ($4.99), Drunken Goddess Reflux has no promo-code box, gift codes, or server redemption system. Every unlockable comes from bar exploration and progression."
+  - q: "How do you unlock secret drinks, cards, and extra coins without codes?"
+    a: "Explore Pandemonium Bar after winning matches: spend Coins on glowing Souls (tied to the Seven Deadly Sins) to unlock new liquors/cards, and click the hidden Black Bunny whenever it spawns for 50 free Coins."
+  - q: "What are the secret exploration triggers in Pandemonium Bar?"
+    a: "Key secrets include collecting the 3 Cursed Souls near the restroom mirror, inspecting Femme's 3 paintings in sequential order, entering Femme's room 3 times, and unlocking the 99 Showdowns in Hell mode."
 ---
 
-In **Drunken Goddess Reflux** ([Wiki Home](/)), every advantage counts when your mortal soul is wagered over high-proof demonic liquor. Developer WHO YOU and publisher Alliance Arts have incorporated a built-in redemption system allowing players to input promotional codes and discover hidden speakeasy passwords. These codes grant bonus Skull Coins, unlock custom cosmetic shot glasses, grant stylish card sleeves, and reveal secret developer audio tracks.
+If you are looking for **Drunken Goddess Reflux promo codes** or keypad passwords to claim extra Coins or unlock hidden content, here is the honest answer right away: **the launched Steam version (`App ID 4150720`) does NOT have a text promo-code system, redeem box, or cheat passwords.**
 
-This comprehensive guide tracks all active, verified codes for Drunken Goddess Reflux, details the exact redemption process, and archives expired codes.
-
----
-
-## Active Drunken Goddess Reflux Promo Codes
-
-Below is the verified list of active promotional codes currently valid in the Steam release:
-
-| Promo Code | Reward Granted | Status | Expiration Window |
-| :--- | :--- | :--- | :--- |
-| **PANDEMONIUM2026** | 50 Free Skull Coins + Vintage Leather Coaster | **ACTIVE** | Permanent Launch Code |
-| **DEMONSHOT** | Unlocks DEMON'S SHOT 8-Bit Chiptune Track | **ACTIVE** | Steam Launch Special |
-| **NANAHIRA_LOVE** | Exclusive Pink Neon Horn Card Sleeves | **ACTIVE** | Community Milestone |
-| **ICEPICK_HERO** | 25 Skull Coins + Stainless Steel Shot Glass | **ACTIVE** | Active |
-| **SPIRITUM96** | Custom Blue Hellfire Table Decal | **ACTIVE** | Active |
-
-Learn how to spend your Skull Coins efficiently in our [Drunken Tricks and Deception Cards Guide](/guide/drunken-goddess-reflux-drunken-tricks-guide).
+Because *Drunken Goddess Reflux* is a single-player roguelike drinking game rather than a live-service gacha title, any website listing text strings as "active promo codes" is showing pre-launch guesses or fabricated placeholders. Instead, all bonus Coins, special liquors, hidden achievements, and secret routes are unlocked **purely through exploration and gameplay triggers inside Pandemonium Bar**.
 
 ---
 
-## Secret Speakeasy Jukebox Passwords
+## Real Secrets & Bonus Unlockables (No Codes Required)
 
-![Underworld Safe and Bar Password Entry](/images/guides/steam-screenshot-7.webp "Entering secret codes on the vintage Pandemonium safe dial.")
+Every confirmed "secret" in *Drunken Goddess Reflux* is triggered directly during intermission exploration or progression milestones:
 
-
-In addition to standard promo codes, players can interact with the **Neon Jukebox** in the lounge during 3D bar intermissions to enter secret numerical passwords into the track selection keypad:
-
-```
-[Jukebox Password: 1-9-9-4] -> Unlocks 'Fuyuki Hayashi Director Commentary Track #1'
-[Jukebox Password: 0-7-1-1] -> Unlocks 'Yunyun Syndrome!? 8-Bit Easter Egg Track'
-[Jukebox Password: 6-6-6-0] -> Dispenses 30 free Skull Coins into the coin return tray
-[Jukebox Password: 2-0-2-6] -> Unlocks the Neon Cyberpunk Shot Glass skin
-```
-
-To explore the lounge and find the jukebox, consult our [Pandemonium Bar Secrets Guide](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
+| Secret / Unlockable | Where / How to Trigger | Reward / Outcome |
+| :--- | :--- | :--- |
+| **Hidden Black Bunny** | Spawns at random spots in Pandemonium (including Femme's room) after match wins | **+50 Coins** + hidden *"Bunny"* Steam achievement |
+| **Seven Deadly Sins Souls** | Inspect glowing blue/purple soul objects around the bar after winning matches | Buy with Coins to unlock special drinks & upgrade deception cards |
+| **3 Cursed Souls** | Manifest around the **restroom mirror** during bar exploration | Required before opening the two-key door to trigger **COCYTUS** (*I'm In*) |
+| **3 Secret Paintings** | Examine paintings in order: Femme's room → Restroom → Next to suit of armor | Triggers hidden **PANDORA'S BOX** bad ending |
+| **Femme's Private Room** | Enter Femme Soule's private quarters **3 times** in one run | Triggers the **LUSSURIA** bad ending |
+| **99 Showdowns in Hell** | Post-game / high-endurance duel mode | Clearing all 99 rounds unlocks **A TOAST TO HELL** |
 
 ---
 
-## Step-by-Step Redemption Instructions
+## How to Farm Coins & Unlock Cards Legitimately
 
-Redeeming your rewards is straightforward and takes less than a minute:
+![Exploring Pandemonium Bar Secrets](/images/guides/steam-screenshot-7.webp "Investigating Pandemonium Bar objects and Femme Soule triggers between matches.")
 
-### Method 1: The Main Settings Menu
-1. Launch Drunken Goddess Reflux and start or continue your game.
-2. Press `Esc` (or `Start` on controller) to open the Pause Menu.
-3. Select **Settings** -> **Redeem Code**.
-4. Type or paste the code exactly as shown (codes are case-sensitive).
-5. Click **Confirm**. Your rewards will be immediately credited to your inventory.
+Since no cheat codes exist for infinite Coins or cards, use these verified in-game methods to speed up your unlocks:
 
-### Method 2: The Pandemonium Cash Register
-1. During any 3D exploration intermission, walk behind the main bar counter.
-2. Interact with the brass **Cash Register** (`E` key).
-3. Select "Punch Code" from the prompt.
-4. Input your code to hear the satisfying register bell chime and collect your bonus!
+1. **Sweep the Bar After Every Win**: Never rush straight into the next match. Walk through the main counter, restroom, hallway, and Femme's quarters to check for glowing **Souls** and the **Black Bunny** (`+50 Coins`).
+2. **Leverage Femme's Deception Multipliers**: Every 3 glasses [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide) drinks shifts a demonic table rule—certain deception modifiers double coin payouts or alter ABV spreads, letting skilled runs stockpile Coins quickly.
+3. **Invest in Seven Deadly Sins Souls Early**: Swallowing souls like the *Lustful Soul* or *Greedy Soul* adds high-impact special pours and upgrades your **Drunken Deception** cards, making later Story Levels and *99 Showdowns* dramatically easier.
 
 ---
 
-## Expired Codes Archive
+## Tracking Secret Keys & Hidden Achievements
 
-For reference, the following codes were distributed during closed Discord playtests and are no longer valid:
-- `CLOSED_BETA_SHOT`: Granted 100 beta coins (Expired October 2026).
-- `INDIE_EXPO_VIP`: Unlocked demo preview coaster (Expired November 2026).
+- **Silver & Golden Keys**: Earn the **Silver Key** after winning 3 duels on Story Level 1 (grab it from the wall mirror), and clear Story Level 2 for the **Golden Key**.
+- **Goddess Fragment**: Tied to the **Pukey Kiss** card interaction during Story Level 3; required before closing Hell on Level 4 for **GODDESS REGAINED**.
+- **Two-Key Door Order**: Remember to open the two-key door *before* collecting the 3rd Cursed Soul for **RIVEDER LE STELLE**, then continue and pick up the 3rd soul for **COCYTUS** (*I'm In* achievement).
 
----
-
-## Troubleshooting: Why Won't My Code Work?
-
-If you encounter an error when redeeming a code:
-1. **Check Capitalization**: Codes like `PANDEMONIUM2026` must be entered in ALL CAPS.
-2. **Check for Trailing Spaces**: Pasting codes from web browsers often captures an accidental leading or trailing space. Backspace before and after the text.
-3. **Offline Playback**: Codes require an active Steam connection to verify ownership against the server database. Ensure Steam is online.
-
----
-
-## Pro Tip: Saving Coins for Round 3
-
-Do not spend your redeemed Skull Coins on low-tier Tier 1 trick cards early. Save your coin balance to purchase the game-winning [Tied Souls Card](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending) or the [Holy Water Contraband Key](/drinks/drunken-goddess-reflux-holy-water-contraband) during late-game intermissions.
-
----
-
-## Related Guides & Next Steps
-
-Continue maximizing your underworld advantage:
-- Master the duel fundamentals in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
-- Check the full trophy list in [Steam Achievements Guide](/codes/drunken-goddess-reflux-steam-achievements-guide).
-- Review all ending routes in [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
-- Check PC settings and controls in [PC Controls and Settings Guide](/codes/drunken-goddess-reflux-pc-controls-and-settings).
-
+Want the full breakdown of all 11 branching routes or the 35 Steam achievements? Check our [All 11 Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide), [Release Date & PC Specs](/codes/drunken-goddess-reflux-release-date-platforms-specs), and [Steam Achievements Guide](/codes/drunken-goddess-reflux-steam-achievements-guide).

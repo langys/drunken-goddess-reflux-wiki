@@ -1,127 +1,94 @@
 ---
-title: "All Endings Guide: Unlocking All 7 Flavors of Ruin"
-description: "Complete guide to unlocking all seven endings in Drunken Goddess Reflux, including choice trees, soul conditions, and achievement flags."
+title: "All 11 Endings Guide: Complete Unlock Matrix & Routes"
+description: "Unlock all 11 endings in Drunken Goddess Reflux—including Perdition, Cocytus, Riveder Le Stelle, Goddess Regained, and Paradise Lost—without lockouts."
 hub: "endings"
 slug: "drunken-goddess-reflux-all-endings-guide"
 published: "2026-11-14"
-modified: "2026-11-25"
+modified: "2026-12-09"
 image: "/images/guides/all-endings.webp"
-imageAlt: "All Endings Overview in Drunken Goddess Reflux"
-imageCaption: "The Seven Flavors of Ruin: branching outcomes based on alcohol, trust, and trigger discipline."
+imageAlt: "All 11 Endings Overview in Drunken Goddess Reflux"
+imageCaption: "Complete roadmap across all 11 endings—bad ends, Riveder Le Stelle, Goddess Regained, and A Toast to Hell."
 quickGuide:
-  - "The narrative branches into 7 distinct endings known as the 'Seven Flavors of Ruin'."
-  - "Ending 1 (Reclaimed Dawn) is the sole canonical victory where you escape Hell alive."
-  - "Endings 2 through 4 represent tragic or romantic loss conditions with Femme Soule."
-  - "Ending 5 (The New Bartender) is a secret career branch unlocked via intermission mixology."
-  - "Ending 6 (Void Blackout) and Ending 7 (Bottled Essence) stem from complete soul depletion."
+  - "Drunken Goddess Reflux features 11 distinct endings across bad ends, true ends, and happy ends."
+  - "Unlock Perdition early by losing a showdown with 0 Candles before leveling up extra lives."
+  - "Open the two-key restroom door before collecting the 3rd Cursed Soul to get Riveder Le Stelle first."
+  - "Earn the Goddess Fragment on Story Level 3 (via Pukey Kiss) before finishing Level 4."
+  - "At the Level 4 climax, choose Close Hell for Goddess Regained (True End) or Keep Toasting for Paradise Lost."
 faq:
   - q: "How many endings are in Drunken Goddess Reflux?"
-    a: "There are exactly seven endings, described by director Fuyuki Hayashi as the 'Seven Flavors of Ruin'. Only one ending results in your mortal escape, while the others explore various forms of eternal damnation."
-  - q: "Does getting a loss ending delete your save file?"
-    a: "No. When an ending is reached, the game records the achievement and ending card in your gallery, allowing you to instantly start a new run with unlocked shortcut tokens."
-  - q: "Which ending is the hardest to unlock in Drunken Goddess Reflux?"
-    a: "The secret 'Mutual Reflux' ending is the hardest, requiring both the player and Femme Soule to reach exactly 100% Intoxication on the very same turn."
+    a: "There are 11 endings in the Steam release: seven bad endings (Perdition, Lussuria, Cocytus, Darling Died, Self-Pollution, Pandora's Box, Behold, Hell Is Within You), Riveder Le Stelle, Goddess Regained (True End), Paradise Lost, and A Toast to Hell."
+  - q: "Can you lock yourself out of any endings in Drunken Goddess Reflux?"
+    a: "Most endings let you continue from your save, but collecting all 3 Cursed Souls before opening the two-key door triggers Cocytus instead of Riveder Le Stelle, and leveling up grants safety Candles that make Perdition harder to trigger later."
+  - q: "How do you get the True Ending (Goddess Regained)?"
+    a: "Collect the Silver Key (Level 1), Golden Key (Level 2, reclaimed in Level 3), and Goddess Fragment (tied to Pukey Kiss on Level 3), then clear Story Level 4 and choose to Close Hell."
+  - q: "What is the 99 Showdowns ending (A Toast to Hell)?"
+    a: "A Toast to Hell is a post-game happy ending unlocked by completing all 99 rounds in the 99 Showdowns in Hell mode."
 ---
 
-The tagline of **Drunken Goddess Reflux** promises players the chance to *"Survive the night, and savor seven flavors of ruin."* As cataloged on the [Drunken Goddess Reflux Wiki](/), true to director Fuyuki Hayashi's signature dark, psychological writing style, the narrative is not a simple binary win-or-lose affair. Depending on your drinking choices, dialogue responses to Femme Soule, exploration discoveries, and how your mortal soul is expelled, the story splinters into **seven distinct endings**.
+**Drunken Goddess Reflux** (also known as **PUKEY GODDESS SHOT TRICK**) launches in Pandemonium Bar with **11 distinct endings**—far beyond a simple win-or-lose duel against [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide). Your endings depend on Candle life counts, Story Level progression (Levels 1–4), exploration triggers inside the bar, how you handle the **Silver Key**, **Golden Key**, and **3 Cursed Souls**, and whether you claim the **Goddess Fragment** before Level 4's final toast.
 
-This master guide provides a full overview of all seven endings, including their narrative themes, mechanical prerequisites, key decision points, and associated Steam achievements.
-
----
-
-## The Seven Flavors of Ruin: Overview Matrix
-
-```
-+========================================================================================+
-| ENDING | TITLE                  | ROUTE TYPE       | CORE CONDITION                     |
-+--------+------------------------+------------------+------------------------------------+
-| 1      | Reclaimed Dawn         | True Victory     | Outdrink Femme Soule + Zero Reflux |
-| 2      | Eternal Pour           | Romance / Bad    | High Affection + Drink with Demon  |
-| 3      | Soul-Spilled Husk      | Standard Bad     | Player Reflux in Round 1 or 2      |
-| 4      | Mutual Reflux          | Secret Comic/Bad | Both reach 100% Intoxication same turn|
-| 5      | New Hell Bartender     | Secret Career    | Mix Forbidden Elixir + 4 Logs      |
-| 6      | Void Blackout          | Tragedy Bad      | Soul Stability drops to 0 via Ice Pick|
-| 7      | Demon's Cocktail       | Dark Horror      | Consume Cursed Mezcal at 95%+ meter|
-+========================================================================================+
-```
+Most routes allow you to continue from your save afterward (carrying forward Player Level, coins, and achievements), so following the anti-lockout order below lets you clear all 11 endings cleanly.
 
 ---
 
-## Ending 1: Reclaimed Dawn (The True Escape)
+## All 11 Endings: Quick Unlock Matrix
 
-![Drunken Goddess Reflux All 7 Endings Branching](/images/guides/steam-screenshot-6.webp "End-game climax and story resolutions across the seven flavors of ruin.")
-
-- **The Outcome**: You force Femme Soule to vomit her demonic soul in Round 3. As she collapses across the bar counter weeping and smiling in defeat, the iron elevator behind the jukebox unlocks, carrying your mortal body back up to the morning streets of the living world.
-- **Key Requirements**:
-  - Keep your Soul Stability above 20%.
-  - Feed Femme Soule high-proof spirits like [Spiritum](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide).
-  - Select defiant dialogue choices during all intermissions.
-- **Achievement Unlocked**: *"Morning Sunlight"* (Gold).
-- Step-by-step walkthrough in [True Ending Freedom Walkthrough](/endings/drunken-goddess-reflux-true-ending-freedom).
-
----
-
-## Ending 2: Eternal Pour (Bound by Devotion)
-- **The Outcome**: Rather than fighting Femme Soule, you embrace her obsessive declarations. You share a final celebratory toast, permanently giving up your mortal life to sit beside her at Pandemonium for eternity as her cherished drinking companion.
-- **Key Requirements**:
-  - Maximize her affection rating (>80) through flirty dialogue choices.
-  - Mix and gift her the [Devoted Maiden's Kiss Cocktail](/drinks/drunken-goddess-reflux-cocktail-recipes-mixology).
-  - Refuse the elevator escape prompt when offered at the end of Round 3.
-- **Achievement Unlocked**: *"Till Death Do Us Part"* (Silver).
-- Detailed guide in [Eternal Drinking Partner Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
+| # | Ending Title | Type | Core Trigger Condition | Key Item / Prerequisite |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | **PERDITION** | Bad End | Lose a showdown with **0 Candles** left | Best grabbed before earning extra Candles |
+| 2 | **LUSSURIA** | Bad End | Enter Femme Soule's private room **3 times** | Bar exploration between matches |
+| 3 | **DARLING DIED** | Bad End | Suffer an Overkill loss and slip on the restroom stairs | Triggered with spare Candle / overkill |
+| 4 | **SELF-POLLUTION** | Bad End | Overuse the **Cool Off** card until tolerance hits zero | Repeated Cool Off self-cuts |
+| 5 | **PANDORA'S BOX** | Bad End | Examine Femme's **3 paintings** in sequential order | Room → Restroom → Suit of armor |
+| 6 | **RIVEDER LE STELLE** | True End? | Open the two-key exit door **before** grabbing all 3 Cursed Souls | Silver Key + Golden Key |
+| 7 | **COCYTUS** | Bad End | Open the two-key door **after** collecting all **3 Cursed Souls** | Silver Key + Golden Key + 3 Cursed Souls (*I'm In*) |
+| 8 | **BEHOLD, HELL IS WITHIN YOU** | Bad End | Try to Close Hell **without** the Goddess Fragment (or fear reality) | Level 4 finale without Fragment |
+| 9 | **GODDESS REGAINED** | True End | Clear Level 4 **with** Goddess Fragment and choose **Close Hell** | Silver/Golden Keys + Goddess Fragment |
+| 10 | **PARADISE LOST** | Happy End | Clear Level 4 and choose **Keep Toasting** | Story Level 4 completion |
+| 11 | **A TOAST TO HELL** | Happy End | Survive and complete **99 Showdowns in Hell** | Endless / post-game challenge mode |
 
 ---
 
-## Ending 3: Soul-Spilled Husk (Standard Loss)
-- **The Outcome**: Your mortal body cannot endure the demonic alcohol. You hit 100% Intoxication during Round 1 or 2, disgorging your glowing blue human soul across the table. Femme Soule affectionately scoops up the puddle of ectoplasm, placing it in an antique glass jar on her bedside table.
-- **Key Requirements**: Reach 100% Intoxication before Femme Soule.
-- **Achievement Unlocked**: *"A Light Drinker"* (Bronze).
+## Anti-Lockout Order: Recommended Route Sequence
+
+![Drunken Goddess Reflux Endings Progression](/images/guides/steam-screenshot-6.webp "Story climax and exploration decisions across Pandemonium Bar.")
+
+If you want to experience every ending without awkward resets or extra playthroughs, tackle the missable or state-sensitive triggers in this order:
+
+1. **Grab PERDITION immediately at 0 Candles**: Player Levels 3, 6, and 10 grant extra Candles (lives). Losing when sitting at **zero Candles** forces *PERDITION* ("Now we're together forever, aren't we?") and hard-restarts the run while keeping Player Level, coins, and unlocked achievements.
+2. **Collect bar exploration Bad Ends on Levels 1–3**: Check Femme's room 3 times for *LUSSURIA*, inspect the 3 paintings in order for *PANDORA'S BOX*, push Cool Off to zero max limit for *SELF-POLLUTION*, and trigger an Overkill stair fall for *DARLING DIED*.
+3. **Open the two-key door BEFORE the 3rd Cursed Soul**: After earning the **Silver Key** (clear 3 matches on Level 1, check the wall mirror) and **Golden Key** (clear 3 matches on Level 2, win them back across Level 3 after Femme swallows them), open the locked door *before* swallowing all 3 Cursed Souls to unlock **RIVEDER LE STELLE**.
+4. **Grab the 3rd Cursed Soul, then reopen for COCYTUS**: Continue playing from your save, collect the third Cursed Soul around the restroom mirror, and open the door again to trigger **COCYTUS** (plus the *"I'm In"* achievement).
+5. **Finish Level 4 with the Goddess Fragment**: Earn the **Goddess Fragment** on Level 3 (tied to the **Pukey Kiss** card interaction), then reach Level 4's climax to unlock **GODDESS REGAINED** (*Close Hell*) and **PARADISE LOST** (*Keep Toasting*).
 
 ---
 
-## Ending 4: Mutual Reflux (Double Oblivion)
-- **The Outcome**: The ultimate dark-comedy ending. Both you and Femme Soule down high-proof shots simultaneously, hitting 100% Intoxication on the exact same frame. Both characters erupt into simultaneous soul reflux, sending both of your spirits careening into an astral limbo where you spend eternity arguing over who won.
-- **Key Requirements**:
-  - Set both gauges to 75%+ in Round 3.
-  - Play the *Tied Souls* trick card followed by a double Spiritum toast.
-- **Achievement Unlocked**: *"Soul Twins"* (Gold).
-- Secret guide in [Mutual Reflux Secret Ending](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending).
+## Detailed Unlock Walkthrough by Ending
+
+### Bad Ends 1–5: Candles, Exploration & Overkill Triggers
+
+- **PERDITION**: Play until you have **0 Candles** left and let your intoxication hit the breaking point to lose the match. Because Player Level progression unlocks additional safety Candles at Levels 3, 6, and 10, intentionally clearing *PERDITION* early saves time later.
+- **LUSSURIA**: During bar exploration phases between wins, head toward Femme Soule's private quarters and enter her room **three times** in one run.
+- **DARLING DIED**: Suffer a massive **Overkill** defeat (for example via stacked multipliers or [Spiritum](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide)) while climbing back via the restroom stairs, causing a fatal collapse.
+- **SELF-POLLUTION**: Repeatedly activate the **Cool Off** deception card, which lowers current intoxication at the cost of permanently shrinking your maximum threshold, until your max intoxication ceiling drops to zero. See our [Intoxication & Cool Off Guide](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide) for card mechanics.
+- **PANDORA'S BOX**: Investigate Femme's three hidden paintings in their sequential order across Pandemonium Bar: the first inside her room, the second inside the restroom, and the third beside the bar's suit of armor.
 
 ---
 
-## Ending 5: The Master of Pandemonium (New Hell Bartender)
-- **The Outcome**: Disillusioned with mortal life and unimpressed by demon royalty, you uncover the ancient secrets of the bar. You craft the Forbidden Elixir, impress the Ashen Bartender, don the crimson vest, and become the supreme barkeep of Hell, with Femme Soule as your eternal regular patron.
-- **Key Requirements**:
-  - Discover all 4 Bartender Logs in the cellar.
-  - Craft the Forbidden Elixir at the mixology station.
-  - Present the cocktail during Intermission 3.
-- **Achievement Unlocked**: *"Under New Management"* (Gold).
-- Full walkthrough in [Hell Bartender Ending](/endings/drunken-goddess-reflux-hell-bartender-ending).
+### Two-Key Door Routes: RIVEDER LE STELLE vs. COCYTUS
+
+Both routes revolve around the **Silver Key** (unlocked after beating 3 duels in Story Level 1 and checking the bar mirror), the **Golden Key** (unlocked after Story Level 2), and the glowing **Cursed Souls** found around the restroom mirror during post-match exploration:
+
+- **RIVEDER LE STELLE (True End?)**: On Level 3, win back both keys after Femme swallows them, then use both keys on the mysterious door **while holding fewer than 3 Cursed Souls**.
+- **COCYTUS (Bad End)**: Collect **all 3 Cursed Souls** before opening that same two-key door. Opening it with all three souls triggers *COCYTUS* and unlocks the hidden **"I'm In"** Steam achievement. Because *RIVEDER LE STELLE* lets you keep playing, always unlock it first, then grab the third Cursed Soul for *COCYTUS*.
 
 ---
 
-## Endings 6 & 7: The Grim Fates
-- **Ending 6 (Void Blackout)**: Caused by overusing the [Ice Pick](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide). Three consecutive knuckle stabs deplete your Soul Stability to zero. You bleed out in your chair before the duel can conclude. Achievement: *"Blunt Instrument"*.
-- **Ending 7 (Demon's Cocktail)**: Drinking Infernal Mezcal while your Intoxication is above 95% dissolves your avatar from within. The Ashen Bartender sweeps your ashes into an empty decanter to serve future patrons. Achievement: *"House Special"*.
+### Level 4 Climax & Endgame: GODDESS REGAINED, PARADISE LOST & A TOAST TO HELL
 
-Read the full philosophical breakdown in [Seven Flavors of Ruin Explained](/endings/drunken-goddess-reflux-seven-flavors-of-ruin-breakdown).
+- **BEHOLD, HELL IS WITHIN YOU (Bad End)**: Reach the end of Story Level 4 and choose to close Hell **without** securing the **Goddess Fragment** (or choose the fear-driven option).
+- **GODDESS REGAINED (True End)**: On Level 3, acquire the **Goddess Fragment** (linked to using the *Pukey Kiss* mechanic), push through Story Level 4's rule-heavy matches, and select **Close Hell** at the finale.
+- **PARADISE LOST (Happy End)**: Reach the same Level 4 decision point, but choose **Keep Toasting** to stay and drink with Femme Soule in Pandemonium.
+- **A TOAST TO HELL (Happy End)**: Unlock and clear **all 99 rounds** inside the post-game **99 Showdowns in Hell** challenge mode.
 
----
-
-## Pro Tip: Minimal Playthrough Route for 100% Endings
-
-To collect all seven ending cards in just three playthroughs:
-1. **Playthrough 1**: Defiant run aiming for the [True Ending Escape](/endings/drunken-goddess-reflux-true-ending-freedom) while using zero ice picks.
-2. **Playthrough 2**: Flirty exploration run aiming for [Eternal Partner](/endings/drunken-goddess-reflux-eternal-partner-ending), branching into [Hell Bartender](/endings/drunken-goddess-reflux-hell-bartender-ending) by keeping a backup save before Intermission 3.
-3. **Playthrough 3**: High-risk trick run targeting [Mutual Reflux](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending) and the two quick bad endings.
-
----
-
-## Related Guides & Next Steps
-
-Explore the individual ending walkthroughs:
-- Step-by-step escape guide: [True Ending Freedom Walkthrough](/endings/drunken-goddess-reflux-true-ending-freedom).
-- Romance route guide: [Eternal Partner Romance Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
-- Secret bar route: [Hell Bartender Secret Ending](/endings/drunken-goddess-reflux-hell-bartender-ending).
-- Trophy completionist guide: [Steam Achievements Guide](/codes/drunken-goddess-reflux-steam-achievements-guide).
-
+For card synergy tips to survive Level 4 rules and 99 Showdowns, check the [Beginner Survival Guide](/guide/drunken-goddess-reflux-beginner-guide) and [Secrets & Codes Tracker](/codes/drunken-goddess-reflux-codes-and-passwords).
