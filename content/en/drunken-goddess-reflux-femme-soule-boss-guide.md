@@ -1,158 +1,75 @@
 ---
-title: "Femme Soule Character Wiki & Boss Guide: Tells, Lore & Counters"
-description: "Femme Soule character profile, lore, Nanahira voice tells, and boss guide. Learn the demon bartender's personality, drinking patterns, and counters."
+title: "Femme Soule Boss Guide: Deception Rules & Story Counters"
+description: "Complete Femme Soule character guide and duel boss tactics in Drunken Goddess Reflux: Femme's Deception rules, Level 1–4 progression, and card counters."
 hub: "guide"
 slug: "drunken-goddess-reflux-femme-soule-boss-guide"
 published: "2026-11-14"
-modified: "2026-11-25"
+modified: "2026-12-09"
 image: "/images/guides/femme-soule-boss.webp"
 imageAlt: "Femme Soule Demon Boss in Drunken Goddess Reflux"
-imageCaption: "Femme Soule, the immortal demon bartender and master of Pandemonium."
+imageCaption: "Femme Soule (voiced by Nanahira), the demon bartender ruling Pandemonium Bar."
 quickGuide:
-  - "Femme Soule transitions through 3 behavioral phases as her Intoxication meter climbs."
-  - "Character designed by illustrator odyk and voiced by Japanese voice actress Nanahira."
-  - "Nanahira's vocal cadence drops into a low sultry murmur during high-proof Spiritum rounds."
-  - "Femme Soule's Triple Pain card can be countered using the Sleight of Hand trick card."
-  - "Affectionate dialogue options raise her tolerance while unlocking secret romance branches."
-  - "Forcing Spiritum into her cup triggers a devastating 100% demonic soul reflux."
+  - "Femme Soule (character art by odyk, voiced in Japanese by Nanahira) is your sole rival in Pandemonium."
+  - "Every 3 glasses Femme drinks activates a Femme's Deception rule change (e.g., Double/Triple ABV or 2x Coins)."
+  - "Main story spans Levels 1–4: she swallows the Silver & Golden Keys on Level 3 until you win 3 matches."
+  - "From Story Level 4 onward, her Hangover rule converts one of your cards into a Bad Buzz penalty card."
+  - "Counter high-ABV boards using Check, Breakthrough, Bell of Confusion, and Pukey Kiss."
 faq:
-  - q: "What is the character name of the demon in Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK?"
-    a: "The demon bartender and main heroine is named Femme Soule (ファム・サワー, also Romanized as Fam Sour or Fem Soule). She is designed by character artist odyk and voiced by Japanese singer/voice actress Nanahira."
-  - q: "Who is Femme Soule in Drunken Goddess Reflux?"
-    a: "Femme Soule is the demonic barfly patron and proprietor of Hell's Pandemonium bar. She challenges mortal visitors to life-or-death drinking games out of obsessive affection, seeking to bind your soul to her tavern."
-  - q: "What is Femme Soule's personality archetype?"
-    a: "Femme Soule exhibits a classic yandere demon personality: outwardly playful, flirtatious, and teasing in early rounds, but increasingly possessive, obsessive, and emotionally volatile as her intoxication deepens."
-  - q: "How can you tell if Femme Soule is bluffing?"
-    a: "When Femme Soule pushes a high-proof glass across the table while claiming it is safe, her demonic horns flare with crimson embers and she avoids direct eye contact for two seconds."
-  - q: "Can you defeat Femme Soule without using trick cards?"
-    a: "While theoretically possible with extraordinary luck, Femme Soule plays powerful demon cards in later rounds. Countering her moves with Drunken Tricks is essential on normal and hard difficulties."
+  - q: "Who is Femme Soule in Drunken Goddess Reflux / PUKEY GODDESS SHOT TRICK?"
+    a: "Femme Soule is the pink-horned demon bartender and main character of Pandemonium Bar in Hell. Designed by odyk and voiced by Nanahira, she challenges wandering souls to Russian-roulette shot matches for eternity."
+  - q: "How does Femme's Deception work during a duel?"
+    a: "Every time Femme Soule drinks 3 glasses, a demonic rule modifier triggers—altering gameplay by doubling or tripling ABV values, spawning special pours like Water or Hellspirytus, causing brain fog, or doubling Coin payouts."
+  - q: "What happens when Femme Soule reaches Story Level 3 and Level 4?"
+    a: "After you earn the Silver Key (Level 1) and Golden Key (Level 2), Femme swallows both keys at the start of Level 3, forcing 3 match wins to retrieve them. On Level 4+, her Hangover rule can turn your cards into Bad Buzz cards."
+  - q: "How do you beat Femme Soule reliably in later rounds?"
+    a: "Check the overhead ABV bottles first, use low-level Check cards on glasses you intend to leave for her, leverage Pukey Kiss at high intoxication to dump your meter onto her, and carry Breakthrough to smash forced lethal shots."
 ---
 
-In the shadowed booths of Pandemonium, your adversary is not a faceless dealer—she is **Femme Soule** (often searched as *Fam Sour*, *Femme Soul*, or the *Pukey Goddess character*), a liquor-soaked demoness whose fixation on your mortal soul is as deadly as it is endearing. Character designed by prominent illustrator **odyk** and brought to manic, magnetic life by celebrated voice actress **Nanahira**, Femme Soule embodies the chaotic spirit of an affectionate demon who would kill for you or kill you.
+At the bottom of Hell inside Pandemonium Bar sits **Femme Soule**—often searched as the *Drunken Goddess Reflux character* or *Pukey Goddess*. Designed by illustrator **odyk** and voiced with erratic yandere charm by **Nanahira**, she is both your obsessive companion and the boss of every Russian roulette duel.
 
-Whether you know the game through the [Drunken Goddess Reflux Wiki](/) or as *PUKEY GODDESS SHOT TRICK*, Femme Soule is the central star, final challenge, and sole opponent of every Russian roulette duel.
-
-To defeat her and claim your freedom, you must analyze her behavioral patterns, recognize the vocal and physical tells hidden within Nanahira's performance, counter her devastating demonic cards, and guide her Intoxication gauge past 100%.
+To push her past her limit first (triggering the **Pukey** victory) across Story Levels 1 through 4, you have to understand how **Femme's Deception** rewrites table rules mid-match and how her Level 3–4 gimmicks punish careless card hoarding.
 
 ---
 
-## Femme Soule Character Profile: Demon Lore & Personality
+## Femme Soule Character Profile & Story Role
 
-Understanding Femme Soule's psychological motivations is the key to predicting her moves across the mahogany counter.
-
-### Visual Appearance & Character Design
-Created by illustrator **odyk**, Femme Soule features a striking underworld aesthetic:
-- **Demonic Horns & Crimson Eyes**: Curved obsidian horns that glow subtly when channeling dark magic or bluffing high-proof shots.
-- **Twin-Tail Hairstyle**: Iconic white-blonde hair tied in loose twintails, disheveling as the duel intensifies and her intoxication climbs.
-- **Bartender Attire**: A tailored black waistcoat over a crisp rolled-sleeve shirt, giving her the appearance of a professional speakeasy proprietor before revealing her infernal nature.
-- **Expressive 2D/3D Animations**: Fluid facial transitions between smug superiority, blushing infatuation, and manic desperation.
-
-### Personality & Lore
-Femme Soule is the eternal barkeep of **Pandemonium**, Hell's most secluded speakeasy. Unlike cruel tormentors, her drive stems from desperate loneliness and obsessive romantic affection:
-1. **The Lonely Demoness**: Centuries of serving hollow souls left her yearning for a mortal partner with genuine spirit and resilience.
-2. **Yandere Affection**: She genuinely adores the player character. When she offers deadly 96% Spiritum, she views it not as murder, but as the only ritual capable of binding your soul to hers forever.
-3. **Emotional Volatility**: Her haughty, seductive exterior cracks under alcohol. By round three, her voice trembles with fear that you might actually defeat her and leave her alone in the dark.
-
-### Quick Facts & Canonical Attributes
-
-| Character Attribute | Canon Detail |
-| :--- | :--- |
-| **Character Name** | Femme Soule (ファム・サワー / Fam Sour) |
-| **Species / Race** | High Demon / Pandemonium Tavern Mistress |
-| **Character Designer** | odyk |
-| **Voice Actress (CV)** | Nanahira (ななひら) |
-| **Signature Drink** | [Brimstone Absinthe](/drinks/drunken-goddess-reflux-brimstone-absinthe-guide) (75% ABV) |
-| **Lethal Weakness** | Spiritum (96% ABV) combined with Sleight of Hand |
-| **Key Narrative Roles** | Main Boss, Romance Partner, Key to [All Endings](/endings/drunken-goddess-reflux-all-endings-guide) |
+- **Role**: Demon proprietor and sole opponent of Pandemonium Bar (featured on the [Drunken Goddess Reflux Wiki](/))
+- **Creator Credits**: Character illustration by **odyk**; Japanese voice acting by **Nanahira**; directed by **Fuyuki Hayashi** (**WHO YOU** / **Alliance Arts**)
+- **Core Goal**: Keep your own intoxication below maximum while forcing Femme to hit 100% first. Winning matches lets you explore Pandemonium Bar, buy Sin Souls with Coins, and pursue all [11 Endings](/endings/drunken-goddess-reflux-all-endings-guide).
 
 ---
 
-## Femme Soule's Three Psychological Phases
+## Femme's Deception: Rule Shifts Every 3 Glasses
 
-As Femme Soule consumes alcohol, her artificial intelligence shifts across three distinct combat phases:
+![Femme Soule Drinking Duel and Rule Cards](/images/guides/steam-screenshot-3.webp "Femme Soule across the Pandemonium Bar counter during high-stakes shot roulette.")
 
-```
-[Phase 1: 0% - 40% Intoxication] -> The Playful Seductress: Light teasing, predictable picks, zero cheating.
-[Phase 2: 41% - 75% Intoxication] -> The Obsessive Stalker: Aggressive bluffs, plays Triple Pain, glass swaps.
-[Phase 3: 76% - 99% Intoxication] -> The Desperate Hellspawn: Forced double toasts, frantic cling, erratic turns.
-```
+Unlike static turn-based duels, **Femme Soule bends the rules dynamically every time she drinks 3 glasses**. Active **Femme's Deception** rules reshape risk and reward on the fly:
 
-### Phase 1: The Playful Seductress (0% – 40%)
-During the opening round, Femme Soule acts like an amused lounge patron. She sips casually, comments on your mortal fragility, and adheres strictly to the basic rules of the duel. Her choices are largely determined by mathematical odds, making her prone to picking low-proof drinks. Use Phase 1 to stockpile trick cards and inspect the board.
-
-### Phase 2: The Obsessive Stalker (41% – 75%)
-As the alcohol takes hold, her eyes dilate and her demeanor shifts into possessive obsession. In Phase 2, she begins using her signature demon cards:
-- **Triple Pain**: Triples the intoxication of the next glass consumed.
-- **Hell's Swap**: Transposes two glasses on the mahogany counter.
-- **Demonic Glare**: Disables your ability to inspect glasses for one turn.
-
-When she plays *Triple Pain*, never drink from the table. Use *Sleight of Hand* or pass the turn to force the magnified penalty back onto her.
-
-### Phase 3: The Desperate Hellspawn (76% – 99%)
-In the endgame, her affection turns frantic. Terrified that you might win and escape her grasp, she attempts desperate maneuvers, including forced toasts where both players must drink adjacent glasses simultaneously. Her vocal delivery becomes breathless and chaotic.
-
-Learn how to survive this climactic stage in our [Survival Strategies Guide](/guide/drunken-goddess-reflux-survival-strategies).
-
----
-
-## Vocal Tells: Deciphering Nanahira's Voice Cues
-
-![Femme Soule Demon Boss Facing the Player](/images/guides/steam-screenshot-2.webp "Reading Femme Soule's facial expressions and smirk tells during high-proof rounds.")
-
-
-The sound design in Drunken Goddess Reflux is a vital gameplay system. Nanahira recorded hundreds of nuanced vocal takes, embedding subtle clues into Femme Soule's dialogue:
-
-| Voice Line / Vocal Cadence | Underlying Reality | Recommended Counter |
+| Rule / Mechanic | What Changes on the Table | Tactical Response |
 | :--- | :--- | :--- |
-| **Playful high-pitch giggle with rapid tempo** | Holding Safe Tonic (0% – 20%) | Safe to drink or allow her to take it |
-| **Drawn-out sultry whisper with vocal fry** | Holding Heavy Liquor (50% – 70%) | Swap glass or play defensive bluff |
-| **Sudden nervous stutter or voice crack** | Holding Lethal Spiritum (96%) | **DANGER**: Force her to drink immediately |
-| **Loud, theatrical toast announcement** | Playing *Triple Pain* trap | Use Napkin Spit or Sleight of Hand |
-
-Whenever she pauses before picking a glass and lets out an erratic hum, her AI is evaluating whether to bluff. If her gaze darts to the ice bucket on the bar, she knows the glass in front of her is hazardous.
-
----
-
-## Countering Her Demonic Deception Cards
-
-Femme Soule draws from a custom deck of infernal cards. Here is how to neutralize her most dangerous tactics:
-
-```
-Demon Card: Triple Pain -> Triples next drink damage.
-Counter: Play 'Sleight of Hand' to swap her glass with Spiritum. Result: Instant 100% Reflux!
-
-Demon Card: Hell's Swap -> Swaps your chosen glass with a mystery glass.
-Counter: Mark glasses mentally by noting rim defects; never trust her swapped placement.
-
-Demon Card: Devoted Cling -> Forces you to take the same drink she takes.
-Counter: Activate your 'Napkin Spit' to dump your portion while she absorbs full proof.
-```
-
-Master the full deck of player countermeasures in our [Drunken Tricks and Deception Cards Guide](/guide/drunken-goddess-reflux-drunken-tricks-guide).
+| **Double / Triple Multipliers** | Multiplies the effective ABV of pours on the board (e.g., base 3 becomes 9 ABV) | Always check *effective* ABV before locking in; avoid stacking *Demon's Blessing* blindly |
+| **Water Chaser / Armageddon** | Injects **0 ABV Water** duds or volatile high-ABV **Hellspirytus** into the 3-glass pool | Use **Check** on suspicious shots; leave heavy traps for Femme |
+| **Coin Payout Multipliers** | Doubles Coin rewards from rounds | Farm extra Coins here to unlock Seven Deadly Sins Souls between matches |
+| **Astaquila Scaling** | Ties **Astaquila** pour strength to half of Femme's current intoxication | Deadly closer late-round—watch who draws first |
+| **Hangover (Level 4+)** | Converts one of your normal cards into a **Bad Buzz** card | Spend key deception cards proactively rather than hoarding full hands |
 
 ---
 
-## Dialogue Choices and Romance Branches
+## Story Levels 1–4 Boss Progression & Counters
 
-Between drinks, Femme Soule initiates interactive dialogue prompts. Your answers influence her alcohol tolerance and narrative flags:
+Each Story Level escalates overhead ABV distributions and unlocks new bar exploration branches:
 
-1. **Rebellious Answers ("I'm leaving this hellhole tonight")**: Lowers her affection, increases her aggression, and drives towards the [True Ending Escape](/endings/drunken-goddess-reflux-true-ending-freedom).
-2. **Affectionate Answers ("You look breathtaking under the neon, Femme")**: Raises her affection, grants bonus Skull Coins, but makes her more likely to trigger the [Eternal Partner Romance Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
-3. **Chaotic Answers ("Let's see who dies first!")**: Increases overall game tempo, leading toward the [Mutual Reflux Secret Ending](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending).
-
----
-
-## Pro Tip: The Jukebox Distraction
-
-Before starting a round, walk to the Jukebox in Pandemonium and select the high-tempo track *"DEMON'S SHOT"*. The loud bass causes Femme Soule to bob her head rhythmically during turns, reducing the window of time she spends analyzing your glass picks by approximately 25%.
+1. **Level 1 & Level 2 (Silver & Golden Keys)**: Win 3 matches on Level 1 to claim the **Silver Key** from the wall mirror, then win 3 matches on Level 2 to claim the **Golden Key**.
+2. **Level 3 (Swallowed Keys & Goddess Fragment)**: Femme Soule swallows both keys! You must defeat her across **3 consecutive matches** to reclaim the Silver and Golden Keys. While on Level 3, play **Pukey Kiss** cleanly to progress toward the **Goddess Fragment** required for the true ending.
+3. **Level 4 (Hangover & Climax)**: Rules cycle fast with **Hangover** turning cards into *Bad Buzz* penalties. Reaching the end of Level 4 lets you choose between **Close Hell** (*GODDESS REGAINED* if holding the Fragment) or **Keep Toasting** (*PARADISE LOST*).
 
 ---
 
-## Related Guides & Next Steps
+## Top 4 Counters Against Femme Soule
 
-Continue mastering the encounter with Femme Soule:
-- Learn the basics in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
-- See the full drink rankings in [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Review all ending routes in [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
-- Check the official music credits in [OST and DEMON'S SHOT Tracklist](/codes/drunken-goddess-reflux-ost-demons-shot-tracklist).
+- **Check the Glass You Plan to Leave**: Never waste early *Check* cards on every cup—check one high-suspicion glass; if it is a heavy ABV or *Hellspirytus* trap, take a safer option and leave the trap for Femme.
+- **Dump Intoxication with Pukey Kiss**: When your gauge climbs near its cap, **Pukey Kiss** converts danger into lethal offense by transferring a massive chunk of your accumulated intoxication directly onto Femme.
+- **Force Multi-Glass Turns with Bell of Confusion**: At high card levels (MAX removes fail chance), **Bell of Confusion** forces Femme to drink **two** glasses in one turn, accelerating both her intoxication spike and her 3-drink rule cycle.
+- **Cancel Lethal Spikes with Breakthrough**: Always try to keep **Breakthrough** in reserve on Level 3–4 so you can smash an unavoidable multiplied shot and skip taking damage on your turn.
 
+Explore all card upgrades in our [Drunken Deception Cards Guide](/guide/drunken-goddess-reflux-drunken-tricks-guide), review [Russian Roulette Mechanics](/guide/drunken-goddess-reflux-russian-roulette-mechanics), or study the [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).

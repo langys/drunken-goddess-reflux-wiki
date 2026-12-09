@@ -64,75 +64,75 @@
     "guidesTitle": "All {hub} Guides",
     "guide": {
       "label": "Guides",
-      "description": "Russian roulette survival walkthroughs, mechanics, and bar exploration.",
+      "description": "3-glass Russian roulette walkthroughs, Femme's Deception rules, Candles & cards.",
       "overview": [
-        "Pandemonium's mahogany bar counter runs on deceptive simplicity: six to eight unlabelled shot glasses stand between you and the obsessive demon Femme Soule. Surviving requires balancing your Intoxication Gauge (0%–100%) while tracking visual glass tells such as meniscus tension, vapor, and bubbles.",
-        "Whether you are facing Round 1 for the first time or perfecting high-risk late-game bluffs, this hub compiles core Russian roulette probability rules, Ice Pick emergency resets, Femme Soule dialogue tells, and 3D bar exploration secrets."
+        "Pandemonium Bar runs on deceptively tense table math: 3 shot glasses sit between you and Femme Soule while overhead bottles display the hidden ABV spread (such as 1, 3, 9, or ?). Winning requires managing Candles, reading Femme's Deception rule shifts every 3 drinks, and balancing intoxication.",
+        "Whether you are entering Story Level 1 for the first time or surviving Hangover and Armageddon on Level 4, this hub compiles 3-glass rules, Cool Off risk math, all 10 Drunken Deception cards, and bar exploration secrets."
       ],
       "pillars": [
         {
-          "title": "Intoxication & Ice Pick Control",
-          "body": "Keep Intoxication below 75% early and reserve the Ice Pick solely for 85%+ emergencies to clear 3 intoxication points without sacrificing Soul Stability."
+          "title": "Cool Off & Candle Reserves",
+          "body": "Build Candles at Player Levels 3, 6, and 10 to survive losses, and only play Cool Off when necessary since it permanently shrinks max intoxication limit for that phase."
         },
         {
-          "title": "Reading Femme Soule's Tells",
-          "body": "Track subtle facial smirks and Nanahira's voice inflections to catch when the demon bluffs high-proof spirits or queues Triple Multiplier cards."
+          "title": "Surviving Femme's Deception",
+          "body": "Every 3 drinks Femme takes activates new modifiers—Double/Triple ABV, Water Chaser, Armageddon, or Level 4 Hangover Bad Buzz penalties."
         },
         {
-          "title": "Drunken Barfly Tricks",
-          "body": "Unlock Tier 1 and Tier 2 deception cards—like Glass Swap and False Toast—as your blood-alcohol level rises to turn forced shots back across the bar."
+          "title": "Drunken Deception Cards",
+          "body": "Unlock cards by getting tipsy, then upgrade them from Level 1 to MAX with Seven Deadly Sins Souls bought after matches to unleash Check, Breakthrough, Bell of Confusion, and Pukey Kiss."
         }
       ],
       "faqHeading": "Guides & Survival FAQ",
       "faqItems": [
         {
           "q": "How do you survive early rounds in Drunken Goddess Reflux?",
-          "a": "Inspect each glass for meniscus bubbles and subtle vapor before drinking, use 0% Void Tonic shots to cycle turns safely, and save your deception cards for lethal high-proof rounds."
+          "a": "Read the overhead ABV spread bottles first, take safe drinks to unlock your Check card, isolate 9 ABV or Hellspirytus traps for Femme Soule, and always explore the bar after wins."
         },
         {
-          "q": "When should you use the Ice Pick emergency reset?",
-          "a": "Only use the Ice Pick when your Intoxication Gauge reaches 85% or higher before an unavoidable shot. It removes 3 intoxication points at the cost of slight hand tremor and Soul Stability."
+          "q": "What does the Cool Off card do and why is it risky?",
+          "a": "Cool Off drops your current intoxication immediately at the cost of permanently reducing your maximum capacity for that phase—overusing it until capacity hits zero triggers the SELF-POLLUTION ending."
         },
         {
           "q": "What can you discover while exploring Pandemonium Bar?",
-          "a": "Between drinking duels, 3D exploration reveals lore notes, secret cocktail recipe hints, contraband resets, and numerical keypad passwords for the Neon Jukebox."
+          "a": "Between matches, sweep the bar for glowing Seven Deadly Sins Souls (to unlock House Specials), 3 Cursed Souls near the restroom mirror, 3 hidden paintings, and the +50 Coin Black Bunny."
         }
       ]
     },
     "drinks": {
       "label": "Drinks",
-      "description": "Alcohol proof ratings, Spiritum mechanics, tricks, and drink tier lists.",
+      "description": "House Specials, Hellspirytus, Astaquila, Water duds, and Sin Soul unlocks.",
       "overview": [
-        "Every beverage poured at Pandemonium carries a distinct ABV proof rating, visual signature, and status modifier. Understanding the gap between harmless 0% Void Tonic turn-cyclers and lethal 96% Spiritum finishers dictates who expels their soul first.",
-        "Browse the complete Drink Tier List, lethal Spiritum spawn rates, Brimstone Absinthe sensory trade-offs, underground cocktail recipes, and contraband Holy Water spawn locations."
+        "Every shot poured in Pandemonium depends on the round's overhead ABV spread (1, 3, 9, ?), active Femme's Deception modifiers, and which Seven Deadly Sins House Specials you have unlocked with Coins.",
+        "Browse the ranked Drink Tier List alongside complete unlock paths for Water (0 ABV), Hellspirytus (9 ABV), Astaquila, and all seven Sin Specials (Lucifabsinthe, Mammotreau, Asmoretto, Leviavit, Beelzebourbon, Satavodka, and Belphemead)."
       ],
       "pillars": [
         {
-          "title": "S-Tier Finishers & Resets",
-          "body": "Spiritum (96% ABV) ends rounds instantly when forced on Femme Soule, while Holy Water Contraband offers a 0% ABV emergency purge."
+          "title": "S-Tier Finishers: Hellspirytus & Astaquila",
+          "body": "Hellspirytus hits with 9 ABV base lethality (and powers 99 ABV combos), while late-game Astaquila scales with half of Femme's intoxication."
         },
         {
-          "title": "High-Risk Sensory Spirits",
-          "body": "A-Tier pours like Brimstone Absinthe (75%) and Infernal Mezcal (65%) trade heavy intoxication spikes for powerful sensory reveal cues."
+          "title": "7 Deadly Sins House Specials",
+          "body": "Buy Prideful, Greedy, Lustful, Envious, Gluttonous, Wrathful, and Slothful Sin Souls between matches to add all 7 themed drinks and earn their Steam trophies."
         },
         {
-          "title": "Turn-Cycling & Mixology",
-          "body": "Low-ABV lagers and tonics preserve meter headroom, while intermission mixology unlocks hidden drinks tied directly to secret ending branches."
+          "title": "0 ABV Water & Multiplier Math",
+          "body": "Under Water Chaser or Heaven or Hell, 0 ABV Water creates safe turns—while Double/Triple rules require tracking effective ABV carefully."
         }
       ],
       "faqHeading": "Drinks & Tier List FAQ",
       "faqItems": [
         {
-          "q": "What is the deadliest drink in Drunken Goddess Reflux?",
-          "a": "Spiritum (96% ABV) is the highest-lethality spirit on the counter, capable of pushing either contestant straight past the 100% Reflux Threshold in critical rounds."
+          "q": "What are the deadliest pours in Drunken Goddess Reflux?",
+          "a": "Hellspirytus (9 ABV base) and late-match Astaquila (which scales off Femme Soule's halved intoxication) are the strongest offensive pours, especially under Double or Triple rules."
         },
         {
-          "q": "Does Holy Water Contraband hurt your Intoxication meter?",
-          "a": "No. Holy Water is a 0% ABV contraband reset tool that purges accumulated intoxication when discovered and deployed at the right turn."
+          "q": "How do you unlock Leviavit and the other Sin House Specials?",
+          "a": "Sweep Pandemonium Bar after victories and spend Coins on Sin Souls. Note that Envious Soul I (Leviavit) requires unlocking four other House Specials first."
         },
         {
-          "q": "How do cocktail recipes affect gameplay outside duels?",
-          "a": "Combining discovered underworld ingredients during 3D bar intermissions unlocks custom brews, lore triggers, and secret routes such as the Hell Bartender ending."
+          "q": "How do you reach 99 ABV on a single glass?",
+          "a": "Stack Demon's Blessing with Femme's Double or Triple Deception modifiers on a heavy pour to reach the 99 ABV cap during glass selection—no need to drink it to earn the achievement."
         }
       ]
     },

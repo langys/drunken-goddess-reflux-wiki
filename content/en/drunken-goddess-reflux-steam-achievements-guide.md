@@ -1,134 +1,119 @@
 ---
-title: "Steam Achievements Guide: 100% Completion Walkthrough"
-description: "Full 100% Steam achievements guide for Drunken Goddess Reflux with unlock criteria, hidden trophies, and optimal routing."
+title: "Steam Achievements Guide: All 35 Trophies & 100% Roadmap"
+description: "Complete 35 Steam achievements guide for Drunken Goddess Reflux (21 visible + 14 hidden), covering all 11 endings, House Specials, 99 ABV, and the Black Bunny."
 hub: "codes"
 slug: "drunken-goddess-reflux-steam-achievements-guide"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/steam-achievements.webp"
-imageAlt: "Steam Achievements 100% Platinum Guide"
-imageCaption: "100% completion roadmap covering all 32 hidden and combat Steam achievements."
+imageAlt: "Steam Achievements 100% Guide for Drunken Goddess Reflux"
+imageCaption: "Checklist for all 35 Steam achievements (21 visible and 14 hidden) in Drunken Goddess Reflux."
 quickGuide:
-  - "Drunken Goddess Reflux features 25 total Steam achievements (1 Platinum equivalent)."
-  - "7 achievements are tied directly to the 'Seven Flavors of Ruin' ending outcomes."
-  - "'Iron Liver' requires defeating Femme Soule without ever using the Ice Pick."
-  - "'Master Mixologist' is unlocked by discovering and crafting all 6 secret cocktails."
-  - "Full 100% completion can be achieved in 3 optimized playthroughs."
+  - "Drunken Goddess Reflux features 35 total Steam achievements: 21 visible and 14 hidden."
+  - "Grab PERDITION early while sitting at 0 Candles before Player Level unlocks extra lives."
+  - "Open the two-key door before taking the 3rd Cursed Soul for RIVEDER LE STELLE, then reopen for I'm In (COCYTUS)."
+  - "Nine visible trophies unlock simply by ordering/drinking Water, Astaquila, Hellspirytus, and the 7 Sin Specials."
+  - "Secret duel feats include reaching a 99 ABV glass, catching a Bad Buzz card on Level 4, and finding the Bunny."
 faq:
   - q: "How many achievements are in Drunken Goddess Reflux?"
-    a: "There are 25 Steam achievements, covering story progression, ending variations, exploration secrets in Pandemonium, mixology mastery, and extreme survival challenges."
-  - q: "What is the hardest achievement in Drunken Goddess Reflux?"
-    a: "The hardest achievement is 'Iron Liver', which requires completing Round 3 and defeating Femme Soule without ever using the Ice Pick to reset your intoxication."
-  - q: "Can you unlock achievements in offline mode?"
-    a: "Yes. Achievements are tracked locally and will sync with your Steam profile once you reconnect to the internet."
+    a: "There are 35 Steam achievements total: 21 visible achievements (covering matches, drinks, cards, and combat milestones) and 14 hidden achievements (tied to keys, endings, and the Bunny secret)."
+  - q: "How do you unlock the hidden Bunny achievement?"
+    a: "After winning matches, search Pandemonium Bar—including Femme Soule's private quarters—for a small black bunny spawning at random spots. Interacting with it awards +50 Coins and the Bunny achievement."
+  - q: "How do you get the 99 achievement in Drunken Goddess Reflux?"
+    a: "Raise a single shot glass on the table to the 99 ABV display cap by stacking multipliers such as Demon's Blessing and Femme's Double or Triple rules. You do not need to survive drinking it—reaching 99 during glass selection unlocks it."
+  - q: "How do you unlock the Bad Buzz achievement?"
+    a: "Reach Story Level 4 onward, where Femme Soule activates her Hangover deception rule to transform one of your normal cards into a Bad Buzz card."
 ---
 
-For achievement hunters and completionists, **Drunken Goddess Reflux** offers a deeply satisfying trophy roadmap. With 25 carefully crafted Steam achievements designed by WHO YOU, the challenge spans high-stakes mathematical survival, puzzle exploration throughout the 3D bar environment, intricate mixology recipes, and mastering all seven narrative conclusions.
-
-This 100% completion guide categorizes all 25 achievements, provides step-by-step unlock instructions, and charts an optimal 3-playthrough route to secure every trophy with zero wasted time.
+**Drunken Goddess Reflux** (`App ID 4150720`) ships with **35 Steam achievements** split cleanly into **21 visible trophies** and **14 hidden trophies**. Because most endings allow you to resume your save afterward—keeping your Player Level, Coins, and unlocked Sin Souls—you can collect almost everything on a single run if you grab the Candle-sensitive and Cursed-Soul-ordered triggers in the right order.
 
 ---
 
-## 3-Playthrough 100% Roadmap
+## Anti-Lockout 100% Completion Roadmap
 
 ```
-PLAYTHROUGH 1: The Purist Escape (True Ending + Iron Liver)
-├── Focus on defiant dialogue flags.
-├── Acquire Holy Water Contraband to manage Intoxication.
-├── NEVER touch the Ice Pick.
-└── Unlocks: 'Morning Sunlight', 'Iron Liver', 'First Sip', 'Clean Hands'.
+STAGE 1: Zero Candles & Early Milestones
+├── Lose with 0 Candles left ───────────────► PERDITION
+├── Lose via Overkill on restroom stairs ───► DARLING DIED
+└── Overuse Cool Off until max limit hits 0 ► SELF-POLLUTION
 
-PLAYTHROUGH 2: The Devoted Barkeep (Romance & Career Endings)
-├── Focus on flirty dialogue and gift Devoted Maiden's Kiss.
-├── Collect all 4 Bartender Logbooks in the cellar/lounge.
-├── Branch save before Round 3:
-│   ├── Branch A: Refuse elevator -> 'Till Death Do Us Part'.
-│   └── Branch B: Present Forbidden Elixir -> 'Under New Management'.
-└── Unlocks: 'Master Mixologist', 'Barfly Historian', 'Under New Management'.
+STAGE 2: Bar Secrets & Level 1–3 Keys
+├── Beat Lv1 (3 wins) & check wall mirror ──► Silver Key
+├── Beat Lv2 (3 wins) & reclaim on Lv3 ─────► Golden Key
+├── Enter Femme's room 3 times ─────────────► LUSSURIA
+├── Inspect 3 paintings in order ───────────► PANDORA'S BOX
+├── Hunt random Black Bunny spawn (+50g) ───► Bunny
+└── Open 2-key door BEFORE 3rd Cursed Soul ─► RIVEDER LE STELLE
+    └── Grab 3rd Cursed Soul & reopen ──────► I'm In (COCYTUS)
 
-PLAYTHROUGH 3: The Chaos Run (Mutual Reflux & Grim Fates)
-├── Overuse Ice Pick 3 times in Round 1 -> 'Blunt Instrument'.
-├── Restart, setup Tied Souls in Round 3 -> 'Soul Twins'.
-└── Unlocks: 'Soul Twins', 'A Light Drinker', 'House Special', 'Pandemonium Platinum'.
+STAGE 3: Level 4 Climax, Cards & House Specials
+├── Play Pukey Kiss on Lv3 ─────────────────► Pukey Kiss + Goddess Fragment
+├── Hit 99 ABV on a single glass ───────────► 99
+├── Get a Bad Buzz card under Lv4 Hangover ─► Bad Buzz
+├── Beat Lv4 with Fragment: Close Hell ─────► GODDESS REGAINED
+└── Beat Lv4: Keep Toasting ────────────────► PARADISE LOST (unlocks 99 Showdowns)
 ```
 
----
-
-## Story & Ending Achievements (7 Trophies)
-
-![Steam Achievement Milestones and Duel Gauges](/images/guides/steam-screenshot-4.webp "Tracking high-intoxication clutch wins and secret achievement unlocks.")
-
-
-These achievements correspond directly to the narrative paths detailed in our [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide):
-
-### 1. Morning Sunlight (Gold)
-- **Condition**: Complete Ending 1 (Reclaimed Dawn). Defeat Femme Soule and escape Pandemonium via the elevator.
-- **Walkthrough**: [True Ending Freedom Walkthrough](/endings/drunken-goddess-reflux-true-ending-freedom).
-
-### 2. Till Death Do Us Part (Silver)
-- **Condition**: Complete Ending 2 (Eternal Pour). Accept Femme Soule's romance and stay in Hell forever.
-- **Walkthrough**: [Eternal Partner Romance Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
-
-### 3. A Light Drinker (Bronze)
-- **Condition**: Complete Ending 3 (Soul-Spilled Husk). Suffer soul reflux during Round 1 or 2.
-
-### 4. Soul Twins (Gold)
-- **Condition**: Complete Ending 4 (Mutual Reflux). Force both player and demon to 100% Intoxication simultaneously.
-- **Walkthrough**: [Mutual Reflux Secret Ending](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending).
-
-### 5. Under New Management (Gold)
-- **Condition**: Complete Ending 5 (Hell Bartender). Craft the Forbidden Elixir and take over Pandemonium.
-- **Walkthrough**: [Hell Bartender Ending](/endings/drunken-goddess-reflux-hell-bartender-ending).
-
-### 6. Blunt Instrument (Bronze)
-- **Condition**: Complete Ending 6 (Void Blackout). Deplete your Soul Stability to zero using the [Ice Pick](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide).
-
-### 7. House Special (Bronze)
-- **Condition**: Complete Ending 7 (Demon's Cocktail). Drink Cursed Tequila at 95%+ Intoxication.
+For full narrative details on every route, check our [All 11 Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide) and [Secrets & No-Code Guide](/codes/drunken-goddess-reflux-codes-and-passwords).
 
 ---
 
-## Survival & Challenge Achievements (8 Trophies)
+## All 21 Visible Steam Achievements
 
-| Achievement Name | Difficulty | Condition | Optimal Strategy |
+![Steam Achievement Milestones and Duel Gauges](/images/guides/steam-screenshot-4.webp "Tracking high-intoxication clutch wins, drinks, and Steam achievement unlocks.")
+
+### Story, Duel & Special Mechanics (11 Achievements)
+
+| # | Achievement | Unlock Condition / Official Subtitle |
+| :--- | :--- | :--- |
+| 1 | **First Toast** | Complete the opening prologue toast (*"I took your first time, Darling."*) |
+| 2 | **Pukey** | Push [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide)'s intoxication to capacity and win the duel |
+| 3 | **Drunken Deception** | Activate any [Drunken Deception card](/guide/drunken-goddess-reflux-drunken-tricks-guide) during a match |
+| 4 | **Bad Buzz** | Receive a **Bad Buzz** card in hand (triggered by Femme's Level 4+ *Hangover* rule) |
+| 5 | **Pukey Kiss** | Play the **Pukey Kiss** card to transfer your accumulated intoxication to Femme |
+| 6 | **99** | Scale any shot glass to **99 ABV** using multipliers like *Demon's Blessing* or *Double/Triple* |
+| 7 | **Engagement Shot** | Story progression duel milestone (*"I vow to share a toast with my Darling for all eternity."*) |
+| 8 | **One-Night Stand** | Story progression milestone (*"Did you have sweet dreams?"*) |
+| 9 | **COCYTUS** | Clear / reach the Cocytus milestone (*"Puke it all out."*) |
+| 10 | **DELIRIUM** | Reach the high-stakes late stage (*"This is where the real Hell begins, you know?"*) |
+| 11 | **Flat Broke** | Drop to zero Coins (*"It's sad, but... even in Hell, money talks."*) |
+
+### House Specials & Drink Achievements (10 Achievements)
+
+Unlock the Seven Deadly Sins liquors by inspecting glowing **Sin Souls** around Pandemonium Bar after victories and buying them with Coins, then order/drink each pour in a match (see our [All Drinks & House Specials Catalog](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog)):
+
+| # | Achievement | Related Pour / Sin Soul |
+| :--- | :--- | :--- |
+| 12 | **Water** | Drink **Water** (0 ABV dud under *Water Chaser* / *Heaven or Hell*) |
+| 13 | **Lucifabsinthe** | Order/drink **Lucifabsinthe** (*Prideful Soul I*) |
+| 14 | **Mammotreau** | Order/drink **Mammotreau** (*Greedy Soul I*) |
+| 15 | **Asmoretto** | Order/drink **Asmoretto** (*Lustful Soul I*, after visiting Femme's room) |
+| 16 | **Leviavit** | Order/drink **Leviavit** (*Envious Soul I*, unlocks after 4 other specials) |
+| 17 | **Beelzebourbon** | Order/drink **Beelzebourbon** (*Gluttonous Soul I*) |
+| 18 | **Satavodka** | Order/drink **Satavodka** (*Wrathful Soul I*) |
+| 19 | **Belphemead** | Order/drink **Belphemead** (*Slothful Soul I*) |
+| 20 | **Hellspirytus** | Drink **Hellspirytus** (9 ABV heavy hell-spirit) |
+| 21 | **Astaquila** | Drink **Astaquila** (late-game tequila scaling off Femme's halved intoxication) |
+
+---
+
+## All 14 Hidden Steam Achievements
+
+| # | Achievement | Category | Unlock Condition |
 | :--- | :--- | :--- | :--- |
-| **First Sip** | Easy | Win Round 1 of the drinking duel. | Focus on low-proof drinks in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide). |
-| **Iron Liver** | Hard | Win the game without using the Ice Pick. | Smuggle [Holy Water Contraband](/drinks/drunken-goddess-reflux-holy-water-contraband) to clear intoxication. |
-| **Close Call** | Medium | Finish a round with Intoxication between 95% and 99%. | Drink Diluted Lager at 90% meter. |
-| **Checkmate Pour** | Medium | Feed Spiritum to Femme Soule while Triple Pain is active. | Use Sleight of Hand as detailed in [Spiritum Guide](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide). |
-| **Card Shark** | Medium | Play 10 Drunken Trick cards in a single run. | Use [Drunken Tricks](/guide/drunken-goddess-reflux-drunken-tricks-guide) frequently. |
-| **Clean Hands** | Hard | Win a game without suffering any hand tremor penalty. | Zero Ice Pick uses and drink warm water at bar. |
-| **Speed Demon** | Hard | Complete all 3 drinking rounds in under 8 minutes. | Skip inspections and rely on audio tells. |
-| **The Hard Way** | Master | Defeat Femme Soule without playing any Drunken Trick cards. | Pure probability management in [Survival Strategies](/guide/drunken-goddess-reflux-survival-strategies). |
+| 22 | **Silver Key** | Key Item | Clear Story Level 1 (3 duels) and claim the key from the bar wall mirror |
+| 23 | **Golden Key** | Key Item | Clear Story Level 2 (and win 3 Level 3 matches to reclaim both swallowed keys) |
+| 24 | **Goddess Fragment** | Key Item | Obtain the Goddess Fragment on Story Level 3 (linked to the *Pukey Kiss* mechanic) |
+| 25 | **Bunny** | Secret | Find and click the small **Black Bunny** spawning randomly around the bar (+50 Coins) |
+| 26 | **PERDITION** | Ending | Lose a showdown while holding **0 Candles** (extra lives) |
+| 27 | **LUSSURIA** | Ending | Enter Femme Soule's private room **3 times** in one playthrough |
+| 28 | **RIVEDER LE STELLE** | Ending | Open the two-key door **before** collecting all 3 Cursed Souls |
+| 29 | **I'm In** | Ending | Collect all **3 Cursed Souls**, then open the two-key door (**COCYTUS** ending) |
+| 30 | **DARLING DIED** | Ending | Suffer an Overkill defeat and fall on the restroom stairs |
+| 31 | **SELF-POLLUTION** | Ending | Excessively play **Cool Off** until your max intoxication limit drops to 0 |
+| 32 | **PANDORA'S BOX** | Ending | Examine Femme's **3 paintings** in sequential order (Room → Restroom → Suit of armor) |
+| 33 | **BEHOLD, HELL IS WITHIN YOU** | Ending | Attempt to Close Hell on Level 4 **without** the Goddess Fragment |
+| 34 | **GODDESS REGAINED** | Ending | Finish Level 4 **with** the Goddess Fragment and choose **Close Hell** |
+| 35 | **PARADISE LOST** | Ending | Finish Level 4 and choose **Keep Toasting** (also unlocks *99 Showdowns in Hell*) |
 
----
-
-## Exploration & Secrets Achievements (10 Trophies)
-
-- **Barfly Historian (Silver)**: Find all 5 handwritten napkins scattered across Pandemonium. Locations in [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
-- **Master Mixologist (Gold)**: Successfully brew all 6 unique recipes at the cocktail shaker. Full guide in [Cocktail Recipes and Mixology](/drinks/drunken-goddess-reflux-cocktail-recipes-mixology).
-- **Contraband in Hell (Bronze)**: Unlock the cellar door and obtain Holy Water Contraband.
-- **Jukebox Hero (Bronze)**: Play 5 different tracks on the lounge neon jukebox. See [OST Guide](/codes/drunken-goddess-reflux-ost-demons-shot-tracklist).
-- **Secret Code Breaker (Bronze)**: Successfully redeem any promo code in the pause menu. Active list in [Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
-- **Sore Knuckles (Bronze)**: Use the Ice Pick for the very first time.
-- **Green Fairy Sight (Bronze)**: Activate Green Fairy Vision by drinking [Brimstone Absinthe](/drinks/drunken-goddess-reflux-brimstone-absinthe-guide).
-- **VIP Lounge Access (Bronze)**: Sit on the red velvet sofa in the VIP booth.
-- **Tears of a Demon (Silver)**: Trigger all 15 unique emotional dialogue lines from Nanahira during Phase 3.
-- **Pandemonium Platinum (Platinum)**: Unlock all 24 other achievements.
-
----
-
-## Pro Tip: Speedrunning "Master Mixologist"
-
-You do not need to brew all six cocktails in one run. The game saves discovered recipes across all your profile saves. If you crafted four cocktails in Playthrough 1, you only need to craft the remaining two in Playthrough 2 to pop the achievement!
-
----
-
-## Related Guides & Next Steps
-
-Continue your trophy hunt:
-- Master the duel fundamentals in [Russian Roulette Rules Explained](/guide/drunken-goddess-reflux-russian-roulette-mechanics).
-- Study all liquid properties in [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Learn how to escape Hell alive in [True Ending Walkthrough](/endings/drunken-goddess-reflux-true-ending-freedom).
-- Check PC settings in [PC Controls and Settings Guide](/codes/drunken-goddess-reflux-pc-controls-and-settings).
-
+Need deck setups to survive Level 4 and farm Coins safely? Read our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide) and [Release Date & PC Specs](/codes/drunken-goddess-reflux-release-date-platforms-specs).

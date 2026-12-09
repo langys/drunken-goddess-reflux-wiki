@@ -20,15 +20,15 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-beginner-guide',
     hub: 'guide',
-    title: 'Beginner Guide: Tips and Russian Roulette Mechanics',
-    description: 'Master Drunken Goddess Reflux with beginner tips on shot roulette, intoxication meters, ice pick resets, and surviving Hell\'s Pandemonium bar.',
+    title: 'Beginner Guide: 3-Glass Rules, Candles & Survival Tips',
+    description: 'Essential post-launch beginner guide for Drunken Goddess Reflux. Master 3-glass shot rounds, overhead ABV clues, Candles, and Drunken Deception cards.',
     priority: 1,
   },
   {
     slug: 'drunken-goddess-reflux-russian-roulette-mechanics',
     hub: 'guide',
-    title: 'Russian Roulette Rules: Proof Odds & Mechanics Explained',
-    description: 'Understand shot selection, proof mechanics, turn order, and rule-breaking systems in Drunken Goddess Reflux\'s demon drinking contest.',
+    title: 'Russian Roulette Rules: 3-Glass Math, Multipliers & Odds',
+    description: 'Complete post-launch rules for Drunken Goddess Reflux: 3-glass shot pools, overhead ABV numbers, Double/Triple multipliers, and Femme\'s Deception cycle.',
     priority: 1,
   },
   {
@@ -41,15 +41,15 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-femme-soule-boss-guide',
     hub: 'guide',
-    title: 'Femme Soule Boss Guide: Dialogue, Tells and Counters',
-    description: 'Learn Femme Soule\'s drinking patterns, voice line tells by Nanahira, bluff counters, and how to force the demon to vomit her soul.',
+    title: 'Femme Soule Boss Guide: Deception Rules & Story Counters',
+    description: 'Complete Femme Soule character guide and duel boss tactics in Drunken Goddess Reflux: Femme\'s Deception rules, Level 1–4 progression, and card counters.',
     priority: 1,
   },
   {
     slug: 'drunken-goddess-reflux-pandemonium-bar-secrets',
     hub: 'guide',
-    title: 'Pandemonium Bar Secrets and 3D Exploration Guide',
-    description: 'Explore the Pandemonium bar in Drunken Goddess Reflux. Uncover hidden lore notes, secret cocktail ingredients, and patron interactions.',
+    title: 'Pandemonium Bar Secrets: Souls, Keys, Paintings & Bunny',
+    description: 'Complete Pandemonium Bar exploration guide for Drunken Goddess Reflux: Sin Souls, 3 Cursed Souls, Silver & Golden Keys, 3 paintings, and the Black Bunny.',
     priority: 1,
   },
   {
@@ -62,8 +62,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-drunken-tricks-guide',
     hub: 'guide',
-    title: 'Drunken Tricks & Deception Cards Complete Guide',
-    description: 'Unlock and execute all drunken tricks and deception cards in Drunken Goddess Reflux, from glass swapping to multiplier bluffing.',
+    title: 'Drunken Deception Cards Guide: All 10 Cards & Combos',
+    description: 'Complete guide to all 10 Drunken Deception cards in Drunken Goddess Reflux: Check, Double Fist, Cool Off, Pukey Kiss, Bell of Confusion, and 99 ABV combos.',
     priority: 1,
   },
 
@@ -71,8 +71,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-drink-tier-list',
     hub: 'drinks',
-    title: 'Drink Tier List: Best Spirits and Lethal Shots Ranked',
-    description: 'Ranked tier list of all drinks and spirits in Drunken Goddess Reflux by proof, tactical utility, debuff severity, and lethality.',
+    title: 'Drink Tier List: Best House Specials & Lethal Pours',
+    description: 'Post-launch Drunken Goddess Reflux drink tier list ranking Hellspirytus, Astaquila, Water, and all 7 Deadly Sins House Specials by risk and match impact.',
     priority: 1,
   },
   {
@@ -85,8 +85,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-all-drinks-proof-catalog',
     hub: 'drinks',
-    title: 'All Drinks & Proof Catalog: Complete Beverage Database',
-    description: 'Complete drink catalog in Drunken Goddess Reflux listing exact alcohol percentages, visual tells, glass markings, and soul gauge damage.',
+    title: 'All Drinks & House Specials: ABV Rules & Sin Souls',
+    description: 'Verified Drunken Goddess Reflux drink database: how overhead ABV bands (1, 3, 9, ?), Water, Hellspirytus, Astaquila, and all 7 Deadly Sins House Specials work.',
     priority: 1,
   },
   {
@@ -166,8 +166,8 @@ export const pages: PageEntry[] = [
   {
     slug: 'drunken-goddess-reflux-steam-achievements-guide',
     hub: 'codes',
-    title: 'Steam Achievements Guide: 100% Completion Walkthrough',
-    description: 'Full 100% Steam achievements guide for Drunken Goddess Reflux with unlock criteria, hidden trophies, and optimal routing.',
+    title: 'Steam Achievements Guide: All 35 Trophies & 100% Roadmap',
+    description: 'Complete 35 Steam achievements guide for Drunken Goddess Reflux (21 visible + 14 hidden), covering all 11 endings, House Specials, 99 ABV, and the Black Bunny.',
     priority: 1,
   },
   {
