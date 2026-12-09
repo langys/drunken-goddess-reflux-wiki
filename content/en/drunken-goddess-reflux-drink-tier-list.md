@@ -1,143 +1,75 @@
 ---
-title: "Drink Tier List: Best Liquors, Proof Ratings & Lethal Combos"
-description: "Ranked tier list of all liquors and cocktails in Drunken Goddess Reflux. Discover the best high-proof spirits, lethal combos, and Holy Water reset tools."
+title: "Drink Tier List: Best House Specials & Lethal Pours"
+description: "Post-launch Drunken Goddess Reflux drink tier list ranking Hellspirytus, Astaquila, Water, and all 7 Deadly Sins House Specials by risk and match impact."
 hub: "drinks"
 slug: "drunken-goddess-reflux-drink-tier-list"
 published: "2026-11-14"
-modified: "2026-11-25"
+modified: "2026-12-09"
 image: "/images/guides/drink-tier-list.webp"
-imageAlt: "Drunken Goddess Reflux All Drinks Tier List"
-imageCaption: "Comprehensive tier list ranking all 18 liquors and cocktails by win rate impact."
+imageAlt: "Drunken Goddess Reflux Drinks and House Specials Tier List"
+imageCaption: "Ranking Hellspirytus, Astaquila, Water, and the Seven Deadly Sins House Specials."
 quickGuide:
-  - "S-Tier spirits like Spiritum (96%) and Holy Water provide round-ending lethality or resets."
-  - "A-Tier drinks like Brimstone Absinthe grant powerful sensory reveals despite high proofs."
-  - "B-Tier beverages like Blood Wine and Purgatory Gin are dependable workhorse shots."
-  - "C-Tier lagers and tonics are low-risk cycling tools used to burn opponent turns."
-  - "D-Tier stale tap waters represent tactical traps that clutter the table without reward."
+  - "Hellspirytus (9 ABV) and late-game Astaquila (scales with Femme's halved intoxication) dominate lethal finishes."
+  - "Water (0 ABV) is the safest zero-penalty dud created by Water Chaser or Heaven or Hell."
+  - "Unlock all 7 Deadly Sins House Specials by buying Sin Souls with Coins during bar exploration."
+  - "Always read overhead ABV bands (1, 3, 9, ?) before deciding whether a shot helps you or Femme."
+  - "Drinking every House Special at least once unlocks 10 dedicated Steam achievements."
 faq:
-  - q: "What makes a drink high-tier in Drunken Goddess Reflux?"
-    a: "High-tier drinks offer either overwhelming offensive spike potential to force demon reflux (like Spiritum) or invaluable utility such as sensory clarity or intoxication purging (like Holy Water)."
-  - q: "Is Void Tonic always safe to drink?"
-    a: "Yes. Void Tonic contains 0% ABV and deals zero intoxication damage, making it the safest drink on the table for cycling turns."
-  - q: "Can you use low-tier drinks to defeat Femme Soule?"
-    a: "Yes, but it requires wearing down her meter over many turns, which gives her more opportunities to draw and play dangerous demon cards."
+  - q: "What is the strongest drink in Drunken Goddess Reflux?"
+    a: "Hellspirytus (9 ABV base) and late-game Astaquila (whose strength scales with half of Femme Soule's current intoxication) deliver the heaviest intoxication spikes when forced onto Femme."
+  - q: "How do you unlock the Seven Deadly Sins House Specials?"
+    a: "After winning matches, search Pandemonium Bar for glowing Sin Souls and buy them with Coins. Each Sin Soul adds its themed House Special (such as Lucifabsinthe or Mammotreau) to future rounds."
+  - q: "What is Water in Drunken Goddess Reflux?"
+    a: "Water is a 0 ABV non-alcoholic dud spawned under rules like Water Chaser or cards like Heaven or Hell. Drinking it adds zero intoxication and unlocks the Water Steam achievement."
+  - q: "How does Astaquila calculate its ABV?"
+    a: "Unlocked later in matches, Astaquila (Astaroth + Tequila) scales dynamically off Femme Soule's halved intoxication level—making it a devastating finisher when Femme is already tipsy."
 ---
 
-In the neon-soaked underworld speakeasy of Pandemonium, the glassware before you holds either salvation or damnation. As tracked on the [Drunken Goddess Reflux Wiki](/), not all alcohol is created equal: each spirit possesses distinct proof ratings, physical visual tells, status ailments, and tactical applications during shot-glass Russian roulette.
+Every pour across the Pandemonium Bar counter in **Drunken Goddess Reflux** (`PUKEY GODDESS SHOT TRICK`) shifts who hits their intoxication limit first. Beyond standard numbered ABV pours displayed above the bar (`1`, `3`, `9`, or `?`), exploring after wins unlocks **Seven Deadly Sins House Specials** alongside game-deciding table spawns like **Hellspirytus**, **Astaquila**, and **Water**.
 
-This comprehensive tier list evaluates every drink and spirit in the game, ranking them from S-Tier powerhouses that dictate the flow of the duel down to D-Tier traps that waste precious counter space.
-
----
-
-## Tier List Summary Matrix
-
-```
-+========================================================================+
-| S-TIER  | Spiritum (96% ABV) | Holy Water Contraband (0% Purge)         |
-+---------+--------------------------------------------------------------+
-| A-TIER  | Brimstone Absinthe (75%) | Infernal Mezcal (65%)              |
-+---------+--------------------------------------------------------------+
-| B-TIER  | Blood Wine (45%) | Purgatory Gin (40%) | Styx Bourbon (50%)    |
-+---------+--------------------------------------------------------------+
-| C-TIER  | Void Tonic (0%) | Diluted Hell Lager (12%) | Sour Mash (25%)  |
-+---------+--------------------------------------------------------------+
-| D-TIER  | Stale Tap Water | Bitter Dregs | Murky Rinse                   |
-+========================================================================+
-```
-
-To see exact percentages and visual properties for each bottle, check our [All Drinks and Proof Catalog](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog).
+This tier list ranks the verified special drinks and pours by offensive kill power, turn-cycling safety, and synergy with your [Drunken Deception cards](/guide/drunken-goddess-reflux-drunken-tricks-guide).
 
 ---
 
-## S-Tier: Game-Deciding Legendary Spirits
+## Drink & House Specials Tier List Matrix
 
-![Underworld Drink Lethality and Tier Rankings](/images/guides/steam-screenshot-3.webp "Comparing S-tier lethal drinks against defensive utility tonics.")
-
-
-These drinks possess extreme game-altering properties capable of securing immediate victory or completely rescuing a lost match.
-
-### 1. Spiritum (96% ABV)
-- **Role**: Offensive Finisher / Lethal Trap
-- **Effect**: Massive +45% to +60% Intoxication surge; instantly shatters screen with violent chromatic aberration.
-- **Why It's S-Tier**: Spiritum is the undisputed nuclear weapon of Drunken Goddess Reflux. In Round 3, pairing Spiritum with a card like *Sleight of Hand* or Femme Soule's *Triple Pain* ends the match in a single turn.
-- Detailed mechanics covered in the [Spiritum Lethal Shot Guide](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide).
-
-### 2. Holy Water Contraband (0% ABV)
-- **Role**: Absolute Defensive Reset / Demon Stun
-- **Effect**: If drunk by player: -50% Intoxication and removes all visual debuffs. If forced onto Femme Soule: inflicts holy stun for 2 turns.
-- **Why It's S-Tier**: The only item in the entire game that restores massive sanity without the crippling hand tremor of the [Ice Pick](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide).
-- Acquisition guide in [Holy Water Contraband Guide](/drinks/drunken-goddess-reflux-holy-water-contraband).
+| Tier | Drink / Pour | Unlock / Origin | Tactical Role |
+| :--- | :--- | :--- | :--- |
+| **S** | **Hellspirytus** (`9 ABV`) | *Armageddon* / *Heaven or Hell* / high-ABV pools | Maximum base finisher; easily hits **99 ABV** with multipliers |
+| **S** | **Astaquila** | Late-match rotation (*Astaroth + Tequila*) | Scales with **half of Femme's intoxication**—deadly closer |
+| **A** | **Water** (`0 ABV`) | *Water Chaser* rule / *Heaven or Hell* tails | Safe turn-passer & card-cycle cushion; unlocks *Water* trophy |
+| **A** | **Lucifabsinthe** & **Mammotreau** | *Prideful Soul I* & *Greedy Soul I* | Essential Sin Specials boosting deck upgrades & coin economy |
+| **B** | **Asmoretto** & **Leviavit** | *Lustful Soul I* (after Femme's room) & *Envious Soul I* (after 4 specials) | Mid/late House Specials adding variety & trophy completion |
+| **B** | **Beelzebourbon**, **Satavodka**, **Belphemead** | *Gluttonous*, *Wrathful*, and *Slothful* Soul I | Core Seven Deadly Sins roster needed for 100% drink achievements |
 
 ---
 
-## A-Tier: High-Utility Tactical Spirits
+## S-Tier: Game-Ending Pours (Hellspirytus & Astaquila)
 
-A-Tier spirits carry significant proof risk but compensate with exceptional secondary advantages.
+![High-Proof Special Pours in Pandemonium](/images/guides/steam-screenshot-5.webp "Reading special high-ABV glasses and multipliers before selecting a shot.")
 
-### 1. Brimstone Absinthe (75% ABV)
-- **Role**: Information Gathering / High Proof Push
-- **Effect**: +35% Intoxication; screen shifts into glowing emerald green; triggers "Green Fairy Vision".
-- **Tactical Utility**: Consuming Brimstone Absinthe unlocks an aura that reveals the proof category (Safe, Medium, Lethal) of the next two unpicked glasses on the table.
-- Deep dive in [Brimstone Absinthe Guide](/drinks/drunken-goddess-reflux-brimstone-absinthe-guide).
-
-### 2. Infernal Mezcal (65% ABV)
-- **Role**: Demon Breaker
-- **Effect**: +30% Intoxication; causes Femme Soule to skip her upcoming card draw phase due to throat burn.
+- **Hellspirytus (`9 ABV`)**: A pun on Hell + Spirytus, this is the flagship heavy pour spawned naturally in dangerous sets, *Armageddon* rules, or via **Heaven or Hell**. Never multiply an already-doubled board recklessly if *Hellspirytus* is in the 3-glass pool—identify it with **Check**, smash it with **Breakthrough**, or leave it for [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide).
+- **Astaquila**: Scaling with **Femme's halved intoxication**, *Astaquila* grows deadlier the longer a match runs. Feeding it to Femme after a **Pukey Kiss** spike practically guarantees a blowout win.
 
 ---
 
-## B-Tier: Dependable Mid-Range Workhorses
+## A-Tier & B-Tier: Water & Seven Deadly Sins Specials
 
-These standard spirits form the backbone of Rounds 1 and 2. They build steady gauge pressure without risking instant defeat.
+### Safe Cycling with Water (`0 ABV`)
+When *Water Chaser* activates or **Heaven or Hell** lands safely, **Water** injects a `0 ABV` dud into the 3-glass lineup. Use it to burn turns safely—or deliberately skip drinking it early if you still need enough Intoxication to unlock your [Drunken Deception cards](/guide/drunken-goddess-reflux-drunken-tricks-guide)!
 
-### 1. Blood Wine (45% ABV)
-- **Role**: Balanced Gauge Builder
-- **Effect**: +20% Intoxication; smooth red liquid with pronounced meniscus. The staple drink for building player trick card charge in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
+### Unlocking All 7 Deadly Sins House Specials
 
-### 2. Purgatory Gin (40% ABV)
-- **Role**: Defensive Cycling
-- **Effect**: +18% Intoxication; crisp botanical aroma that steady player aim for 15 seconds.
+Sweeping Pandemonium Bar after wins lets you spend Coins on glowing **Sin Souls**, adding all seven signature drinks to the rotation and unlocking their individual [Steam achievements](/codes/drunken-goddess-reflux-steam-achievements-guide):
 
-### 3. Styx Bourbon (50% ABV)
-- **Role**: Aggressive Push
-- **Effect**: +23% Intoxication; leaves smoky amber residue along the glass rim.
+| House Special | Demon & Drink Origin | Unlock Prerequisite (Bar Exploration) |
+| :--- | :--- | :--- |
+| **Lucifabsinthe** | Lucifer + Absinthe | Buy **Prideful Soul I** |
+| **Mammotreau** | Mammon + Cointreau | Buy **Greedy Soul I** |
+| **Asmoretto** | Asmodeus + Amaretto | Buy **Lustful Soul I** (after visiting Femme's room) |
+| **Leviavit** | Leviathan + Aquavit | Buy **Envious Soul I** (requires unlocking 4 other House Specials first) |
+| **Beelzebourbon** | Beelzebub + Bourbon | Buy **Gluttonous Soul I** |
+| **Satavodka** | Satan + Vodka | Buy **Wrathful Soul I** |
+| **Belphemead** | Belphegor + Mead | Buy **Slothful Soul I** |
 
----
-
-## C-Tier & D-Tier: Safe Cycling vs Table Traps
-
-- **Void Tonic (C-Tier, 0% ABV)**: Essential safe drink. Zero damage, perfect for wasting an opponent's turn when turn advantage is key.
-- **Diluted Hell Lager (C-Tier, 12% ABV)**: Minor +5% gauge build. Useful for nudging Femme Soule across phase thresholds without triggering retaliatory cards.
-- **Stale Tap Water (D-Tier, 0% ABV)**: Clutters the board, provides zero trick charge, and leaves a lingering bad taste debuff that slows cursor movement.
-
-Learn how to manage drink odds in our [Russian Roulette Rules Explained](/guide/drunken-goddess-reflux-russian-roulette-mechanics).
-
----
-
-## Priority and Comparison Table: Matchup Synergies
-
-| Drink Name | Tier | ABV % | Gauge Impact | Best Tactical Counter |
-| :--- | :--- | :--- | :--- | :--- |
-| **Spiritum** | S | 96% | +50% to +60% | Sleight of Hand into Demon |
-| **Holy Water** | S | 0% | -50% Purge | Self-drink or Demon Stun |
-| **Brimstone Absinthe** | A | 75% | +35% | Self-drink for vision reveal |
-| **Infernal Mezcal** | A | 65% | +30% | Push to Demon to cancel cards |
-| **Blood Wine** | B | 45% | +20% | Standard turn cycling |
-| **Void Tonic** | C | 0% | 0% | Safe turn pass |
-
----
-
-## Pro Tip: Glass Temperature Tells
-
-High-tier spirits have distinct condensation profiles on the glass exterior. S-Tier Spiritum radiates dry, freezing mist from its base despite its fiery proof, causing frosty condensation to form along the lower third of the shot glass. Look for this frost layer during your inspection phase!
-
----
-
-## Related Guides & Next Steps
-
-Continue your beverage studies in Pandemonium:
-- Read full physical specifications in [All Drinks and Proof Catalog](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog).
-- Discover hidden drink recipes in [Cocktail Recipes and Mixology](/drinks/drunken-goddess-reflux-cocktail-recipes-mixology).
-- Learn how to survive lethal shots in our [Survival Strategies Guide](/guide/drunken-goddess-reflux-survival-strategies).
-- Review all ending routes in [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
-
+See the complete breakdown of overhead ABV spreads and Sin Soul interactions in our [All Drinks & House Specials Catalog](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog) and [Beginner Survival Guide](/guide/drunken-goddess-reflux-beginner-guide).

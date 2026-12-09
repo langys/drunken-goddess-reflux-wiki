@@ -1,141 +1,75 @@
 ---
-title: "Beginner Guide: Russian Roulette Survival, Tips & Strategy"
-description: "Essential beginner guide for Drunken Goddess Reflux. Learn Russian roulette mechanics, intoxication meters, ice pick survival, and how to outdrink Femme Soule."
+title: "Beginner Guide: 3-Glass Rules, Candles & Survival Tips"
+description: "Essential post-launch beginner guide for Drunken Goddess Reflux. Master 3-glass shot rounds, overhead ABV clues, Candles, and Drunken Deception cards."
 hub: "guide"
 slug: "drunken-goddess-reflux-beginner-guide"
 published: "2026-11-14"
-modified: "2026-11-25"
+modified: "2026-12-09"
 image: "/images/guides/beginner-guide.webp"
-imageAlt: "Drunken Goddess Reflux Beginner Gameplay & Russian Roulette Table"
-imageCaption: "The Pandemonium mahogany table where Russian roulette shots are taken against Femme Soule."
+imageAlt: "Drunken Goddess Reflux Beginner Gameplay and 3-Glass Roulette Table"
+imageCaption: "Reading the 3 shot glasses and overhead ABV numbers against Femme Soule in Pandemonium Bar."
 quickGuide:
-  - "Inspect glass meniscus, bubbles, and vapor before choosing or passing any shot."
-  - "Keep Intoxication below 75% in early rounds to preserve hand steadiness and vision clarity."
-  - "Reserve the Ice Pick for emergency thresholds (85%+ Intoxication) to avoid fatal reflux."
-  - "Watch Femme Soule's facial smirk and Nanahira's voice inflection to detect high-proof bluffs."
-  - "Between drinking duels, explore Pandemonium to discover recipe clues and contraband tools."
+  - "Each round deals 3 shot glasses with hidden contents; overhead bottles show the active ABV spread."
+  - "You want Femme Soule to vomit first by pushing her intoxication past capacity before yours hits max."
+  - "Drunken Deception cards require minimum Intoxication thresholds to play—do not fear getting tipsy."
+  - "Candles act as extra lives earned at Player Levels 3, 6, and 10; 0-Candle loss triggers PERDITION."
+  - "Explore Pandemonium Bar after every win for Sin Souls, Cursed Souls, and the +50 Coin Black Bunny."
 faq:
-  - q: "What is the primary objective in Drunken Goddess Reflux?"
-    a: "Your goal is to survive a high-stakes shot-glass Russian roulette in Hell's Pandemonium bar against the demon Femme Soule, forcing her Intoxication meter past 100% until she vomits her demonic soul before you lose yours."
-  - q: "When should I use the Ice Pick in Drunken Goddess Reflux?"
-    a: "Use the Ice Pick only when your Intoxication gauge crosses 85% or when facing a lethal 96% Spiritum shot. Stabbing your hand clears 3 intoxication points, buying critical breathing room at the cost of slight hand tremor."
-  - q: "Does Femme Soule play fair during the drinking rounds?"
-    a: "No. Femme Soule uses demon deception cards such as Triple Multiplier and Glass Swap as the game progresses. You must counter her cheats by unlocking your own drunken barfly tricks."
+  - q: "How do the 3 shot glasses and overhead numbers work in Drunken Goddess Reflux?"
+    a: "Every round places 3 shot glasses between you and Femme Soule. Look at the bottles/numbers displayed above the bar (such as 1, 3, 9, or ?) to read the strength band in the current 3-glass pool before picking."
+  - q: "What are Candles and what happens when you run out?"
+    a: "Candles act as extra lives/retries during matches, unlocked as your Player Level rises (Levels 3, 6, and 10). Losing a showdown with zero Candles triggers the PERDITION ending and restarts your run while keeping Player Level, Coins, and achievements."
+  - q: "Why can't I play my Drunken Deception cards at 0% Intoxication?"
+    a: "Drunken Deception cards require you to reach an active Intoxication threshold before triggering. You must drink enough to unlock your tricks, then use cards like Check, Cool Off, or Pukey Kiss before puking."
+  - q: "Should you explore the bar after winning a match?"
+    a: "Yes. Always sweep the bar counter, Femme's room, and the restroom after victories to buy Seven Deadly Sins Souls with Coins, track Cursed Souls, and spot the hidden Black Bunny for +50 free Coins."
 ---
 
-Entering Pandemonium, the neon-drenched subterranean tavern of Hell, presents players with a surreal blend of psychological dread and dark humor. Covered extensively throughout the [Drunken Goddess Reflux Wiki](/), you sit across from Femme Soule (voiced with erratic charm by Nanahira), an obsessive demon who wants nothing more than to share eternity with you—even if that eternity involves both of your souls being violently expelled across the mahogany counter. To escape Hell and reclaim your mortal life, you must understand the rules of this twisted shot-glass Russian roulette, master intoxication management, and outwit a supernatural opponent who loves you enough to kill you.
+Welcome to **Pandemonium**, the bar at the bottom of Hell. In **Drunken Goddess Reflux** (`PUKEY GODDESS SHOT TRICK`), you face [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide) in a roguelike shot-glass Russian roulette showdown. Get her drunk enough to throw up first and you advance; hit your own limit first and your soul is on the line.
 
-This beginner guide details everything new players need to survive their opening duels, read liquid tells, make strategic decisions under sensory impairment, and turn the demon's drunken obsession into your pathway to freedom.
-
----
-
-## The Core Gameplay Loop: Shot-Glass Russian Roulette
-
-At its heart, Drunken Goddess Reflux is an intense turn-based duel governed by hidden probabilities, sensory cues, and psychological warfare. Each round begins with a lineup of six to eight unlabelled shot glasses placed squarely between you and Femme Soule. While every glass looks nearly identical at first glance, their liquid contents range from harmless 0% Void Tonic to lethal 96% Spiritum hellfire ethanol.
-
-During your turn, you must make a decisive choice:
-1. **Choose a Glass and Drink It Yourself**: If you suspect a low-proof beverage or need to safely cycle the table, drinking it yourself absorbs the alcohol but preserves table control.
-2. **Force Femme Soule to Drink**: By playing deception cards or calling specific duel rules, you can push a suspicious shot across the counter to Femme Soule.
-3. **Execute a Drunken Trick**: As your intoxication meter rises, your drunken stupor unlocks unique barfly tricks, such as glass swapping, liquid smelling, or napkin spitting.
-
-The round continues until either you or Femme Soule hits the critical **Reflux Threshold** (100% Intoxication), triggering an uncontrollable soul purge. If Femme Soule vomits first, you clear the stage; if you vomit first, your soul shatters, binding you to Hell forever.
-
-For a deeper mathematical breakdown of shot distribution and odds, consult our comprehensive [Russian Roulette Rules Explained](/guide/drunken-goddess-reflux-russian-roulette-mechanics) guide.
+Once you understand how the **3-glass table math**, **Candles**, **Drunken Deception cards**, and **post-win bar exploration** fit together, early Story Levels become predictable rather than pure luck. (New to the [Drunken Goddess Reflux Wiki](/)? Check launch specs on our [Release Date & PC Guide](/codes/drunken-goddess-reflux-release-date-platforms-specs).)
 
 ---
 
-## Understanding Your Gauges: Intoxication vs Soul Stability
+## Core Loop: 3 Shot Glasses & Overhead ABV Spread
 
-![Drunken Goddess Reflux Russian Roulette Table Setup](/images/guides/steam-screenshot-1.webp "The Pandemonium mahogany table with shot glasses positioned for Russian roulette duel.")
+![Russian Roulette 3-Glass Match Interface](/images/guides/steam-screenshot-1.webp "Three unlabelled shot glasses and the overhead ABV spread above the Pandemonium bar.")
 
+Every drinking round revolves around **three shot glasses** placed on the counter:
 
-Surviving the night requires monitoring two interconnected resources displayed on your vintage leather coaster HUD:
+1. **Read the Overhead Clues First**: Hanging above the bar are bottles labeled with values like **1**, **3**, **9**, or **?**. These show the exact ABV spread mixed into the current three glasses. If the display reads `1 / 1 / 9`, you know two mild pours and one heavy hit are on the table.
+2. **Calculate Effective ABV**: Always inspect active **Femme's Deception** modifiers (such as *Double* or *Triple* multipliers) before choosing. A base-3 pour under a *Triple* rule hits for **9 ABV**—do not blindly multiply shots already scaled by table rules.
+3. **Alternate & Force Traps**: When only high-risk glasses remain, use **Check** to identify which cup holds a lethal pour like **Hellspirytus** or **Spiritum**, take the safe pour yourself, and leave the trap for Femme.
 
-### 1. The Intoxication Gauge (0% – 100%)
-Your Intoxication Gauge tracks the cumulative blood-alcohol density of your mortal avatar. As alcohol accumulates, several mechanical modifiers activate:
-- **0% – 35% (Sober to Buzzing)**: Full screen clarity, steady cursor aim, zero dialogue distortion, but no drunken trick cards available.
-- **36% – 70% (Tipsy to Intoxicated)**: Screen begins a gentle rhythmic wobble; ambient audio muffles slightly; unlocks Tier 1 Drunken Tricks like Sleight of Hand and False Toast.
-- **71% – 85% (Heavily Wasted)**: Chromatic aberration and double vision appear; Nanahira's demonic voice lines begin echoing; unlocks powerful Tier 2 Deception Cards.
-- **86% – 99% (Near-Lethal Reflux Danger)**: Heartbeat audio pounds loudly; extreme screen distortion; any additional high-proof shot triggers instant soul reflux unless mitigated immediately.
-
-### 2. Soul Stability
-Soul Stability represents your spiritual cohesion. Unlike Intoxication, which fluctuates with each drink, Soul Stability is a permanent health pool across rounds. Taking severe bodily trauma—such as driving an ice pick through your knuckles—or drinking cursed underworld spirits permanently chips away at Soul Stability. If Soul Stability drops to zero, you immediately suffer the tragic Void Blackout ending.
-
-Learn how to safely balance these gauges in our dedicated [Intoxication and Ice Pick Guide](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide).
+For exact odds and multiplier rules, read [Russian Roulette Mechanics Explained](/guide/drunken-goddess-reflux-russian-roulette-mechanics).
 
 ---
 
-## The Ice Pick: Your Painful Reset Button
+## Candles, Intoxication & Deception Cards
 
-Placed directly to the right of your drink coaster sits a tarnished, stainless-steel ice pick. In Drunken Goddess Reflux, the ice pick is not a weapon against the demon; it is an agonizing tool of self-preservation.
+Unlike standard survival games where you want zero poison, **getting slightly drunk is mandatory** in *Drunken Goddess Reflux*:
 
-When your Intoxication climbs into the critical red zone (85%+), the player character's vision begins closing in with black tunnel vignettes. By selecting the Ice Pick, you can drive the spike into your non-dominant hand. The sudden rush of adrenaline and shock immediately purges **3 points of Intoxication** (approximately 25% to 30% of your gauge), snapping your vision back to sharp focus.
-
-However, this salvation carries heavy consequences:
-- Your cursor will suffer persistent tremors for the rest of the round, making rapid glass selection harder.
-- You lose a chunk of maximum Soul Stability.
-- Using the ice pick more than once per game locks you out of the coveted "Iron Liver" achievement and the pristine [True Ending Escape](/endings/drunken-goddess-reflux-true-ending-freedom).
+- **Intoxication Unlocks Cards**: Every [Drunken Deception Card](/guide/drunken-goddess-reflux-drunken-tricks-guide) needs a minimum Intoxication level to play, and stronger upgraded cards need higher drunkenness. Do not play overly timid on Turn 1 when your gauge is empty.
+- **Emergency Relief with Cool Off**: If you climb dangerously close to your cap, **Cool Off** removes intoxication immediately (e.g., `-8`), though it permanently shrinks your max capacity for that phase—overusing it triggers the **SELF-POLLUTION** bad ending!
+- **Candles (Extra Lives)**: Reaching **Player Levels 3, 6, and 10** permanently increases your Candle reserves for runs. Losing while sitting at **0 Candles** triggers the **PERDITION** bad end—we actually recommend unlocking *PERDITION* right away on an early 0-Candle run while it is easy!
 
 ---
 
-## Beginner Step-by-Step Survival Walkthrough
+## First-Run Walkthrough: Step by Step
 
-Follow this battle-tested roadmap during your initial matches in Pandemonium:
-
-```
-Step 1: Visual Inspection -> Check meniscus bubbles and rim residue
-Step 2: Note Turn Order   -> Allow Femme Soule to drink first if possible
-Step 3: Track Proof Tally -> Calculate remaining high-proof odds
-Step 4: Bait Demon Cheats -> Use low-proof shots to draw out her Triple card
-Step 5: Lethal Delivery  -> Push Spiritum or Brimstone Absinthe to Femme Soule
-```
-
-1. **Round 1 (The Icebreaker)**: The first set contains mostly low-to-medium proof spirits like Void Tonic and Blood Wine. Use this round to observe Femme Soule's baseline vocal cadence and build up your initial trick card hand.
-2. **Round 2 (The Escalation)**: Higher proof liquors enter the rotation, including Purgatory Gin and Brimstone Absinthe. Keep your intoxication around 50% to ensure trick cards are available, but avoid taking two consecutive drinks.
-3. **Round 3 (The Hellfire Showdown)**: The bartender introduces **Spiritum** (96% proof). At this stage, one wrong glass will end the match. Use trick cards like Sleight of Hand to redirect the Spiritum glass directly to Femme Soule.
-
-To understand the exact lethal thresholds of every bottle on the shelf, study the [Drunken Goddess Reflux Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
+| Phase | Priority Action | Why It Matters |
+| :--- | :--- | :--- |
+| **Opening Turns** | Check overhead numbers, drink safe low-ABV pours to unlock **Check** | Lets you peek at suspicious glasses without wasting cards |
+| **Mid-Duel** | Track Femme's 3-glass count for **Femme's Deception** shifts | Anticipate rule flips (*Water Chaser*, *Armageddon*, *2x Coins*) |
+| **High Danger** | Play **Breakthrough** (smash glass) or **Pukey Kiss** (dump meter onto Femme) | Converts near-death intoxication into an instant finisher |
+| **Between Wins** | Walk the bar, restroom, and hallway; inspect glowing orbs & check for **Black Bunny** | Unlocks **Seven Deadly Sins Souls** (new drinks/card levels), **Cursed Souls**, & `+50 Coins` |
 
 ---
 
-## Priority and Comparison Table: Early Game Decisions
+## Common Beginner Mistakes to Avoid
 
-| Action / Situation | Risk Level | Sobriety Impact | Tactical Value | Recommended Timing |
-| :--- | :--- | :--- | :--- | :--- |
-| **Drink Unknown Shot** | High | +10% to +50% | Low | Only when odds of safe tonic are >75% |
-| **Inspect Glass Closely** | Zero | 0% | Very High | Every single turn before touching glass |
-| **Use Ice Pick Reset** | Very High | -25% to -30% | Critical Emergency | Only at 85%+ Intoxication |
-| **Play Sleight of Hand** | Moderate | -5% Trick Cost | High | When lethal Spiritum is identified |
-| **Pass Turn to Demon** | Low | 0% | Moderate | When 2+ high proof shots remain on bar |
+1. **Ignoring Bar Exploration**: Skipping post-win exploration leaves your **Seven Deadly Sins Souls** unbought, keeping your deception cards at Level 1 and stalling [ending unlocks](/endings/drunken-goddess-reflux-all-endings-guide).
+2. **Hoarding Full Hands on Level 4**: Under Femme's Level 4 *Hangover* rule, held cards risk turning into **Bad Buzz** penalties—play useful utility early.
+3. **Grabbing the 3rd Cursed Soul Too Early**: Collecting all 3 restroom mirror Cursed Souls before opening the two-key door locks you straight into *COCYTUS* before *RIVEDER LE STELLE* (open the door with 2 keys *before* the 3rd Cursed Soul first!).
 
----
-
-## Key Tactical Takeaways
-
-> [!IMPORTANT]
-> **Audio Cues Are Never Random**: Pay close attention to Nanahira's voice acting. When Femme Soule is holding a glass with over 60% proof, her giggle has a distinct pitch shift, and her demonic horns glow faintly red.
-
-> [!TIP]
-> **Do Not Waste Trick Cards Early**: You only draw one new trick card for every 20% of intoxication gained. Wasting your swap cards on 15% beer will leave you defenseless when Spiritum arrives on the counter.
-
-> [!NOTE]
-> **Intermission Exploration Matters**: Between rounds, do not immediately click 'Next Round'. Walk around the 3D bar environment in Pandemonium to locate hidden recipe cards and chat with NPC patrons as detailed in [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
-
----
-
-## Pro Tip: The Napkin Spit Bluff
-
-A secret mechanic not highlighted in the tutorial involves the linen napkin on the bar rail. If you possess at least 40% Intoxication and choose to drink a glass yourself, holding `Right-Click` right as your character brings the shot to their lips triggers a subtle "Spit Bluff". 
-
-If Femme Soule is looking away or adjusting her choker, your character secretly dumps half the alcohol into the napkin, reducing incoming intoxication by 50% while convincing the demon that the glass was completely drained. Mastering this timing gives you an immense statistical edge.
-
----
-
-## Related Guides & Next Steps
-
-Continue your journey through Hell by mastering our advanced survival resources:
-- Study the full breakdown of liquid properties in [All Drinks and Proof Catalog](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog).
-- Discover how to unlock every narrative path in [All Endings Guide (7 Flavors of Ruin)](/endings/drunken-goddess-reflux-all-endings-guide).
-- Prepare for the final encounter with our tactical [Femme Soule Boss Guide](/guide/drunken-goddess-reflux-femme-soule-boss-guide).
-- Check active rewards and bonuses in [Drunken Goddess Reflux Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
-
+Next up: browse the [Drink & House Specials Tier List](/drinks/drunken-goddess-reflux-drink-tier-list) and full [35 Steam Achievements Roadmap](/codes/drunken-goddess-reflux-steam-achievements-guide).

@@ -1,133 +1,71 @@
 ---
-title: "All Drinks & Proof Catalog: Complete Beverage Database"
-description: "Complete drink catalog in Drunken Goddess Reflux listing exact alcohol percentages, visual tells, glass markings, and soul gauge damage."
+title: "All Drinks & House Specials: ABV Rules & Sin Souls"
+description: "Verified Drunken Goddess Reflux drink database: how overhead ABV bands (1, 3, 9, ?), Water, Hellspirytus, Astaquila, and all 7 Deadly Sins House Specials work."
 hub: "drinks"
 slug: "drunken-goddess-reflux-all-drinks-proof-catalog"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/drinks-proof-catalog.webp"
-imageAlt: "All Drinks Catalog and Proof Ratings"
-imageCaption: "Complete index of alcoholic proofs, positive perks, and intoxication trade-offs."
+imageAlt: "All Drinks and House Specials Database in Drunken Goddess Reflux"
+imageCaption: "Guide to overhead ABV spread bottles, Water, Hellspirytus, Astaquila, and the Seven Deadly Sins specials."
 quickGuide:
-  - "Catalog covers all 12 base spirits and 6 secret cocktails available in Pandemonium."
-  - "ABV ratings span from 0% (Void Tonic) up to 96% (Spiritum hellfire spirit)."
-  - "Higher ABV liquors exhibit lower surface tension and faster evaporation rates."
-  - "Audio resonance varies by density: high-proof glasses vibrate at a higher acoustic pitch."
-  - "Special modifiers include vision distortion, audio pitch shifting, and card draw bonuses."
+  - "Each round deals 3 shot glasses; bottles above the bar reveal the ABV spread (e.g., 1, 3, 9, ?)."
+  - "Multipliers from Femme's Deception (Double/Triple) and Demon's Blessing scale base ABV up to 99."
+  - "Water adds 0 ABV under Water Chaser or Heaven or Hell; Hellspirytus hits at 9 ABV base."
+  - "Astaquila scales dynamically with half of Femme Soule's current intoxication."
+  - "Buy all 7 Sin Souls during bar exploration to unlock the Seven Deadly Sins House Specials."
 faq:
-  - q: "How many drinks are there in Drunken Goddess Reflux?"
-    a: "There are 12 primary bar spirits served during Russian roulette duels, plus 6 secret mixed cocktails that can be crafted during 3D bar intermissions."
-  - q: "Which drink has the lowest proof in Drunken Goddess Reflux?"
-    a: "Void Tonic has 0% ABV, causing zero intoxication and serving as the primary safe drink on the counter."
-  - q: "Do glass colors indicate drink proof?"
-    a: "Not directly. All shot glasses use clear crystal, but the liquid tint, viscosity rings, and surface meniscus provide accurate clues about the alcohol proof."
+  - q: "How do drinks and ABV work in Drunken Goddess Reflux?"
+    a: "Instead of fixed cocktail crafting menus, each 3-glass round pulls from a visible overhead ABV band (such as 1, 3, 9, or ?). Active Femme's Deception rules and player cards then multiply or transform those glasses mid-round."
+  - q: "How do you unlock every House Special drink for Steam achievements?"
+    a: "After winning matches, explore Pandemonium Bar to find glowing Sin Souls and buy them with Coins. Drinking Water, Astaquila, Hellspirytus, and all 7 Sin Specials unlocks 10 individual Steam achievements."
+  - q: "Why does Leviavit require unlocking four other House Specials first?"
+    a: "The Envious Soul I behind Leviavit stays locked until you have already unlocked four other House Specials—fitting the theme of Envy."
+  - q: "What is the maximum ABV a single glass can reach?"
+    a: "A single glass caps at 99 ABV on the table display. Reaching 99 ABV via multipliers like Demon's Blessing and Double/Triple unlocks the hidden-style 99 Steam achievement immediately."
 ---
 
-Knowledge is the ultimate weapon against the hazards of Hell. In **Drunken Goddess Reflux**, stepping up to the mahogany bar without a clear understanding of what sits inside the glasses is a surefire way to have your soul poured into a demon's souvenir jar.
-
-This comprehensive catalog provides exhaustive specifications for all 18 beverages in the game, detailing exact ABV percentages, visual inspection tells, audio pitch frequencies, and tactical gauge impacts.
-
----
-
-## Primary Spirits Catalog (Duel Rotation)
-
-These 12 spirits appear across Rounds 1, 2, and 3 during Russian roulette matches:
-
-### 1. Void Tonic (0% ABV)
-- **Visuals**: Crystal clear; pronounced crescent meniscus; rapid bubbling when tapped.
-- **Gauge Impact**: 0% Intoxication.
-- **Acoustic Pitch**: Low, hollow ring (220 Hz).
-- **Tactical Utility**: The safest drink on the table. Used to cycle turns without penalty.
-
-### 2. Diluted Hell Lager (12% ABV)
-- **Visuals**: Pale golden yellow; thin frothy white foam ring around the rim.
-- **Gauge Impact**: +5% Intoxication.
-- **Acoustic Pitch**: Medium-low resonance (260 Hz).
-- **Tactical Utility**: Minor charge for trick cards without entering intoxication danger.
-
-### 3. Sour Mash Whiskey (25% ABV)
-- **Visuals**: Light amber tint; faint maple sweetness aroma.
-- **Gauge Impact**: +12% Intoxication.
-- **Tactical Utility**: Standard early-game cycling shot in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
-
-### 4. Purgatory Gin (40% ABV)
-- **Visuals**: Transparent with silver glints; sharp pine needle and juniper aroma.
-- **Gauge Impact**: +18% Intoxication.
-- **Special Modifier**: Steadies cursor crosshair for 10 seconds post-consumption.
-
-### 5. Blood Wine (45% ABV)
-- **Visuals**: Deep crimson red; viscous legs running down the glass walls.
-- **Gauge Impact**: +20% Intoxication.
-- **Special Modifier**: Adds +5 Skull Coins to your wallet upon draining the glass.
-
-### 6. Styx Bourbon (50% ABV)
-- **Visuals**: Dark mahogany brown; faint smoke wafts from the surface.
-- **Gauge Impact**: +24% Intoxication.
-- **Special Modifier**: Causes minor screen sway for the next 2 turns.
-
-### 7. Infernal Mezcal (65% ABV)
-- **Visuals**: Smoky grey tint; a pickled demon grub rests at the bottom.
-- **Gauge Impact**: +30% Intoxication.
-- **Special Modifier**: Silences opponent card play for 1 full turn.
-
-### 8. Brimstone Absinthe (75% ABV)
-- **Visuals**: Luminescent emerald green; louche clouding when light passes through.
-- **Gauge Impact**: +35% Intoxication.
-- **Special Modifier**: Unlocks "Green Fairy Vision", revealing the category of the next 2 glasses. Deep dive in [Brimstone Absinthe Guide](/drinks/drunken-goddess-reflux-brimstone-absinthe-guide).
-
-### 9. Cursed Tequila (80% ABV)
-- **Visuals**: Pale gold with floating black sulfur flakes.
-- **Gauge Impact**: +38% Intoxication.
-- **Special Modifier**: Forces a randomized screen rotation upon consumption.
-
-### 10. Ashen Rye (85% ABV)
-- **Visuals**: Murky charcoal grey; smelling it triggers a coughing animation.
-- **Gauge Impact**: +42% Intoxication.
-- **Special Modifier**: High-danger trap; drops Soul Stability by 5 points.
-
-### 11. Spiritum (96% ABV)
-- **Visuals**: Completely flat meniscus; pale-blue luminescent vapor; icy frost on coaster.
-- **Gauge Impact**: +50% to +60% Intoxication.
-- **Special Modifier**: Lethal finisher; triggers immediate reflux if gauge exceeds 40%. Full details in [Spiritum Shot Guide](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide).
-
-### 12. Holy Water Contraband (0% Purge)
-- **Visuals**: Radiant celestial white glow; soothing choir chime upon inspection.
-- **Gauge Impact**: -50% Intoxication.
-- **Special Modifier**: Clears all negative ailments; stuns Femme Soule for 2 turns if fed to her. Walkthrough in [Holy Water Contraband Guide](/drinks/drunken-goddess-reflux-holy-water-contraband).
+Instead of static tavern menus, drinks in **Drunken Goddess Reflux** ([Wiki Home](/)) operate through **hidden 3-glass pools** paired with **overhead ABV indicators**, rule-warping specials, and unlockable **Seven Deadly Sins House Specials**. Knowing every liquor category keeps you alive through Story Level 4 and lets you knock out all **10 drink-related Steam achievements**.
 
 ---
 
-## Secret Mixed Cocktails (Intermission Mixology)
+## How Overhead ABV Bands & Multipliers Work
 
-![Complete Drinks and Alcohol Proof Catalog](/images/guides/steam-screenshot-3.webp "Visual identification of low-proof Void Tonics versus lethal Spiritum shots.")
+Before touching any glass on the Pandemonium Bar counter:
 
+1. **Inspect the Overhead Bottles**: Above the bar, numbered bottles display values such as **1**, **3**, **9**, or hidden **?**. These tell you the base ABV spread divided across the three shot glasses in front of you.
+2. **Track Femme's Deception Rules**: Every 3 glasses [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide) drinks triggers a new rule modifier—such as **Double** or **Triple** multipliers, **Water Chaser** (adds `0 ABV` duds), or **Armageddon** (injects heavy hitters).
+3. **Never Double-Count Multipliers**: Always look at the *effective* ABV shown during your turn. Multiplying an already-scaled glass with **Demon's Blessing** can turn a manageable `3` into a catastrophic `9+` or `27+` hit—useful for chasing the **99 ABV** feat, lethal if you drink it yourself!
 
-Crafted during 3D bar intermissions using components discovered in Pandemonium:
+---
 
-| Cocktail Name | Formula | Intoxication Effect | Secret Gameplay Modifier |
+## Special & Rule-Specific Pours
+
+| Drink Name | Base Impact / Scaling | How It Enters Rotation | Notes & Achievement |
 | :--- | :--- | :--- | :--- |
-| **Pandemonium Mule** | Blood Wine + Ginger Beer + Lime | +15% Intoxication | Doubles Skull Coin earnings for the round |
-| **Soul-Spiller Martini** | Spiritum + Dry Vermouth + Olive | +65% Intoxication | Guaranteed 1-shot victory if handed to demon |
-| **Devoted Kiss** | Blood Wine + Rose Syrup | +10% Intoxication | Raises Femme Soule affection by 25 points |
-| **Void Highball** | Void Tonic + Purgatory Gin | +8% Intoxication | Grants 2 free Drunken Trick card draws |
-| **Black Abyss Shot** | Styx Bourbon + Cursed Tequila | +45% Intoxication | Triggers sudden death overtime duel |
-| **Celestial Ruin** | Holy Water + Spiritum | 0% Intoxication | Instantly neutralizes next demon trick card |
-
-Learn how to prepare these in [Secret Cocktail Recipes and Mixology](/drinks/drunken-goddess-reflux-cocktail-recipes-mixology).
+| **Water** | **0 ABV** (Zero intoxication) | *Water Chaser* rule or *Heaven or Hell* card | Safe dud; unlocks **Water** achievement |
+| **Hellspirytus** | **9 ABV** heavy pour | High-proof rounds / *Armageddon* / *Heaven or Hell* | Primary lethal trap; unlocks **Hellspirytus** achievement |
+| **Astaquila** | Scales with **Femme's halved intoxication** | Late-match rotation | Punishes Femme hard late-round; unlocks **Astaquila** achievement |
 
 ---
 
-## Pro Tip: Viscosity Testing
+## All 7 Deadly Sins House Specials (Bar Exploration Unlocks)
 
-If you are uncertain whether a glass contains Purgatory Gin (40%) or Spiritum (96%), use the mouse scroll wheel to gently swirl the glass before picking it up. Purgatory Gin leaves distinct, slow-moving "tears" or "legs" running down the glass walls, whereas Spiritum coats the glass in a uniform, instantly evaporating sheen with zero legs.
+![Pandemonium House Special Bottles and Sin Souls](/images/guides/steam-screenshot-5.webp "Unlocking Seven Deadly Sins House Specials via glowing Sin Souls around Pandemonium Bar.")
 
----
+Between matches, sweep the bar counter, hallway, and private quarters for glowing **Sin Souls**. Buying them with Coins adds each demon's signature drink to your duel pool and upgrades your [Drunken Deception cards](/guide/drunken-goddess-reflux-drunken-tricks-guide):
 
-## Related Guides & Next Steps
+| House Special | Required Sin Soul | Unlock Notes | Linked Achievement |
+| :--- | :--- | :--- | :--- |
+| **Lucifabsinthe** | *Prideful Soul I* | Available during bar exploration | **Lucifabsinthe** |
+| **Mammotreau** | *Greedy Soul I* | Available during bar exploration | **Mammotreau** |
+| **Asmoretto** | *Lustful Soul I* | Check after visiting Femme Soule's room | **Asmoretto** |
+| **Leviavit** | *Envious Soul I* | Requires unlocking **4 other House Specials** first | **Leviavit** |
+| **Beelzebourbon** | *Gluttonous Soul I* | Available during bar exploration | **Beelzebourbon** |
+| **Satavodka** | *Wrathful Soul I* | Available during bar exploration | **Satavodka** |
+| **Belphemead** | *Slothful Soul I* | Available during bar exploration | **Belphemead** |
 
-Continue expanding your encyclopedic knowledge:
-- See the tactical rankings in our [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Learn how to manage the meter in [Intoxication and Ice Pick Guide](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide).
-- Uncover bar secrets in [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
-- Check active item codes in [Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
+> [!TIP]
+> You only need to drink each House Special **once** during any duel to register its Steam achievement, so check our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide) on surviving low-risk turns and see the full [35 Steam Achievements Checklist](/codes/drunken-goddess-reflux-steam-achievements-guide).
 
+Next: compare match power in our [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list) or plan your ending pickups in [All 11 Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).

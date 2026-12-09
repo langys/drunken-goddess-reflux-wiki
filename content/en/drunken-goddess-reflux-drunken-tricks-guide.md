@@ -1,134 +1,70 @@
 ---
-title: "Drunken Tricks & Deception Cards Complete Guide"
-description: "Unlock and execute all drunken tricks and deception cards in Drunken Goddess Reflux, from glass swapping to multiplier bluffing."
+title: "Drunken Deception Cards Guide: All 10 Cards & Combos"
+description: "Complete guide to all 10 Drunken Deception cards in Drunken Goddess Reflux: Check, Double Fist, Cool Off, Pukey Kiss, Bell of Confusion, and 99 ABV combos."
 hub: "guide"
 slug: "drunken-goddess-reflux-drunken-tricks-guide"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/drunken-tricks.webp"
-imageAlt: "Drunken Tricks and Advanced Mechanics"
-imageCaption: "Executing rapid glass swaps and animation-cancel ice pick parries."
+imageAlt: "Drunken Deception Cards in Drunken Goddess Reflux"
+imageCaption: "Activating Check, Cool Off, Bell of Confusion, and Pukey Kiss across Pandemonium duels."
 quickGuide:
-  - "Drunken Tricks unlock progressively at 30%, 60%, and 85% Intoxication thresholds."
-  - "Cards cost Intoxication or Skull Coins to play and drastically alter table dynamics."
-  - "Sleight of Hand allows silent glass swapping between any two positions on the counter."
-  - "Napkin Spit reduces incoming drink intoxication by 50% when timed correctly."
-  - "Femme Soule can counter player tricks if your character hesitates during card activation."
+  - "Drunken Deception cards unlock when your Intoxication climbs high enough—you cannot play them stone sober."
+  - "Buy Seven Deadly Sins Souls between wins to upgrade card levels from Level 1 up to MAX."
+  - "Always use Check on a glass you plan to leave behind, isolating 9 ABV or Hellspirytus traps for Femme."
+  - "Pair Demon's Blessing with Femme's Double/Triple rule to reach 99 ABV on one glass for the 99 achievement."
+  - "Avoid hoarding hands on Story Level 4+, where Femme's Hangover rule converts cards into Bad Buzz."
 faq:
-  - q: "What are Drunken Tricks in Drunken Goddess Reflux?"
-    a: "Drunken Tricks are rule-breaking deception cards that unlock as your character becomes intoxicated. They allow you to swap glasses, fake drinking, force toasts, and read liquid properties."
-  - q: "How do you get more Drunken Trick cards?"
-    a: "You automatically draw one card every time your Intoxication crosses a 20% milestone. You can also purchase bonus cards from the Ashen Bartender during intermissions using Skull Coins."
-  - q: "Can Femme Soule steal your trick cards?"
-    a: "Yes. If Femme Soule plays her 'Demon's Grasp' card during Phase 3, she randomly discards or steals one card from your hand unless countered immediately."
+  - q: "How do Drunken Deception cards work in Drunken Goddess Reflux?"
+    a: "Earned by drinking shots during duels, Drunken Deception cards let you inspect glasses, alter contents, skip turns, or transfer intoxication. Each card requires a minimum Intoxication threshold to activate, and upgraded MAX versions demand higher drunkenness."
+  - q: "How do you upgrade Drunken Deception cards?"
+    a: "Between matches, explore Pandemonium Bar for glowing Seven Deadly Sins Souls (such as Lustful Soul or Greedy Soul) and spend Coins to swallow them. Doing so unlocks special pours and boosts card tiers."
+  - q: "What is the Bad Buzz card and how do you get it?"
+    a: "Bad Buzz is a penalty card created when Femme Soule triggers her Hangover deception rule from Story Level 4 onward, converting one of your regular hand cards. Receiving it unlocks the Bad Buzz achievement."
+  - q: "How does Pukey Kiss work?"
+    a: "Pukey Kiss transfers a huge chunk of your accumulated intoxication directly over to Femme Soule. It must be activated near high intoxication and is also tied to unlocking the Goddess Fragment on Story Level 3."
 ---
 
-In the supernatural tavern of Pandemonium, honesty is a straight road to damnation. To outdrink a demon who controls the laws of Hell, players must embrace their inner barfly and master **Drunken Tricks**—a tactical card-based system representing sleight-of-hand, bluffs, bar tricks, and brazen rule violations that only an experienced drunkard could pull off.
+In **Drunken Goddess Reflux** (`PUKEY GODDESS SHOT TRICK`), honest math alone will not beat a demon who rewrites table rules every three drinks. Your survival toolkit is your hand of **Drunken Deception cards**—cheat maneuvers unlocked by drinking shots and powered directly by your own rising Intoxication meter.
 
-This guide provides a comprehensive encyclopedia of every Drunken Trick card in Drunken Goddess Reflux, including unlock thresholds, costs, mechanical synergies, and counter-tactics against Femme Soule.
-
----
-
-## How Drunken Tricks Work: The Card Mechanic
-
-As your Intoxication Gauge climbs, your mortal inhibitions fall away, unlocking creative ways to bend the duel rules. The card system is governed by three core rules:
-
-1. **Milestone Draws**: Crossing 20%, 40%, 60%, and 80% Intoxication automatically draws one card into your active hand (maximum hand size: 4 cards).
-2. **Resource Costs**: Playing a card typically consumes a small amount of Intoxication (acting as a temporary sobriety cost) or burns Skull Coins earned through exploration.
-3. **Turn Window**: Cards can be played at the beginning of your turn before touching a glass, or as reactions when Femme Soule declares an action.
-
-Mastering this flow is essential for executing the strategies found in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide) and [Survival Strategies](/guide/drunken-goddess-reflux-survival-strategies).
+This guide lists all **10 active Drunken Deception cards** (plus the *Bad Buzz* Hangover card), how card leveling works via **Sin Souls**, and the highest-win-rate combos for Story Level 4 and *99 Showdowns*.
 
 ---
 
-## Tier 1 Tricks: Buzzed Deceptions (Unlocked at 30% Intoxication)
+## Core Card Mechanics: Intoxication Thresholds & Sin Souls
 
-![Drunken Barfly Tricks and Deception Cards](/images/guides/steam-screenshot-5.webp "Playing deception cards and glass swap tricks against Femme Soule.")
+Before playing cards carelessly, keep three mechanical rules in mind (covered alongside basic survival in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide)):
 
-
-Low-tier tricks focus on information gathering and minor positional manipulation:
-
-### 1. Sleight of Hand (Cost: 5 Skull Coins)
-- **Effect**: Instantly swap the positions of any two adjacent glasses on the bar counter while Femme Soule blinks.
-- **Synergy**: Swap a suspected lethal shot directly into Femme Soule's designated drinking zone.
-- **Risk**: If Femme Soule is in Phase 2 or 3, there is a 20% chance she catches your hand, disabling the card.
-
-### 2. The Sniff Test (Cost: 5% Intoxication)
-- **Effect**: Lean forward and smell a target glass. Reveals whether the drink is above or below 50% ABV.
-- **Synergy**: Invaluable in Round 2 when differentiating between Purgatory Gin (40%) and Brimstone Absinthe (75%).
-
-### 3. The Napkin Spit (Cost: 10 Skull Coins)
-- **Effect**: If you must drink an unknown shot, holding right-click as the glass touches your lips spits half the liquid into your linen napkin, cutting incoming intoxication by 50%.
-- **Synergy**: The premier defensive card for absorbing unexpected high-proof traps.
+1. **You Must Be Tipsy to Cheat**: Unlike mana or stamina systems, Drunken Deception cards lock behind an **Intoxication threshold**. Upgraded card tiers scale stronger effects alongside slightly higher intoxication prerequisites.
+2. **Seven Deadly Sins Upgrades**: Exploring Pandemonium Bar after wins lets you buy glowing **Sin Souls** with Coins, permanently introducing new [House Special liquors](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog) and raising deception card ranks from **Level 1 to MAX**.
+3. **Level 4 Hangover Risk**: Once you reach Story Level 4+, [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide)'s *Hangover* rule can corrupt a normal hand card into **Bad Buzz**—spend your strongest utility early instead of sitting on a full hand.
 
 ---
 
-## Tier 2 Tricks: Wasted Mastery (Unlocked at 60% Intoxication)
+## All 10 Drunken Deception Cards (+ Bad Buzz)
 
-Mid-tier tricks introduce heavy offensive disruption and turn manipulation:
+![Using Drunken Deception Cards in Pandemonium](/images/guides/steam-screenshot-2.webp "Playing tactical cards like Check, Cool Off, and Bell of Confusion mid-duel.")
 
-```
-+-------------------------------------------------------------+
-|                 TIER 2 DRUNKEN TRICK CARDS                  |
-+---------------------+-------------------+-------------------+
-| CARD NAME           | RESOURCE COST     | TACTICAL EFFECT   |
-+---------------------+-------------------+-------------------+
-| Shell Game          | 10 Skull Coins    | Shuffles 3 glasses|
-| The Devil's Toast   | 10% Intoxication  | Forces Demon Drink|
-| False Pass          | 15 Skull Coins    | Skips Player Turn |
-| Ice Cube Drop       | 1 Focus Token     | Dilutes Glass -20%|
-+---------------------+-------------------+-------------------+
-```
-
-### The Devil's Toast (Cost: 10% Intoxication)
-You stand up and declare an aggressive toast. Femme Soule's demonic pride compels her to accept: she must immediately pick and drink a glass on your turn. If played when only high-proof glasses remain, this card forces an unavoidable damage spike on the demon.
-
-See how this pairs with the [Femme Soule Boss Guide](/guide/drunken-goddess-reflux-femme-soule-boss-guide).
+| Card Name | Core Effect | Upgrade Scaling (Lv1 → MAX) | Best Tactical Use |
+| :--- | :--- | :--- | :--- |
+| **Check** | Lights a fire to reveal the contents/ABV of a targeted glass | Higher levels add a % chance to auto-check extra glasses | Inspect a glass you intend to **leave** for Femme |
+| **Double Fist** | Immediately starts a selection turn where you drink **2 glasses** instead of 1 | Higher levels gain a chance to halve incoming intoxication | Flush safe `1 ABV` / `Water` pairs fast or push meter for cards |
+| **Cool Off** | Drops current intoxication immediately (e.g., `-8`), but **permanently shrinks** your max limit for that phase | Stronger instant reduction | Emergency save—overusing hits `0` max cap (`SELF-POLLUTION` end) |
+| **Bell of Confusion** | Forces Femme Soule to drink **2 glasses** on her turn | Low levels carry miss risk; **MAX** guarantees 2 forced drinks | Accelerate Femme's meter & cycle her 3-glass rule quickly |
+| **Heaven or Hell** | Coin flip converting a glass into **0 ABV Water** or maximum **Hellspirytus** | Utility gamble on unreadable pools | Gamble when trapped with lethal odds or fishing *Hellspirytus* |
+| **Pukey Kiss** | Transfers a heavy portion of your current intoxication onto Femme Soule | High intoxication requirement near your threshold | Clutch comeback + **Goddess Fragment** progress on Level 3 |
+| **Demon's Blessing** | Multiplies a chosen glass's ABV several times over | Multiplier climbs sharply at higher card levels | Stack with *Double/Triple* rules to hit a **99 ABV** glass |
+| **Breakthrough** | Smashes a shot glass, letting you skip drinking for that turn | Clean defensive skip | Erase a confirmed `9 ABV` / `Hellspirytus` trap |
+| **Doping** | Grants **Demon's Liver**, temporarily lowering intoxication gained | Stronger/more reliable alcohol resistance | Tank high-ABV boards safely on Story Level 3–4 |
+| **Resetting Shot** | Discards your current hand and draws fresh random deception cards | Instant hand refresh | Clear dead cards or fish for *Check* / *Breakthrough* |
+| **Bad Buzz** *(Penalty)* | Corrupted card forced into hand by Femme's **Hangover** rule (Lv4+) | Cannot be drafted; unlocks *Bad Buzz* achievement | Spend good cards before Hangover hits |
 
 ---
 
-## Tier 3 Tricks: Delirium Powers (Unlocked at 85% Intoxication)
+## Best Card Combos & Achievement Tricks
 
-High-tier tricks represent sheer drunken desperation, capable of turning certain defeat into miraculous victory:
+- **The 99 ABV Achievement Combo**: Combine **Demon's Blessing** with an active **Double** or **Triple** *Femme's Deception* rule on a heavy pour (such as base `9` or **Hellspirytus**) until the glass displays **99**. Remember: the [99 Steam achievement](/codes/drunken-goddess-reflux-steam-achievements-guide) unlocks as soon as the glass reaches 99 during selection—you do **not** have to drink it!
+- **The Double-Check Isolation**: Play **Check** on Glass #2 while checking the overhead ABV bottles (e.g., `1 / 1 / 9`). Even checking a single cup often deduces the entire 3-glass board mathematically.
+- **Pukey Kiss Emergency Turnaround**: Intentionally ride high intoxication using **Doping** safety cushions, dump the gauge onto Femme with **Pukey Kiss**, then finish with **Bell of Confusion** before she stabilizes.
 
-### 1. The Mirror Swap (Cost: 20 Skull Coins + 10% Intoxication)
-- **Effect**: Reverses the entire glass order across the counter. The glass closest to you moves to Femme Soule, and vice-versa.
-- **Tactical Value**: Checkmate maneuver when Femme Soule sets up a trap on your side of the table.
-
-### 2. Deadpan Bluff (Cost: 15% Intoxication)
-- **Effect**: Down any glass regardless of proof while displaying zero physical reaction. Stuns Femme Soule for two turns as she questions your mortal limits.
-- **Risk**: You still take the full intoxication damage, meaning this must be followed by an [Ice Pick Reset](/guide/drunken-goddess-reflux-intoxication-ice-pick-guide) if you exceed 99%.
-
----
-
-## Priority and Comparison Table: All Player Cards
-
-| Card Name | Tier | Cost | Primary Use | Counterability |
-| :--- | :--- | :--- | :--- | :--- |
-| **Sleight of Hand** | 1 | 5 Coins | Repositioning | Low |
-| **Napkin Spit** | 1 | 10 Coins | Defense / Damage Halving | Very Low |
-| **The Sniff Test** | 1 | 5% Gauge | Information Gathering | Zero |
-| **The Devil's Toast** | 2 | 10% Gauge | Offensive Force Drink | Moderate |
-| **Shell Game** | 2 | 10 Coins | Randomizing Traps | Low |
-| **Mirror Swap** | 3 | 20 Coins | Table Reversal | High |
-| **Deadpan Bluff** | 3 | 15% Gauge | Turn Stun Lock | Zero |
-
----
-
-## Pro Tip: Card Chaining Combo
-
-The most devastating combo in Drunken Goddess Reflux is the **"Toast into Mirror"** chain:
-1. Play *The Devil's Toast* to lock Femme Soule into drinking.
-2. Before she picks, immediately trigger *Mirror Swap* to slide the newly identified [Spiritum Shot](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide) into her selection slot.
-3. This guarantees a minimum 96% Intoxication surge on the demon, usually triggering the victory reflux cutscene on the spot.
-
----
-
-## Related Guides & Next Steps
-
-Expand your tactical repertoire:
-- Learn the basics in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide).
-- Study all beverage proofs in the [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Review all ending routes in [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
-- Check secret bar codes in [Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
-
+Next up: explore the [Drink & House Specials Tier List](/drinks/drunken-goddess-reflux-drink-tier-list) and [All 11 Endings Route Guide](/endings/drunken-goddess-reflux-all-endings-guide).
