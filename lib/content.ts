@@ -17,6 +17,35 @@ export { slugifyHeading } from '@/lib/slug';
 
 export type GuideHub = keyof typeof siteConfig.hubs;
 
+export type ChecklistItem = {
+  id: string;
+  title: string;
+  category?: string;
+  hint?: string;
+};
+
+export type ChecklistConfig = {
+  storageKey: string;
+  heading: string;
+  subtitle?: string;
+  warningRule?: {
+    triggerIds: string[];
+    requireIds: string[];
+    message: string;
+  };
+  items: ChecklistItem[];
+};
+
+export type OddsCalculatorConfig = {
+  heading: string;
+  subtitle?: string;
+  unitLabel: string;
+  cap: number;
+  capLabel?: string;
+  presets: { label: string; values: number[] }[];
+  modifiers: { id: string; label: string; factor: number }[];
+};
+
 export type GuideFrontmatter = {
   title: string;
   description: string;
@@ -30,6 +59,8 @@ export type GuideFrontmatter = {
   quickGuide?: string[];
   faq?: { q: string; a: string }[];
   cards?: { title: string; body: string }[];
+  checklist?: ChecklistConfig;
+  calculator?: OddsCalculatorConfig;
   image?: string;
   /** Descriptive alt for the cover image; falls back to the guide title. */
   imageAlt?: string;

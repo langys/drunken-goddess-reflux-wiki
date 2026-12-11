@@ -4,7 +4,7 @@ description: "Complete guide to all 10 Drunken Deception cards in Drunken Goddes
 hub: "guide"
 slug: "drunken-goddess-reflux-drunken-tricks-guide"
 published: "2026-11-14"
-modified: "2026-12-09"
+modified: "2026-12-11"
 image: "/images/guides/drunken-tricks.webp"
 imageAlt: "Drunken Deception Cards in Drunken Goddess Reflux"
 imageCaption: "Activating Check, Cool Off, Bell of Confusion, and Pukey Kiss across Pandemonium duels."
@@ -14,6 +14,13 @@ quickGuide:
   - "Always use Check on a glass you plan to leave behind, isolating 9 ABV or Hellspirytus traps for Femme."
   - "Pair Demon's Blessing with Femme's Double/Triple rule to reach 99 ABV on one glass for the 99 achievement."
   - "Avoid hoarding hands on Story Level 4+, where Femme's Hangover rule converts cards into Bad Buzz."
+cards:
+  - title: "Upgrade Priority: Check & Bell First"
+    body: "At MAX rank, Check adds extra automatic glass peeks and Bell of Confusion removes its miss chance—making them the two highest-consistency upgrades for Level 4 and 99 Showdowns."
+  - title: "Pukey Kiss Needs High Meter"
+    body: "Pukey Kiss stays locked until your intoxication climbs close to max. Pair it with Doping (Demon's Liver) so you can safely ride high meter and dump the danger straight onto Femme."
+  - title: "Watch Cool Off's Permanent Shrink"
+    body: "Cool Off drops current intoxication immediately, but permanently cuts your max cap for that phase. Spamming it down to zero triggers the hidden SELF-POLLUTION ending."
 faq:
   - q: "How do Drunken Deception cards work in Drunken Goddess Reflux?"
     a: "Earned by drinking shots during duels, Drunken Deception cards let you inspect glasses, alter contents, skip turns, or transfer intoxication. Each card requires a minimum Intoxication threshold to activate, and upgraded MAX versions demand higher drunkenness."
@@ -25,19 +32,17 @@ faq:
     a: "Pukey Kiss transfers a huge chunk of your accumulated intoxication directly over to Femme Soule. It must be activated near high intoxication and is also tied to unlocking the Goddess Fragment on Story Level 3."
 ---
 
-In **Drunken Goddess Reflux** (`PUKEY GODDESS SHOT TRICK`), honest math alone will not beat a demon who rewrites table rules every three drinks. Your survival toolkit is your hand of **Drunken Deception cards**—cheat maneuvers unlocked by drinking shots and powered directly by your own rising Intoxication meter.
-
-This guide lists all **10 active Drunken Deception cards** (plus the *Bad Buzz* Hangover card), how card leveling works via **Sin Souls**, and the highest-win-rate combos for Story Level 4 and *99 Showdowns*.
+In **Drunken Goddess Reflux** (`PUKEY GODDESS SHOT TRICK`), pure probability only takes you halfway—to outdrink a demon who shifts table rules every three glasses, you must master all **10 Drunken Deception cards**. Every card is earned through drinking shots, unlocked by reaching an **Intoxication threshold**, and upgraded from **Level 1 to MAX** by buying **Seven Deadly Sins Souls** during post-win bar sweeps.
 
 ---
 
-## Core Card Mechanics: Intoxication Thresholds & Sin Souls
+## Core Card Mechanics: Thresholds, Upgrades & Hangover
 
-Before playing cards carelessly, keep three mechanical rules in mind (covered alongside basic survival in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide)):
+Before building combos, anchor your play around three rules (covered alongside table math in our [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide)):
 
-1. **You Must Be Tipsy to Cheat**: Unlike mana or stamina systems, Drunken Deception cards lock behind an **Intoxication threshold**. Upgraded card tiers scale stronger effects alongside slightly higher intoxication prerequisites.
-2. **Seven Deadly Sins Upgrades**: Exploring Pandemonium Bar after wins lets you buy glowing **Sin Souls** with Coins, permanently introducing new [House Special liquors](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog) and raising deception card ranks from **Level 1 to MAX**.
-3. **Level 4 Hangover Risk**: Once you reach Story Level 4+, [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide)'s *Hangover* rule can corrupt a normal hand card into **Bad Buzz**—spend your strongest utility early instead of sitting on a full hand.
+1. **Intoxication Is Your Mana Bar**: Stone-sober turns leave cards greyed out. Drink safe `1 ABV` pours early so **Check**, **Breakthrough**, and **Doping** come online before high-ABV traps hit the table.
+2. **Sin Souls Scale Cards from Level 1 → MAX**: Sweeping Pandemonium Bar after victories lets you spend Coins on glowing **Sin Souls**, unlocking all [7 Deadly Sins House Specials](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog) while leveling up your deception cards (higher ranks deliver bigger effects alongside slightly higher intoxication prerequisites).
+3. **Level 4 Hangover Disruption**: From Story Level 4 onward, [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide)'s *Hangover* rule converts a normal card in your hand into **Bad Buzz**—spend strong utility early rather than hoarding full hands.
 
 ---
 
@@ -61,10 +66,23 @@ Before playing cards carelessly, keep three mechanical rules in mind (covered al
 
 ---
 
-## Best Card Combos & Achievement Tricks
+## Card Tier Ranking & Sin-Soul Upgrade Priority
 
-- **The 99 ABV Achievement Combo**: Combine **Demon's Blessing** with an active **Double** or **Triple** *Femme's Deception* rule on a heavy pour (such as base `9` or **Hellspirytus**) until the glass displays **99**. Remember: the [99 Steam achievement](/codes/drunken-goddess-reflux-steam-achievements-guide) unlocks as soon as the glass reaches 99 during selection—you do **not** have to drink it!
-- **The Double-Check Isolation**: Play **Check** on Glass #2 while checking the overhead ABV bottles (e.g., `1 / 1 / 9`). Even checking a single cup often deduces the entire 3-glass board mathematically.
-- **Pukey Kiss Emergency Turnaround**: Intentionally ride high intoxication using **Doping** safety cushions, dump the gauge onto Femme with **Pukey Kiss**, then finish with **Bell of Confusion** before she stabilizes.
+| Priority | Cards | Why Upgrade / Prioritize First |
+| :--- | :--- | :--- |
+| **S-Tier Core** | **Check**, **Breakthrough**, **Bell of Confusion** | Eliminates guesswork on 3-glass pools, erases lethal `9 ABV` traps, and forces guaranteed 2-shot turns at MAX |
+| **A-Tier Win Conditions** | **Pukey Kiss**, **Doping**, **Demon's Blessing** | Converts high intoxication into instant finishers (*Pukey Kiss*), cushions damage (*Doping*), and powers `99 ABV` setups |
+| **B-Tier Situational** | **Double Fist**, **Cool Off**, **Resetting Shot**, **Heaven or Hell** | High upside when cycling weak pools or fishing out of dead hands, but carries recoil or RNG risk |
 
-Next up: explore the [Drink & House Specials Tier List](/drinks/drunken-goddess-reflux-drink-tier-list) and [All 11 Endings Route Guide](/endings/drunken-goddess-reflux-all-endings-guide).
+---
+
+## Winning Card Combos & Achievement Setups
+
+![High-Impact Deception Card Combos](/images/guides/steam-screenshot-4.webp "Chaining Demon's Blessing, Doping, and Pukey Kiss for 99 ABV and Level 4 wins.")
+
+1. **The `99 ABV` Achievement Combo**: Wait for a heavy pour (`9` or **Hellspirytus**) under a *Double* or *Triple* *Femme's Deception* rule, then apply **Demon's Blessing** until the glass displays **99**. You unlock the [99 Steam achievement](/codes/drunken-goddess-reflux-steam-achievements-guide) immediately during selection—smash it with **Breakthrough** or pass it to Femme! (Simulate exact stacks in our [ABV Calculator](/guide/drunken-goddess-reflux-russian-roulette-mechanics).)
+2. **Doping → Pukey Kiss → Bell of Confusion**: Activate **Doping** (*Demon's Liver*) so you can safely ride high intoxication without overflowing, dump your gauge onto Femme via **Pukey Kiss** (also advancing **Goddess Fragment** on Level 3), then lock in the win with MAX **Bell of Confusion**.
+3. **Single-Check Deduction**: On a known `1 / 3 / 9` board after one glass leaves, one **Check** card exposes both remaining cups—saving your second card for Femme's next 3-glass rule shift.
+4. **Controlled `Resetting Shot` Cycling**: On Story Level 4, if your hand holds low-impact cards (*Double Fist*, *Heaven or Hell*) right before *Hangover*, fire **Resetting Shot** early to fish for *Check* or *Breakthrough*.
+
+Next up: explore the [Drink & House Specials Tier List](/drinks/drunken-goddess-reflux-drink-tier-list), [All 11 Endings Tracker](/endings/drunken-goddess-reflux-all-endings-guide), and [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
