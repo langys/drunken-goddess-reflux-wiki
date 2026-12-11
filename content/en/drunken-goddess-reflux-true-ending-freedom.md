@@ -1,127 +1,64 @@
 ---
-title: "True Ending Guide: How to Break Contract & Escape Hell"
-description: "Step-by-step walkthrough to achieve the True Ending in Drunken Goddess Reflux, reclaiming your mortal soul and escaping Pandemonium alive."
+title: "True Ending: Goddess Regained & Escape"
+description: "Complete walkthrough for GODDESS REGAINED (True End) and RIVEDER LE STELLE in Drunken Goddess Reflux: Silver Key, Golden Key, and Goddess Fragment."
 hub: "endings"
 slug: "drunken-goddess-reflux-true-ending-freedom"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/true-ending.webp"
-imageAlt: "True Ending Escape from Hell"
-imageCaption: "The golden morning light signaling freedom after breaking Pandemonium's eternal contract."
+imageAlt: "True Ending Goddess Regained Walkthrough in Drunken Goddess Reflux"
+imageCaption: "Collecting the Silver Key, Golden Key, and Goddess Fragment to unlock GODDESS REGAINED."
 quickGuide:
-  - "Defeat Femme Soule in Round 3 by forcing her Intoxication past 100% without vomiting."
-  - "Never use the Ice Pick more than once; zero uses is required for pristine rank."
-  - "Select strictly defiant and resistant dialogue options during all bar conversations."
-  - "Smuggle Holy Water Contraband from the cellar to safely purge emergency intoxication."
-  - "Take the elevator behind the neon jukebox to trigger the morning dawn cutscene."
+  - "Clear Story Level 1 (3 duels) and check the bar wall mirror for the Silver Key."
+  - "Clear Story Level 2 (3 duels) to earn the Golden Key, then reclaim both swallowed keys on Level 3."
+  - "Play Pukey Kiss cleanly on Story Level 3 to obtain the hidden Goddess Fragment."
+  - "Do not collect all 3 Cursed Souls before opening the two-key door if you also want RIVEDER LE STELLE."
+  - "Beat Story Level 4 while carrying the Goddess Fragment and choose Close Hell for GODDESS REGAINED."
 faq:
-  - q: "What is the True Ending called in Drunken Goddess Reflux?"
-    a: "The True Ending is titled 'Reclaimed Dawn' (Ending 1). It is the only canonical narrative branch where your mortal character successfully leaves Pandemonium alive."
-  - q: "Can you get the True Ending if you used the Ice Pick?"
-    a: "Yes, but you can only use it at most once. Using the Ice Pick two or more times permanently degrades your soul stability, locking you out of the pristine elevator escape cutscene."
-  - q: "What does Femme Soule say when you win?"
-    a: "Femme Soule collapses with a tearful, affectionate smile, whispering through her drunken stupor: 'No one's ever done this to me before... Ahh, you're incredible, darling. Go... before I change my mind.'"
+  - q: "How do you unlock the True Ending (GODDESS REGAINED) in Drunken Goddess Reflux?"
+    a: "Win 3 matches each across Story Levels 1 and 2 to claim the Silver Key and Golden Key, win 3 Level 3 matches to reclaim them, obtain the Goddess Fragment via Pukey Kiss on Level 3, then finish Level 4 and select Close Hell."
+  - q: "What happens if you try to close Hell without the Goddess Fragment?"
+    a: "Choosing to close Hell at the Story Level 4 finale without possessing the Goddess Fragment triggers the BEHOLD, HELL IS WITHIN YOU bad ending instead of GODDESS REGAINED."
+  - q: "What is RIVEDER LE STELLE vs GODDESS REGAINED?"
+    a: "RIVEDER LE STELLE is a Level 3 two-key door route ('True End?') unlocked by opening the exit door before gathering all 3 Cursed Souls, whereas GODDESS REGAINED is the full Level 4 True Ending."
 ---
 
-In **Drunken Goddess Reflux**, your soul is on the line. While six of the game's endings plunge you deeper into the intoxicating damnation of Hell, **Ending 1: Reclaimed Dawn** is the hard-fought canonical victory. Achieving it proves you have mastered the mathematics of shot-glass Russian roulette, resisted Femme Soule's seductive manipulations, and preserved your mortal sanity.
-
-This comprehensive walkthrough details every dialogue choice, drink strategy, resource requirement, and final encounter protocol necessary to reclaim your soul and walk out of Pandemonium into the morning sun.
-
----
-
-## True Ending Prerequisites Checklist
-
-Before launching your True Ending attempt, ensure you understand the mandatory constraints:
-
-```
-[Prerequisite 1]: Zero or One Ice Pick Use (Zero uses required for pristine 'Iron Liver' rank).
-[Prerequisite 2]: Defiant Dialogue Flags (Never agree to stay or flatter the demon).
-[Prerequisite 3]: Soul Stability >= 50% upon reaching Round 3.
-[Prerequisite 4]: Acquire Holy Water Contraband during Intermission 1.
-[Prerequisite 5]: Successfully feed Spiritum (96%) to Femme Soule in Round 3.
-```
-
-Review our foundational tactics in the [Beginner Guide](/guide/drunken-goddess-reflux-beginner-guide) and [Survival Strategies Guide](/guide/drunken-goddess-reflux-survival-strategies).
+Unlocking **GODDESS REGAINED**—the canonical True Ending of **Drunken Goddess Reflux** ([Wiki Home](/))—requires clearing all four Story Levels while securing three progression items along the way: the **Silver Key**, the **Golden Key**, and the **Goddess Fragment**. Missing the Fragment on Level 3 turns your finale into the bad ending *BEHOLD, HELL IS WITHIN YOU*, so tracking every key checkpoint matters.
 
 ---
 
-## Intermission 1: Setting the Defiant Flags
+## True Ending Progression Checklist (Levels 1–4)
 
-![True Ending Freedom Escape Cutscene](/images/guides/steam-screenshot-6.webp "Breaking the demonic contract and escaping Hell's Pandemonium tavern.")
-
-
-When you awaken at the counter and survive Round 1, Femme Soule initiates her first dialogue exchange. To stay on the Reclaimed Dawn path:
-
-1. **Dialogue Prompt 1**: Femme asks what brought you to Hell.
-   - **Correct Pick**: *"An accident. And I'm leaving the second this bottle is empty."* (Defiant Flag +1)
-   - *Avoid*: Any flirtatious responses about liking her horns or staying for a drink.
-2. **Exploration Task**: Head straight to the restroom, turn off the light, note the mirror clue (`1994 + 2`), and unlock the cellar door with code `1996` to collect the [Holy Water Contraband](/drinks/drunken-goddess-reflux-holy-water-contraband). Having Holy Water guarantees you can survive Round 2 without touching the Ice Pick.
-
-Full cellar puzzle walkthrough in [Pandemonium Bar Secrets](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
+| Story Stage | Match Requirement | Bar Exploration / Action | Unlocked Milestone |
+| :--- | :--- | :--- | :--- |
+| **Story Level 1** | Win 3 matches | Check the **bar wall mirror** | **Silver Key** |
+| **Story Level 2** | Win 3 matches | Check the **bar wall mirror** | **Golden Key** |
+| **Story Level 3** | Win 3 matches vs [Femme Soule](/guide/drunken-goddess-reflux-femme-soule-boss-guide) | Reclaim swallowed keys + trigger **Pukey Kiss** | **Keys Recovered + Goddess Fragment** |
+| **Level 3 Side Check** | Open 2-key door (< 3 Cursed Souls) | Optional continue afterward | **RIVEDER LE STELLE** |
+| **Story Level 4** | Beat Lv4 despite *Hangover* rule | Choose **Close Hell** while holding Fragment | **GODDESS REGAINED** (True End) |
 
 ---
 
-## Round 2 Execution: Preserving Soul Stability
+## Step 1–2: Claiming the Silver & Golden Keys
 
-Round 2 introduces 70%+ proof spirits like Brimstone Absinthe. To maintain pristine soul health:
-- Cycle early turns with low-proof [Void Tonic](/drinks/drunken-goddess-reflux-all-drinks-proof-catalog) or Blood Wine.
-- If forced into a dangerous 75% absinthe shot, consume your **Holy Water Contraband** to instantly wipe away 50% intoxication.
-- End Round 2 by baiting Femme Soule into drinking Infernal Mezcal, bringing her gauge to ~60% entering the final duel.
+![Reclaiming Keys and Escaping Pandemonium](/images/guides/steam-screenshot-6.webp "Story progression keys and climax choices inside Pandemonium Bar.")
 
----
-
-## Intermission 2: The Final Rejection
-
-Femme Soule waits for you near the VIP booth. She appears slightly unsteady, her horns glowing faintly violet:
-- **Dialogue Prompt 2**: Femme asks if you feel the warmth of eternity calling to you.
-- **Correct Pick**: *"I feel a headache, demon. Nothing more."* (Defiant Flag +2)
-- She pouts, her eyes narrowing in fierce determination. This locks in her aggressive Phase 3 AI, which is required for the final checkmate maneuver.
-
-Study her combat phases in the [Femme Soule Boss Guide](/guide/drunken-goddess-reflux-femme-soule-boss-guide).
+Your permanent **Player Level** rises as you drink and awards extra life **Candles** at Levels 3, 6, and 10, which carry across resets. Use early runs to clear Story Level 1 (three wins → inspect wall mirror for **Silver Key**) and Story Level 2 (three wins → claim **Golden Key**). Remember to spend earned Coins on **Sin Souls** between matches so your [Drunken Deception cards](/guide/drunken-goddess-reflux-drunken-tricks-guide) rank up cleanly.
 
 ---
 
-## Round 3: The Spiritum Checkmate
+## Step 3: Level 3, Swallowed Keys & the Goddess Fragment
 
-Round 3 is the climax. The Ashen Bartender places 8 glasses on the table, including the lethal 96% **Spiritum**.
+At the start of Story Level 3, Femme Soule swallows both keys, forcing **three wins** to recover them. During Level 3 duels:
 
-```
-Step 1: Inspect glasses -> Identify Spiritum (flat meniscus + pale-blue vapor).
-Step 2: Conserve Trick Card -> Hold one 'Sleight of Hand' or 'Mirror Swap'.
-Step 3: Wait for Demon Aggression -> Femme Soule will activate her 'Triple Pain' card.
-Step 4: Execute Swap -> Swap her chosen glass with Spiritum.
-Step 5: Checkmate -> Femme Soule drinks 96% x 3. Her Intoxication hits 288%!
-```
-
-Femme Soule gasps in shock. Demonic purple ectoplasm erupts from her lips as she undergoes violent soul reflux. The match ends with your gauge safely below 80%!
-
-Review the full mechanics of the lethal shot in the [Spiritum Shot Guide](/drinks/drunken-goddess-reflux-spiritum-lethal-shot-guide).
+1. Build high intoxication safely with **Check** and **Doping** cushions.
+2. Play **Pukey Kiss** to transfer your meter onto Femme Soule and secure the **Goddess Fragment** (unlocking the *Pukey Kiss* and *Goddess Fragment* [Steam achievements](/codes/drunken-goddess-reflux-steam-achievements-guide)).
+3. Before grabbing the 3rd restroom Cursed Soul, open the two-key door for **RIVEDER LE STELLE** (`TRUE END?`), then choose to continue your save.
 
 ---
 
-## The Escape Cutscene: Reclaimed Dawn
+## Step 4: Finishing Level 4 & Closing Hell
 
-With Femme Soule slumped across the counter, the ambient lights in Pandemonium flicker off. Behind the jukebox, the heavy iron elevator gates slide open with a metallic groan:
-1. Walk past the bar counter to the elevator.
-2. Step inside and pull the brass floor lever.
-3. The elevator ascends through darkness while DEMONDICE's closing vocal ballad plays.
-4. The doors open onto a rain-slicked city alleyway at sunrise. Your character inhales fresh morning air, checking their watch. You are alive, human, and free.
+On Story Level 4, Femme's *Hangover* deception rule turns unspent hand cards into **Bad Buzz** cards, so play strong utility proactively and read overhead ABV spreads carefully. Once you clear Level 4 carrying the **Goddess Fragment**, choose **Close Hell** at the final prompt to unlock **GODDESS REGAINED**—then reload/continue later to pick **Keep Toasting** for [Paradise Lost](/endings/drunken-goddess-reflux-eternal-partner-ending).
 
-Unlocks the prestigious **"Morning Sunlight"** Steam achievement! See all achievements in [Steam Achievements Guide](/codes/drunken-goddess-reflux-steam-achievements-guide).
-
----
-
-## Pro Tip: The Clean Hand Trophy
-
-If you complete this entire walkthrough without using the Ice Pick even once, you earn both the "Morning Sunlight" True Ending trophy and the elusive "Iron Liver" achievement simultaneously, shaving hours off your platinum completion time!
-
----
-
-## Related Guides & Next Steps
-
-Explore alternate narrative branches:
-- Review all endings in [All Endings Guide (7 Flavors of Ruin)](/endings/drunken-goddess-reflux-all-endings-guide).
-- See the romance alternative in [Eternal Partner Romance Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
-- Learn how to become the barkeep in [Hell Bartender Ending](/endings/drunken-goddess-reflux-hell-bartender-ending).
-- Check active codes and rewards in [Codes and Passwords](/codes/drunken-goddess-reflux-codes-and-passwords).
-
+See the complete comparison across all routes in our [All 11 Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).

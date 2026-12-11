@@ -51,6 +51,8 @@ Item-by-item audit. Every item gets exactly one verdict: **Pass / Fail / Unknown
 - D3 GSC: sitemap submitted, no coverage errors spike (Unknown if no access — say so)
 - D4 GA4 tag fires (check network/console on dev server) (Medium)
 - D5 `.indexnow-key` initialized and `/<key>.txt` live on production (Medium)
+- D6 Post-launch fact alignment: zero pre-release guesses (`TBD`, placeholder prices/specs, wrong ending/achievement counts, or fabricated promo codes) remain once `coming_soon == false` (Blocker)
+- D7 Recrawl & volatility check: top-impression rewritten URLs have `lastCrawlTime` >= deploy time (or GSC priority re-index queued), and already-ranking `<title>` tags are preserved within ≤78 chars without gratuitous post-launch title churn (High)
 
 ## Report format
 

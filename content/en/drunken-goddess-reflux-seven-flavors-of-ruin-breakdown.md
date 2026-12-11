@@ -1,107 +1,51 @@
 ---
-title: "Seven Flavors of Ruin Explained: Lore and Themes"
-description: "Deep dive into the narrative and thematic significance of the seven endings in Drunken Goddess Reflux, written by Fuyuki Hayashi."
+title: "All 7 Bad Endings: Complete Triggers"
+description: "Complete checklist of all 7 Bad Endings in Drunken Goddess Reflux: Perdition, Lussuria, Darling Died, Self-Pollution, Pandora's Box, Cocytus, and Behold."
 hub: "endings"
 slug: "drunken-goddess-reflux-seven-flavors-of-ruin-breakdown"
 published: "2026-11-14"
-modified: "2026-11-17"
+modified: "2026-12-09"
 image: "/images/guides/seven-flavors-lore.webp"
-imageAlt: "Seven Flavors of Ruin Lore Breakdown"
-imageCaption: "Deep lore analysis of Hell's seven metaphysical cocktail flavors and demon hierarchy."
+imageAlt: "All 7 Bad Endings Breakdown in Drunken Goddess Reflux"
+imageCaption: "Every bad ending trigger inside Pandemonium Bar, from 0-Candle Perdition to Pandora's Box."
 quickGuide:
-  - "Written by director Fuyuki Hayashi (creator of Yunyun Syndrome!?)."
-  - "The seven endings metaphorically represent seven psychological stages of addiction."
-  - "Character design by odyk subtly changes in each ending cutscene."
-  - "The soundtrack by Aiobahn +81 dynamically adapts to each ending outcome."
-  - "Themes explore codependency, mortality, surrender, and existential freedom."
+  - "Out of 11 total endings in Drunken Goddess Reflux, exactly 7 are classified as Bad Endings."
+  - "Prioritize PERDITION first while you still sit at 0 Candles before Player Level grants extra lives."
+  - "Explore sequentially for PANDORA'S BOX: painting in Femme's room -> restroom -> beside armor."
+  - "Abuse Cool Off until max capacity hits zero for SELF-POLLUTION, or take stair Overkill for DARLING DIED."
 faq:
-  - q: "Who wrote the story for Drunken Goddess Reflux?"
-    a: "The narrative, worldbuilding, and dialogue were conceived and written by producer and director Fuyuki Hayashi (WHO YOU), known for psychological indie hits like Yunyun Syndrome!? Rhythm Psychosis and Crystar."
-  - q: "What do the 'Seven Flavors of Ruin' symbolize?"
-    a: "Each flavor of ruin corresponds to an emotional and psychological response to overwhelming desire and mortality: Freedom, Devotion, Resignation, Nihilism, Ambition, Physical Decay, and Soul Dissolution."
-  - q: "Is Drunken Goddess Reflux connected to other WHO YOU games?"
-    a: "While set in its own distinct underworld universe, the game contains subtle Easter eggs, recurring musical motifs, and thematic parallels to Fuyuki Hayashi's previous works."
+  - q: "What are all 7 Bad Endings in Drunken Goddess Reflux?"
+    a: "The seven Bad Endings are PERDITION, LUSSURIA, COCYTUS, DARLING DIED, SELF-POLLUTION, PANDORA'S BOX, and BEHOLD, HELL IS WITHIN YOU—leaving RIVEDER LE STELLE, GODDESS REGAINED, PARADISE LOST, and A TOAST TO HELL as the 4 True/Happy routes."
+  - q: "Which Bad Ending is easiest to miss late game?"
+    a: "PERDITION requires losing when you have 0 Candles remaining. Because leveling Player Level grants permanent extra Candles at Levels 3, 6, and 10, dying early before building extra Candles saves time."
+  - q: "What is the painting order for PANDORA'S BOX?"
+    a: "Inspect Femme Soule's three paintings strictly in sequence: first inside Femme's private room, second inside the restroom, and third beside the suit of armor in the main bar."
 ---
 
-Behind the flashy neon aesthetic, infectious electronic beats by Aiobahn +81, and darkly comedic premise of shot-glass Russian roulette lies a profoundly poignant narrative crafted by director **Fuyuki Hayashi** (WHO YOU). In **Drunken Goddess Reflux**, Hell is not a fiery torture chamber of brimstone and pitchforks; it is a cozy, suffocating speakeasy where the damned willingly drink themselves into oblivion to escape their mortal burdens.
-
-The game's seven conclusions—canonically dubbed the **Seven Flavors of Ruin**—serve as an allegorical exploration of addiction, codependency, the fear of mortality, and the terrifying beauty of surrender.
-
-This thematic deep dive analyzes the literary and artistic elements behind each ending, examining odyk's expressive character designs, Nanahira's vocal nuances, and Hayashi's philosophical intentions.
+There are **11 total endings** in **Drunken Goddess Reflux** ([Wiki Home](/))—and **seven** of them are dedicated **Bad Endings**, each tied to a unique loss state, exploration trap, or reckless card habit rather than simple death screens. Because every ending awards a Steam achievement and lets your save continue cleanly afterward (with *PERDITION* restarting story progress while keeping Player Level, Coins, and achievements), hunting all seven early sets up smooth 100% completion.
 
 ---
 
-## The Thematic Spectrum of Pandemonium
+## All 7 Bad Endings Master Table
 
-Director Fuyuki Hayashi structured the seven endings along a philosophical axis ranging from **Radical Autonomy** to **Complete Dissolution**:
-
-```
-RADICAL AUTONOMY                                        COMPLETE DISSOLUTION
-     │                                                           │
-[Ending 1] ──── [Ending 5] ──── [Ending 2] ──── [Ending 4] ──── [Ending 3 / 6 / 7]
-  Escape          Career          Romance         Absurdism         Destruction
- (Dawn)         (Bartender)      (Devotion)       (Mutual)           (Husk)
-```
-
-1. **Flavor 1: The Bitter Clarity of Dawn (Ending 1: Reclaimed Dawn)**
-   - The mortal rejects the intoxicating comfort of Hell. Escaping Pandemonium is not presented as an easy triumph, but as a grueling, bitter survival test. Walking out into the morning cold means facing mortal pain, bills, and loneliness—yet it is real freedom.
-   - Walkthrough: [True Ending Freedom Walkthrough](/endings/drunken-goddess-reflux-true-ending-freedom).
-
-2. **Flavor 2: The Sweet Poison of Devotion (Ending 2: Eternal Pour)**
-   - The ultimate representation of codependency. Femme Soule's yandere obsession mirrors the allure of escapism: staying in a warm bar where an all-powerful being worships you forever. It is an intoxicating, voluntary damnation.
-   - Walkthrough: [Eternal Drinking Partner Romance Ending](/endings/drunken-goddess-reflux-eternal-partner-ending).
-
-3. **Flavor 3: The Flat Dregs of Defeat (Ending 3: Soul-Spilled Husk)**
-   - The tragedy of being consumed. Your soul becomes a trinket on a demon's shelf. It represents the loss of self-determination when one is overwhelmed by forces greater than oneself.
-
-4. **Flavor 4: The Effervescent Absurdity (Ending 4: Mutual Reflux)**
-   - Hayashi's signature existential humor. When both participants collapse simultaneously, the rules of Hell collapse with them. It suggests that when life is taken to its most extreme absurdity, connection is found in shared failure.
-   - Walkthrough: [Mutual Reflux Secret Ending](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending).
-
-5. **Flavor 5: The Smoky Ambition of the Craft (Ending 5: Hell Bartender)**
-   - Rather than suffering under the system or running from it, you take ownership of it. Putting on the crimson vest symbolizes finding purpose within darkness.
-   - Walkthrough: [Hell Bartender Ending](/endings/drunken-goddess-reflux-hell-bartender-ending).
-
-6. **Flavors 6 & 7: The Sharp Agony of Decay (Endings 6 & 7)**
-   - Biological and spiritual breakdown. Ending 6 (bleeding out from Ice Pick overuse) and Ending 7 (dissolving in acidic mezcal) serve as stark reminders that the physical body has finite limits.
-
-Compare all ending conditions in our [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
+| # | Bad Ending Title | Exact Trigger Condition | Best Timing |
+| :--- | :--- | :--- | :--- |
+| 1 | **PERDITION** | Lose a match while sitting at **0 Candles** left | Do this first before reaching Player Level 3+ |
+| 2 | **LUSSURIA** | Enter Femme Soule's private room **3 times** | During Level 1–3 bar sweeps |
+| 3 | **DARLING DIED** | Suffer an **Overkill** defeat & collapse on the restroom stairs | After unlocking extra Candles |
+| 4 | **SELF-POLLUTION** | Repeatedly cast **Cool Off** until max intoxication cap drops to 0 | Any duel where you stack *Cool Off* draws |
+| 5 | **PANDORA'S BOX** | Examine Femme's **3 paintings** strictly in order | Room → Restroom → Next to suit of armor |
+| 6 | **COCYTUS** | Open the two-key door carrying all **3 Cursed Souls** | Only **after** unlocking *RIVEDER LE STELLE* |
+| 7 | **BEHOLD, HELL IS WITHIN YOU** | Try to **Close Hell** on Level 4 **without Goddess Fragment** | Before finishing your True Ending run |
 
 ---
 
-## Character Design Analysis: odyk's Visual Storytelling
+## Tips to Knock Out Multiple Bad Ends Fast
 
-![Seven Flavors of Ruin Story Manifestations](/images/guides/steam-screenshot-6.webp "Lore breakdown of the seven thematic soul purge endings.")
+![Bad Ending Traps and Restroom Triggers](/images/guides/steam-screenshot-4.webp "Tracking Cool Off capacity shrink, Candles, and Pandemonium exploration triggers.")
 
+- **Don't Wait on PERDITION**: Every Player Level milestone (Levels 3, 6, and 10) gives extra safety Candles. If you wait too long, burning down all Candles before losing takes noticeably longer.
+- **Keep Painting Order Strict (`PANDORA'S BOX`)**: Look inside Femme's private quarters first (unlocked after progression), check the restroom painting second, and finish with the painting beside the armor in the main tavern.
+- **Pair Room Visits with Sin Soul Hunting**: Sweeping Femme's room for *LUSSURIA* also reveals [Black Bunny spawns and Sin Souls](/guide/drunken-goddess-reflux-pandemonium-bar-secrets).
 
-Lead artist odyk designed Femme Soule with deliberate visual contradictions:
-- **Her Outfit**: A sharp black evening cocktail dress paired with oversized demon horns that glow like heated neon glass.
-- **Her Eyes**: Dilate progressively as her Intoxication meter rises, shifting from sharp amber slits to swirling violet spirals during Phase 3.
-- **Her Expression in Defeat**: In the True Ending, she does not look angry; she looks in awe. For a demon accustomed to mortals cowering or succumbing, meeting someone with the fortitude to refuse her love leaves an indelible mark.
-
----
-
-## Audio Integration: Aiobahn +81 and DEMONDICE
-
-The soundtrack is an active storytelling agent in Drunken Goddess Reflux. Composed by electronic producer Aiobahn +81 with lyrics and vocals by DEMONDICE, the theme song *"DEMON'S SHOT"* evolves based on the ending you pursue:
-- During the **True Ending**, the aggressive synth bass gives way to a triumphant, stripped-down piano outro.
-- During the **Eternal Partner Ending**, Nanahira records an exclusive acoustic harmony that replaces DEMONDICE's verse, reflecting Femme Soule's victory.
-
-Explore the full tracklist in [OST and DEMON'S SHOT Guide](/codes/drunken-goddess-reflux-ost-demons-shot-tracklist).
-
----
-
-## Pro Tip: Viewing the Epilogue Gallery
-
-After completing any ending, visit the **Jukebox Gallery** in the main menu. Each completed ending unlocks high-resolution concept art sketches by odyk accompanied by director's commentary tracks recorded by Fuyuki Hayashi!
-
----
-
-## Related Guides & Next Steps
-
-Continue your exploration of Drunken Goddess Reflux:
-- Check all ending walkthroughs in [All Endings Guide](/endings/drunken-goddess-reflux-all-endings-guide).
-- Learn how to master the duel in [Survival Strategies Guide](/guide/drunken-goddess-reflux-survival-strategies).
-- See all drink properties in [Drink Tier List](/drinks/drunken-goddess-reflux-drink-tier-list).
-- Review all game achievements in [Steam Achievements Guide](/codes/drunken-goddess-reflux-steam-achievements-guide).
-
+Explore the full [11 Endings Master Roadmap](/endings/drunken-goddess-reflux-all-endings-guide), [Cocytus & Secret Door Guide](/endings/drunken-goddess-reflux-mutual-reflux-secret-ending), or [All 35 Steam Achievements](/codes/drunken-goddess-reflux-steam-achievements-guide).

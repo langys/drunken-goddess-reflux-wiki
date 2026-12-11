@@ -66,7 +66,7 @@ CJK = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uac00-\
 # Framework-generated paths that are not content links.
 ASSET_PREFIXES = ("/_next/", "/_vercel/", "/static/", "/cdn-cgi/")
 ASSET_SUFFIXES = (
-    ".js", ".css", ".map", ".json", ".xml", ".txt", ".png", ".jpg", ".jpeg",
+    ".js", ".css", ".map", ".json", ".xml", ".txt", ".webmanifest", ".png", ".jpg", ".jpeg",
     ".webp", ".avif", ".svg", ".ico", ".woff", ".woff2", ".ttf", ".mp4", ".webm",
 )
 
@@ -275,6 +275,9 @@ def main() -> int:
 
     # ------------------------------------------------------------ link graph
     known = set(pages)
+    # Non-indexed utility routes (e.g. /search) stay out of sitemap.xml by design,
+    # so probe any unmapped utility route directly instead of flagging every page's header/footer link.
+    probed_cache: dict[str, bool] = {}
     inbound: collections.Counter[str] = collections.Counter()
     dead: dict[str, set[str]] = collections.defaultdict(set)
     outbound: dict[str, int] = {}
@@ -293,7 +296,13 @@ def main() -> int:
             if target in known:
                 inbound[target] += 1
             else:
-                dead[path].add(target)
+                if target not in probed_cache:
+                    p_code, _ = fetch(f"{base}{target}")
+                    probed_cache[target] = p_code == 200
+                if probed_cache[target]:
+                    inbound[target] += 1
+                else:
+                    dead[path].add(target)
         outbound[path] = count
 
     broken = sum(len(v) for v in dead.values())
