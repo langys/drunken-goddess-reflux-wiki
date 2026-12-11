@@ -23,6 +23,8 @@ import { TableOfContents } from '@/components/TableOfContents';
 import { ReadingIndex, type IndexGroup } from '@/components/ReadingIndex';
 import { ArticlePagination } from '@/components/ArticlePagination';
 import { Callout, CardGrid } from '@/components/game/Callout';
+import { ChecklistTracker } from '@/components/game/ChecklistTracker';
+import { OddsCalculator } from '@/components/game/OddsCalculator';
 import { FaqSection } from '@/components/game/FaqSection';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { GuideThumb, guideImage } from '@/components/Hero';
@@ -406,6 +408,9 @@ export default async function CatchAllPage({ params }: { params: Promise<RoutePa
       )}
 
       {guide.quickGuide && <QuickGuide items={guide.quickGuide} heading={t('common.quickGuide')} />}
+
+      {guide.checklist && <ChecklistTracker config={guide.checklist} />}
+      {guide.calculator && <OddsCalculator config={guide.calculator} />}
 
       <div className="reading-mobile-toc"><TableOfContents key={guide.href} items={toc} title={t('toc.title')} collapsible /></div>
 

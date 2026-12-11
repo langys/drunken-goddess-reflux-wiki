@@ -214,6 +214,16 @@
   "toc": {
     "title": "On This Page"
   },
+  "tools": {
+    "allCategories": "All",
+    "reset": "Reset",
+    "warningLabel": "Order Warning",
+    "savedLocally": "Saved automatically in your browser.",
+    "presetLabel": "Overhead Pool",
+    "modifiersLabel": "Active Multipliers",
+    "baseLabel": "Base",
+    "safePickOdds": "Low-Risk Pick Odds (<= 3)"
+  },
   "reading": {
     "index": "Explore the Wiki",
     "browseSection": "Browse this section →",
